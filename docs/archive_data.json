@@ -1,5 +1,42 @@
 [
   {
+    "date": "2026-11-28",
+    "categories": [
+      {
+        "name": "🏛️ 정치",
+        "path": "/news_briefing_system/2026/11/28/politics-poQ4vS0yOO.html"
+      },
+      {
+        "name": "💰 경제",
+        "path": "/news_briefing_system/2026/11/28/economy-s1nbQl7fL8.html"
+      },
+      {
+        "name": "👥 사회",
+        "path": "/news_briefing_system/2026/11/28/society-7F4ZmYlNke.html"
+      },
+      {
+        "name": "🌱 생활",
+        "path": "/news_briefing_system/2026/11/28/life-HDYUdCcbPY.html"
+      },
+      {
+        "name": "🎭 문화",
+        "path": "/news_briefing_system/2026/11/28/culture-AGGcyAyWQS.html"
+      },
+      {
+        "name": "💻 IT",
+        "path": "/news_briefing_system/2026/11/28/it-StfjGrOSHT.html"
+      },
+      {
+        "name": "🔬 과학",
+        "path": "/news_briefing_system/2026/11/28/science-FYKiVk6x14.html"
+      },
+      {
+        "name": "🌍 국제",
+        "path": "/news_briefing_system/2026/11/28/world-JRHUb0Awlr.html"
+      }
+    ]
+  },
+  {
     "date": "2026-11-27",
     "categories": [
       {
