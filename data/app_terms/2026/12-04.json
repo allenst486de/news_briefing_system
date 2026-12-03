@@ -1,0 +1,63 @@
+{
+  "date": "2026-12-04",
+  "terms": [
+    {
+      "term": "VFX",
+      "reading": "시각특수효과",
+      "meaning": "실제 촬영으로 담기 어려운 장면을 컴퓨터 그래픽으로 만들어 내는 영상 제작 기술을 말한다. Visual Effects의 줄임말이다.",
+      "category": "culture",
+      "categoryName": "문화",
+      "wikiTitle": "시각 효과",
+      "url": "https://ko.wikipedia.org/wiki/시각_효과",
+      "model": "stepfun-ai/step-5-preview",
+      "date": "2026-12-04",
+      "via": "news_terms"
+    },
+    {
+      "term": "도덕적 공황",
+      "reading": "",
+      "meaning": "사회나 집단이 특정 대상을 도덕적 위협으로 과장되어 인식하며 느끼는 집단적 불안 현상을 말한다.",
+      "category": "society",
+      "categoryName": "사회",
+      "wikiTitle": "도덕적 공황",
+      "url": "https://ko.wikipedia.org/wiki/도덕적_공황",
+      "model": "stepfun-ai/step-5-preview",
+      "date": "2026-12-04",
+      "via": "news_terms"
+    },
+    {
+      "term": "국민주권",
+      "reading": "",
+      "meaning": "국가의 주권이 특정 개인이나 세력이 아니라 국민 전체에게 있으며, 국민이 국가 운영의 최종 결정권을 가진다는 원리를 말한다.",
+      "category": "politics",
+      "categoryName": "정치",
+      "wikiTitle": "국민주권",
+      "url": "https://ko.wikipedia.org/wiki/국민주권",
+      "model": "z-ai/glm-5.3-flash",
+      "date": "2026-12-04",
+      "via": "raw"
+    },
+    {
+      "term": "공급망",
+      "reading": "",
+      "meaning": "원자재 조달부터 생산, 유통, 판매에 이르기까지 상품이 소비자에게 전달되는 일련의 흐름과 연결 구조를 말한다.",
+      "category": "economy",
+      "categoryName": "경제",
+      "wikiTitle": "공급사슬",
+      "url": "https://ko.wikipedia.org/wiki/공급사슬",
+      "model": "z-ai/glm-5.3-flash",
+      "date": "2026-12-04",
+      "via": "raw"
+    }
+  ],
+  "runs": [
+    {
+      "at": "2026-12-04T04:08:00+09:00",
+      "added": 4,
+      "via": [
+        "news_terms",
+        "raw"
+      ]
+    }
+  ]
+}
