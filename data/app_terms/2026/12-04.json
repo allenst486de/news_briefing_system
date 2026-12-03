@@ -48,6 +48,30 @@
       "model": "z-ai/glm-5.3-flash",
       "date": "2026-12-04",
       "via": "raw"
+    },
+    {
+      "term": "심폐소생술",
+      "reading": "",
+      "meaning": "심장과 호흡이 멈춘 사람에게 인공적으로 혈액을 순환시키고 산소를 공급하여 생명을 유지하려는 응급처치를 말한다.",
+      "category": "life",
+      "categoryName": "생활",
+      "wikiTitle": "심폐소생술",
+      "url": "https://ko.wikipedia.org/wiki/심폐소생술",
+      "model": "stepfun-ai/step-5-preview",
+      "date": "2026-12-04",
+      "via": "raw"
+    },
+    {
+      "term": "영공",
+      "reading": "",
+      "meaning": "한 나라의 주권이 미치는 영토와 영해 상공의 공간으로, 외국 항공기의 진입이 제한되는 지역을 말한다.",
+      "category": "world",
+      "categoryName": "국제",
+      "wikiTitle": "영공",
+      "url": "https://ko.wikipedia.org/wiki/영공",
+      "model": "stepfun-ai/step-5-preview",
+      "date": "2026-12-04",
+      "via": "raw"
     }
   ],
   "runs": [
@@ -56,6 +80,13 @@
       "added": 4,
       "via": [
         "news_terms",
+        "raw"
+      ]
+    },
+    {
+      "at": "2026-12-04T05:45:06+09:00",
+      "added": 2,
+      "via": [
         "raw"
       ]
     }
