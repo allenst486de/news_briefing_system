@@ -84,6 +84,18 @@
       "model": "z-ai/glm-5.3-flash",
       "date": "2026-12-04",
       "via": "raw"
+    },
+    {
+      "term": "양악수술",
+      "reading": "",
+      "meaning": "위턱과 아래턱의 뼈를 절단한 뒤 위치를 이동시키거나 고정하여 턱의 모양과 기능을 교정하는 수술을 말한다.",
+      "category": "life",
+      "categoryName": "생활",
+      "wikiTitle": "양악 수술",
+      "url": "https://ko.wikipedia.org/wiki/양악_수술",
+      "model": "stepfun-ai/step-5-preview",
+      "date": "2026-12-04",
+      "via": "raw"
     }
   ],
   "runs": [
@@ -104,6 +116,13 @@
     },
     {
       "at": "2026-12-04T06:01:25+09:00",
+      "added": 1,
+      "via": [
+        "raw"
+      ]
+    },
+    {
+      "at": "2026-12-04T06:12:09+09:00",
       "added": 1,
       "via": [
         "raw"
