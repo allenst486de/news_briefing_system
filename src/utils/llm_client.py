@@ -20,7 +20,7 @@ from .logger import setup_logger
 logger = setup_logger()
 
 NVIDIA_API_URL = "https://integrate.api.nvidia.com/v1/chat/completions"
-NVIDIA_MODEL = "google/gemma-4-31b-it"  # NVIDIA NIM 카탈로그에서 모델 폐기/변경 시 갱신 필요
+NVIDIA_MODEL = "stepfun-ai/step-5-preview"  # NVIDIA NIM 카탈로그에서 모델 폐기/변경 시 갱신 필요
 
 # ── 클라우드 모델 사다리 ──────────────────────────────────────────────────
 # 2026-09-18부터 나흘 연속 번역·시사용어가 무너졌다. 키도 계정도 멀쩡했고, gemma-4-31b-it
@@ -44,7 +44,14 @@ NVIDIA_MODEL = "google/gemma-4-31b-it"  # NVIDIA NIM 카탈로그에서 모델 �
 # LLM_CLOUD_MODELS / LLM_LAST_RESORT_MODELS(쉼표 구분)로 바꿀 수 있다. 빈 값이면 끈다.
 # 2026-09-25: deepseek-v4-flash-0731이 410(수명 종료)으로 내려가 후속 deepseek-v4.1-flash로 교체.
 # 같은 기사 17건 비교에서 원문 충실도·고유명사 정확도가 muse-glimmer 이상이었다.
-_DEFAULT_CLOUD_FALLBACKS = ["meta/muse-glimmer-30b", "deepseek-ai/deepseek-v4.1-flash"]
+# 2026-12-03: gemma-4-31b-it·muse-glimmer(11/24)·deepseek-v4.1-flash(11/16)가 모두 410으로 내려가
+# 11/26부터 해외 기사가 번역 안 된 채 나갔다(로컬 폴백은 너무 느려 시간 예산 초과).
+# 남은 카탈로그로 실제 해외 기사 6건(국제·IT, 상세 포함) 비교:
+#   step-5-preview          6/6 · 119초 · 원문에 없는 내용 안 붙임, 고유명사 정확 → 주력
+#   minimax-m3.1-flash      3/6 · 41초 · 제목에 한자·일본 문장부호 섞음(text_guard가 걸러냄)
+#   nemotron-3.5-lightning  5/6 · 15초 · 빠르지만 차종 오역('이스케이프'→'익스플로러')·배경 창작
+#   glm-5.3-flash(252초)·mistral-large-4(300초 시간초과)·kimi-k3.1-pro(503 과부하)·gemma-3-12b → 0/6
+_DEFAULT_CLOUD_FALLBACKS = ["minimaxai/minimax-m3.1-flash", "nvidia/nemotron-3.5-lightning-30b-a3b"]
 _DEFAULT_LAST_RESORT = []
 
 # 응답 대기(읽기) 상한. gemma는 붐비면 대기열에서 헤더 없이 서 있다가 차례가 오면

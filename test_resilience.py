@@ -22,8 +22,7 @@ from src import summarizer
 from src.collectors.base_collector import NewsArticle
 
 GEMMA = llm_client.NVIDIA_MODEL
-BACKUP = "meta/muse-glimmer-30b"
-BACKUP2 = "deepseek-ai/deepseek-v4.1-flash"
+BACKUP, BACKUP2 = llm_client._DEFAULT_CLOUD_FALLBACKS
 LAST = "nvidia/nemotron-3-ultra-550b-a55b"
 
 

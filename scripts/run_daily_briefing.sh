@@ -91,7 +91,9 @@ run_bounded() {
 run_bounded 120 git fetch origin main || echo "git fetch 실패/시한 초과 — 로컬 상태로 진행"
 if ! git merge --ff-only origin/main; then
   echo "fast-forward 불가 — origin/main 위로 rebase 시도"
-  if ! git rebase origin/main; then
+  # -X ours: 원격이 main에 올리는 건 생성 파일(docs/indicators.json·data/app_terms)뿐이라
+  # 겹치면 원격 쪽을 따른다. 11/24~12/3 indicators.json 충돌로 main push가 열흘 막혔다.
+  if ! git rebase -X ours origin/main; then
     git rebase --abort 2>/dev/null
     echo "rebase 실패 — 로컬 상태 그대로 브리핑을 만든다(push는 뒤에서 재시도)"
   fi
@@ -152,7 +154,7 @@ fill_app_terms() {
       echo "앱용 용어 push 완료"
       return 0
     fi
-    run_bounded 120 git pull --rebase origin main && continue
+    run_bounded 120 git pull --rebase -X ours origin main && continue
     git rebase --abort 2>/dev/null
     break
   done
@@ -234,7 +236,7 @@ commit_and_deploy() {
         break
       fi
       echo "push 실패 (시도 $attempt) - origin/main으로 rebase 후 재시도"
-      run_bounded 120 git pull --rebase origin main || git rebase --abort 2>/dev/null
+      run_bounded 120 git pull --rebase -X ours origin main || git rebase --abort 2>/dev/null
       sleep 10
     done
     if [ "$PUSHED" -ne 1 ]; then
