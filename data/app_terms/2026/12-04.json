@@ -96,6 +96,30 @@
       "model": "stepfun-ai/step-5-preview",
       "date": "2026-12-04",
       "via": "raw"
+    },
+    {
+      "term": "쇼그렌 증후군",
+      "reading": "",
+      "meaning": "면역 체계가 눈물샘과 침샘 같은 분비샘을 공격해 눈과 입이 심하게 마르는 증상이 나타나는 만성 자가면역 질환을 말한다.",
+      "category": "life",
+      "categoryName": "생활",
+      "wikiTitle": "쇼그렌 증후군",
+      "url": "https://ko.wikipedia.org/wiki/쇼그렌_증후군",
+      "model": "z-ai/glm-5.3-flash",
+      "date": "2026-12-04",
+      "via": "raw"
+    },
+    {
+      "term": "반자동 소총",
+      "reading": "",
+      "meaning": "방아쇠를 한 번 당길 때마다 한 발씩 발사되고, 다음 탄약 장전은 자동으로 이루어지는 소총을 말한다.",
+      "category": "other",
+      "categoryName": "기타",
+      "wikiTitle": "반자동 소총",
+      "url": "https://ko.wikipedia.org/wiki/반자동_소총",
+      "model": "z-ai/glm-5.3-flash",
+      "date": "2026-12-04",
+      "via": "raw"
     }
   ],
   "runs": [
@@ -124,6 +148,13 @@
     {
       "at": "2026-12-04T06:12:09+09:00",
       "added": 1,
+      "via": [
+        "raw"
+      ]
+    },
+    {
+      "at": "2026-12-04T06:33:52+09:00",
+      "added": 2,
       "via": [
         "raw"
       ]
