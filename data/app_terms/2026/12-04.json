@@ -72,6 +72,18 @@
       "model": "stepfun-ai/step-5-preview",
       "date": "2026-12-04",
       "via": "raw"
+    },
+    {
+      "term": "밀수",
+      "reading": "",
+      "meaning": "관세를 내지 않거나 국가의 허가를 받지 않고 물품을 몰래 반입하거나 반출하는 행위를 말한다.",
+      "category": "society",
+      "categoryName": "사회",
+      "wikiTitle": "밀수",
+      "url": "https://ko.wikipedia.org/wiki/밀수",
+      "model": "z-ai/glm-5.3-flash",
+      "date": "2026-12-04",
+      "via": "raw"
     }
   ],
   "runs": [
@@ -86,6 +98,13 @@
     {
       "at": "2026-12-04T05:45:06+09:00",
       "added": 2,
+      "via": [
+        "raw"
+      ]
+    },
+    {
+      "at": "2026-12-04T06:01:25+09:00",
+      "added": 1,
       "via": [
         "raw"
       ]
