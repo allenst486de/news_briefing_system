@@ -96,6 +96,18 @@
       "model": "stepfun-ai/step-5-preview",
       "date": "2026-12-05",
       "via": "raw"
+    },
+    {
+      "term": "핵잠",
+      "reading": "",
+      "meaning": "핵추진 잠수함의 줄임말로, 원자력 에너지로 추진하여 장기간 잠항할 수 있는 군용 잠수함을 말한다.",
+      "category": "politics",
+      "categoryName": "정치",
+      "wikiTitle": "원자력 잠수함",
+      "url": "https://ko.wikipedia.org/wiki/원자력_잠수함",
+      "model": "stepfun-ai/step-5-preview",
+      "date": "2026-12-05",
+      "via": "raw"
     }
   ],
   "runs": [
@@ -109,6 +121,13 @@
     },
     {
       "at": "2026-12-05T05:45:08+09:00",
+      "added": 1,
+      "via": [
+        "raw"
+      ]
+    },
+    {
+      "at": "2026-12-05T07:30:11+09:00",
       "added": 1,
       "via": [
         "raw"
