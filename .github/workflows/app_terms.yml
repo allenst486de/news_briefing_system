@@ -82,13 +82,14 @@ jobs:
           git add data/app_terms/
           git commit -m "chore: fill app terms $(TZ=Asia/Seoul date +'%Y-%m-%d')"
 
-          # 지표 갱신·맥 브리핑과 겹치면 non-fast-forward 가 난다. 고치는 파일이 서로 달라
-          # rebase 는 충돌 없이 끝난다.
+          # 지표 갱신·맥 브리핑과 겹치면 non-fast-forward 가 난다. 맥 쪽 fill_app_terms 도
+          # 같은 날짜 파일을 쓰므로 충돌하면 원격(먼저 올라간 쪽)을 따른다 — 빈 칸은 다음 cron 이 채운다.
+          # (12/4 20:44 UTC 실행이 이 충돌로 실패)
           for attempt in 1 2 3; do
             if git push; then
               exit 0
             fi
             echo "push rejected (attempt $attempt) — rebasing onto origin/main"
-            git pull --rebase origin main
+            git pull --rebase -X ours origin main
           done
           exit 1
