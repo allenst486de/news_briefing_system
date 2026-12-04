@@ -84,6 +84,18 @@
       "model": "z-ai/glm-5.3-flash",
       "date": "2026-12-05",
       "via": "raw"
+    },
+    {
+      "term": "불변 부분공간",
+      "reading": "",
+      "meaning": "어떤 선형 변환을 적용한 뒤에도 그 공간 안의 모든 벡터가 여전히 같은 공간에 남아 있는 부분공간을 말한다.",
+      "category": "it",
+      "categoryName": "IT",
+      "wikiTitle": "불변 부분 공간",
+      "url": "https://ko.wikipedia.org/wiki/불변_부분_공간",
+      "model": "stepfun-ai/step-5-preview",
+      "date": "2026-12-05",
+      "via": "raw"
     }
   ],
   "runs": [
@@ -92,6 +104,13 @@
       "added": 7,
       "via": [
         "news_terms",
+        "raw"
+      ]
+    },
+    {
+      "at": "2026-12-05T05:45:08+09:00",
+      "added": 1,
+      "via": [
         "raw"
       ]
     }
