@@ -1,0 +1,99 @@
+{
+  "date": "2026-12-05",
+  "terms": [
+    {
+      "term": "Function Analysis",
+      "reading": "함수해석학",
+      "meaning": "함수의 연속성·미분 가능성 등을 연구하는 수학의 한 분과를 말한다.",
+      "category": "science",
+      "categoryName": "과학",
+      "wikiTitle": "함수해석학",
+      "url": "https://ko.wikipedia.org/wiki/함수해석학",
+      "model": "minimaxai/minimax-m3.1-flash",
+      "date": "2026-12-05",
+      "via": "news_terms"
+    },
+    {
+      "term": "Full Employment",
+      "reading": "완전고용",
+      "meaning": "경제활동 인구의 실업률이 자연실업률 수준에 머물러 모든 생산능력을 fullest하게 이용되는 상태를 뜻한다.",
+      "category": "economy",
+      "categoryName": "경제",
+      "wikiTitle": "완전 고용",
+      "url": "https://ko.wikipedia.org/wiki/완전_고용",
+      "model": "minimaxai/minimax-m3.1-flash",
+      "date": "2026-12-05",
+      "via": "news_terms"
+    },
+    {
+      "term": "랜섬웨어",
+      "reading": "",
+      "meaning": "파일이나 시스템을 암호화해 인질로 삼고 몸값을 요구하는 악성 프로그램을 말한다.",
+      "category": "it",
+      "categoryName": "IT",
+      "wikiTitle": "랜섬웨어",
+      "url": "https://ko.wikipedia.org/wiki/랜섬웨어",
+      "model": "minimaxai/minimax-m3.1-flash",
+      "date": "2026-12-05",
+      "via": "news_terms"
+    },
+    {
+      "term": "난각막",
+      "reading": "",
+      "meaning": "눈의 각막과 망막 사이에 있어 빛의 초점을 조절하는 막을 뜻한다.",
+      "category": "science",
+      "categoryName": "과학",
+      "wikiTitle": "난각막",
+      "url": "https://ko.wikipedia.org/wiki/난각막",
+      "model": "minimaxai/minimax-m3.1-flash",
+      "date": "2026-12-05",
+      "via": "news_terms"
+    },
+    {
+      "term": "Vital Signs",
+      "reading": "활력 징후",
+      "meaning": "인체의 맥박·체온·호흡·혈압 등 생명이 유지되고 있는 상태를 나타내는 기본 지표를 말한다.",
+      "category": "science",
+      "categoryName": "과학",
+      "wikiTitle": "활력 징후",
+      "url": "https://ko.wikipedia.org/wiki/활력_징후",
+      "model": "minimaxai/minimax-m3.1-flash",
+      "date": "2026-12-05",
+      "via": "news_terms"
+    },
+    {
+      "term": "사법 독립",
+      "reading": "",
+      "meaning": "법원이 행정부나 입법부 등 외부 권력의 간섭을 받지 않고 독립하여 재판권을 행사하는 원리를 말한다.",
+      "category": "politics",
+      "categoryName": "정치",
+      "wikiTitle": "사법권의 독립",
+      "url": "https://ko.wikipedia.org/wiki/사법권의_독립",
+      "model": "z-ai/glm-5.3-flash",
+      "date": "2026-12-05",
+      "via": "raw"
+    },
+    {
+      "term": "COPD",
+      "reading": "만성폐쇄성폐질환",
+      "meaning": "기도가 만성적으로 좁아져 공기 흐름이 막히고 호흡 곤란과 기침이 오래 지속되는 폐 질환을 말한다. Chronic Obstructive Pulmonary Disease의 줄임말이다.",
+      "category": "life",
+      "categoryName": "생활",
+      "wikiTitle": "만성 폐쇄 폐 질환",
+      "url": "https://ko.wikipedia.org/wiki/만성_폐쇄_폐_질환",
+      "model": "z-ai/glm-5.3-flash",
+      "date": "2026-12-05",
+      "via": "raw"
+    }
+  ],
+  "runs": [
+    {
+      "at": "2026-12-05T04:12:27+09:00",
+      "added": 7,
+      "via": [
+        "news_terms",
+        "raw"
+      ]
+    }
+  ]
+}
