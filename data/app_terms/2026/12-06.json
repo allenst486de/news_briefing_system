@@ -1,0 +1,75 @@
+{
+  "date": "2026-12-06",
+  "terms": [
+    {
+      "term": "액체금속",
+      "reading": "",
+      "meaning": "상온이나 그 부근에서 액체 상태로 존재하는 금속을 말한다. 전자 제품이나 의료 기기 등에 응용된다.",
+      "category": "science",
+      "categoryName": "과학",
+      "wikiTitle": "액체 금속",
+      "url": "https://ko.wikipedia.org/wiki/액체_금속",
+      "model": "stepfun-ai/step-5-preview",
+      "date": "2026-12-06",
+      "via": "news_terms"
+    },
+    {
+      "term": "푸앙카레 추측",
+      "reading": "",
+      "meaning": "3차원 공간에서 닫힌 곡선을 한 점으로 줄일 수 있는 콤팩트 3차원 다양체가 3차원 구와 위상동형이라는 추측을 말한다.",
+      "category": "science",
+      "categoryName": "과학",
+      "wikiTitle": "푸앵카레 추측",
+      "url": "https://ko.wikipedia.org/wiki/푸앵카레_추측",
+      "model": "stepfun-ai/step-5-preview",
+      "date": "2026-12-06",
+      "via": "news_terms"
+    },
+    {
+      "term": "수출",
+      "reading": "",
+      "meaning": "한 나라에서 생산한 상품이나 서비스를 다른 나라에 판매하는 것을 말한다.",
+      "category": "economy",
+      "categoryName": "경제",
+      "wikiTitle": "수출",
+      "url": "https://ko.wikipedia.org/wiki/수출",
+      "model": "minimaxai/minimax-m3.1-flash",
+      "date": "2026-12-06",
+      "via": "raw"
+    },
+    {
+      "term": "제2형 당뇨병",
+      "reading": "",
+      "meaning": "인슐린 분비 부족과 인슐린 저항성으로 혈당이 높아지는 만성 대사질환을 말한다.",
+      "category": "life",
+      "categoryName": "생활",
+      "wikiTitle": "제2형 당뇨병",
+      "url": "https://ko.wikipedia.org/wiki/제2형_당뇨병",
+      "model": "minimaxai/minimax-m3.1-flash",
+      "date": "2026-12-06",
+      "via": "raw"
+    },
+    {
+      "term": "마진콜",
+      "reading": "",
+      "meaning": "웹 브라우저에서 자바스크립트 코드를 실행해 웹 페이지를 동적으로 제어하는 기술인 자바스크립트를 뜻한다.",
+      "category": "it",
+      "categoryName": "IT",
+      "wikiTitle": "마진 콜",
+      "url": "https://ko.wikipedia.org/wiki/마진_콜",
+      "model": "minimaxai/minimax-m3.1-flash",
+      "date": "2026-12-06",
+      "via": "raw"
+    }
+  ],
+  "runs": [
+    {
+      "at": "2026-12-06T04:17:19+09:00",
+      "added": 5,
+      "via": [
+        "news_terms",
+        "raw"
+      ]
+    }
+  ]
+}
