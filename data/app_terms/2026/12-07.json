@@ -1,0 +1,87 @@
+{
+  "date": "2026-12-07",
+  "terms": [
+    {
+      "term": "Gd",
+      "reading": "가돌리늄",
+      "meaning": "원자 번호 64인 화학 원소로, 흰색 금속이며 자석 재료를 만드는 데 쓰인다.",
+      "category": "science",
+      "categoryName": "과학",
+      "wikiTitle": "가돌리늄",
+      "url": "https://ko.wikipedia.org/wiki/가돌리늄",
+      "model": "minimaxai/minimax-m3.1-flash",
+      "date": "2026-12-07",
+      "via": "news_terms"
+    },
+    {
+      "term": "자전",
+      "reading": "",
+      "meaning": "물체가 외부에서 받은 힘에 의해 회전축을 중심으로 스스로 도는 현상을 뜻한다.",
+      "category": "science",
+      "categoryName": "과학",
+      "wikiTitle": "자전",
+      "url": "https://ko.wikipedia.org/wiki/자전",
+      "model": "minimaxai/minimax-m3.1-flash",
+      "date": "2026-12-07",
+      "via": "news_terms"
+    },
+    {
+      "term": "노로바이러스",
+      "reading": "",
+      "meaning": "성GI에서 유래한 비열성 바이러스로, 식중독을 일으키는 병원체이다.",
+      "category": "science",
+      "categoryName": "과학",
+      "wikiTitle": "노로바이러스",
+      "url": "https://ko.wikipedia.org/wiki/노로바이러스",
+      "model": "minimaxai/minimax-m3.1-flash",
+      "date": "2026-12-07",
+      "via": "raw"
+    },
+    {
+      "term": "법원행정처",
+      "reading": "",
+      "meaning": "대법원 산하에서 사법행정을 담당하고 법원 조직과 행정 업무를 지원하는 기관을 말한다.",
+      "category": "politics",
+      "categoryName": "정치",
+      "wikiTitle": "법원행정처",
+      "url": "https://ko.wikipedia.org/wiki/법원행정처",
+      "model": "minimaxai/minimax-m3.1-flash",
+      "date": "2026-12-07",
+      "via": "raw"
+    },
+    {
+      "term": "직권남용",
+      "reading": "",
+      "meaning": "직무상 인정된 권한을 이용해 부정한 목적을 달성하거나 타인에게 손해를 가하는 행위를 말한다.",
+      "category": "society",
+      "categoryName": "사회",
+      "wikiTitle": "직권남용죄",
+      "url": "https://ko.wikipedia.org/wiki/직권남용죄",
+      "model": "minimaxai/minimax-m3.1-flash",
+      "date": "2026-12-07",
+      "via": "raw"
+    },
+    {
+      "term": "카테킨",
+      "reading": "",
+      "meaning": "녹차에 들어 있는 폴리페놀 성분으로 항산화 작용을 하는 천연 물질을 말한다.",
+      "category": "life",
+      "categoryName": "생활",
+      "wikiTitle": "카테킨",
+      "url": "https://ko.wikipedia.org/wiki/카테킨",
+      "model": "minimaxai/minimax-m3.1-flash",
+      "date": "2026-12-07",
+      "via": "raw"
+    }
+  ],
+  "runs": [
+    {
+      "at": "2026-12-07T04:15:55+09:00",
+      "added": 6,
+      "via": [
+        "news_terms",
+        "raw"
+      ]
+    }
+  ]
+}
