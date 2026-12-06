@@ -72,6 +72,18 @@
       "model": "minimaxai/minimax-m3.1-flash",
       "date": "2026-12-07",
       "via": "raw"
+    },
+    {
+      "term": "변동성",
+      "reading": "",
+      "meaning": "주가, 환율, 수익률 등이 일정 기간 동안 변동하는 정도나 폭을 나타내는 지표를 말한다.",
+      "category": "economy",
+      "categoryName": "경제",
+      "wikiTitle": "변동성",
+      "url": "https://ko.wikipedia.org/wiki/변동성",
+      "model": "stepfun-ai/step-5-preview",
+      "date": "2026-12-07",
+      "via": "raw"
     }
   ],
   "runs": [
@@ -80,6 +92,13 @@
       "added": 6,
       "via": [
         "news_terms",
+        "raw"
+      ]
+    },
+    {
+      "at": "2026-12-07T07:30:12+09:00",
+      "added": 1,
+      "via": [
         "raw"
       ]
     }
