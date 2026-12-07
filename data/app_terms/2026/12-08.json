@@ -72,6 +72,42 @@
       "model": "stepfun-ai/step-5-preview",
       "date": "2026-12-08",
       "via": "raw"
+    },
+    {
+      "term": "중재",
+      "reading": "",
+      "meaning": "분쟁 당사자 사이에서 제3자가 개입해 양쪽의 주장을 듣고 합의를 이끌거나 판단으로 분쟁을 해결하는 절차를 말한다.",
+      "category": "society",
+      "categoryName": "사회",
+      "wikiTitle": "중재",
+      "url": "https://ko.wikipedia.org/wiki/중재",
+      "model": "z-ai/glm-5.3-flash",
+      "date": "2026-12-08",
+      "via": "raw"
+    },
+    {
+      "term": "오메가3",
+      "reading": "",
+      "meaning": "생선 기름 등에 많이 들어 있는 필수 지방산으로, 체내에서 합성되지 않아 음식으로 섭취해야 하며 혈중 중성지방 감소 등에 도움을 주는 영양소를 말한다.",
+      "category": "life",
+      "categoryName": "생활",
+      "wikiTitle": "오메가-3 지방산",
+      "url": "https://ko.wikipedia.org/wiki/오메가-3_지방산",
+      "model": "z-ai/glm-5.3-flash",
+      "date": "2026-12-08",
+      "via": "raw"
+    },
+    {
+      "term": "만성 신부전",
+      "reading": "",
+      "meaning": "콩팥 기능이 오랜 기간에 걸쳐 서서히 나빠져 정상으로 돌아오지 못하는 상태를 말한다.",
+      "category": "life",
+      "categoryName": "생활",
+      "wikiTitle": "만성 콩팥병",
+      "url": "https://ko.wikipedia.org/wiki/만성_콩팥병",
+      "model": "z-ai/glm-5.3-flash",
+      "date": "2026-12-08",
+      "via": "raw"
     }
   ],
   "runs": [
@@ -86,6 +122,13 @@
     {
       "at": "2026-12-08T05:45:08+09:00",
       "added": 2,
+      "via": [
+        "raw"
+      ]
+    },
+    {
+      "at": "2026-12-08T07:30:12+09:00",
+      "added": 3,
       "via": [
         "raw"
       ]
