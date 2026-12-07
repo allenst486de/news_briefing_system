@@ -703,6 +703,14 @@ def test_summary_is_readable():
     assert "3개 → 10개" in text and "브리핑 용어 → 기사 목록" in text and "위키백과 문서 없음 4" in text
 
 
+def test_briefing_definition_becomes_plain_style():
+    from src.terms_extractor import to_plain
+    assert to_plain("세금입니다. 도입이 추진되고 있습니다.") == "세금이다. 도입이 추진되고 있다."
+    assert to_plain("뜻을 의미합니다. 법이 운영됩니다.") == "뜻을 의미한다. 법이 운영된다."
+    assert to_plain("대응이 중요합니다. 공식 기구가 아닙니다.") == "대응이 중요하다. 공식 기구가 아니다."
+    assert to_plain("이미 한다체다.") == "이미 한다체다."
+
+
 if __name__ == "__main__":
     tests = [value for name, value in sorted(globals().items()) if name.startswith("test_")]
     for test in tests:

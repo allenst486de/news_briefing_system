@@ -9,6 +9,7 @@
 저장 단계(terms_store.append_terms)에서 한 번 더 거른다 — 모델이 제외 목록을
 지키지 않는 경우가 있어 두 겹으로 막는다.
 """
+import re
 import time
 from concurrent.futures import ThreadPoolExecutor
 from typing import Dict, List, Optional
@@ -140,7 +141,7 @@ def extract_terms(buckets: Dict[str, Dict[str, List[NewsArticle]]],
     terms = []
     for entry, item in picked:
         term = clean_llm_text(item.get("term"))
-        definition = clean_llm_text(item.get("definition"))
+        definition = to_plain(clean_llm_text(item.get("definition")))
         if not term or not definition:
             continue
         article = entry["article"]
@@ -219,7 +220,8 @@ def _extract_group(entries: List[Dict], group: List[str], exclude_block: str,
         "제외. 다른 기사에서도 쓰이는 일반 용어만 고를 것\n"
         " - definition: 80~120자의 간결한 뜻풀이. 먼저 **용어의 일반적인 뜻**을 쓰고, "
         "필요하면 오늘 기사에서 왜 나왔는지를 한 구절만 덧붙일 것. "
-        "확인되지 않은 수치·전망을 덧붙이지 말 것\n\n"
+        "확인되지 않은 수치·전망을 덧붙이지 말 것. 문장은 '~이다', '~한다', '~했다'로 끝낼 것"
+        "('~입니다', '~합니다', '~했습니다' 금지)\n\n"
         "반드시 아래 JSON 배열 형식으로만 응답하세요:\n"
         '[{"id": 1, "term": "...", "definition": "..."}]\n\n'
         f"기사 목록:\n{listing}"
@@ -238,6 +240,37 @@ def _extract_group(entries: List[Dict], group: List[str], exclude_block: str,
             continue
         pairs.append((entry, item))
     return pairs
+
+
+# 뜻풀이 문체를 한다체로 맞춘다 — COMMON_RULES(요약용)가 존댓말이라 모델이 '~입니다'와 '~했다'를
+# 섞어 썼다(2026-12-07 기준 935건 중 330건). 프롬프트로 막고, 새어 나온 것은 여기서 고친다.
+# '~ㅂ니다'는 받침 ㅂ→ㄴ(합→한, 됩→된, 가리킵→가리킨)으로 동사형을 만들고, 형용사는 표로 뺀다.
+# ponytail: '먹습니다'처럼 받침 있는 동사 현재형은 '먹다'가 된다(뜻풀이엔 거의 없음). 늘면 표에 추가.
+_PLAIN_FIXED = {"아닙니다": "아니다", "다릅니다": "다르다", "큽니다": "크다", "빠릅니다": "빠르다",
+                "느립니다": "느리다", "비쌉니다": "비싸다", "어렵습니다": "어렵다", "쉽습니다": "쉽다"}
+_ADJ_HA = ("중요", "필요", "가능", "유사", "동일", "적합", "충분", "부족", "다양", "명확", "확실",
+           "유리", "불리", "활발", "취약", "시급", "치열", "엄격", "복잡", "간단", "특별", "동등",
+           "무관", "유효", "정당", "적절", "유일", "상이", "용이", "불분명", "불투명", "모호")
+_ADJ_HA_RE = re.compile(r"(" + "|".join(_ADJ_HA) + r")합니다")
+_BNIDA_RE = re.compile(r"([가-힣])니다")
+
+
+def _b_to_n(match):
+    code = ord(match.group(1)) - 0xAC00
+    if code % 28 != 17:                 # 받침이 ㅂ 이 아니면 그대로
+        return match.group(0)
+    return chr(0xAC00 + code - 17 + 4) + "다"   # ㅂ(17) → ㄴ(4)
+
+
+def to_plain(text: str) -> str:
+    """'~입니다/~습니다/~ㅂ니다' 존댓말 어미를 한다체로 바꾼다."""
+    if not text or "니다" not in text:
+        return text
+    for polite, plain in _PLAIN_FIXED.items():
+        text = text.replace(polite, plain)
+    text = _ADJ_HA_RE.sub(r"\1하다", text)
+    text = text.replace("입니다", "이다").replace("습니다", "다")
+    return _BNIDA_RE.sub(_b_to_n, text)
 
 
 def _drop_names(terms: List[Dict]) -> List[Dict]:
