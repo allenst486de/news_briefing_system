@@ -1,0 +1,63 @@
+{
+  "date": "2026-12-08",
+  "terms": [
+    {
+      "term": "황반변성",
+      "reading": "",
+      "meaning": "눈의 황반이 변성되어 중심 시력이 점차 떨어지는 질환을 말한다.",
+      "category": "life",
+      "categoryName": "생활",
+      "wikiTitle": "황반변성",
+      "url": "https://ko.wikipedia.org/wiki/황반변성",
+      "model": "stepfun-ai/step-5-preview",
+      "date": "2026-12-08",
+      "via": "news_terms"
+    },
+    {
+      "term": "물물교환",
+      "reading": "",
+      "meaning": "화폐를 사용하지 않고 재화와 재화를 직접 교환하는 거래 방식을 말한다.",
+      "category": "economy",
+      "categoryName": "경제",
+      "wikiTitle": "물물교환",
+      "url": "https://ko.wikipedia.org/wiki/물물교환",
+      "model": "stepfun-ai/step-5-preview",
+      "date": "2026-12-08",
+      "via": "news_terms"
+    },
+    {
+      "term": "갑상선기능저하증",
+      "reading": "",
+      "meaning": "갑상선 호르몬이 부족하여 신체의 대사 기능이 떨어지고 피로, 부종, 체중 증가 등이 나타나는 질환을 말한다.",
+      "category": "life",
+      "categoryName": "생활",
+      "wikiTitle": "갑상샘저하증",
+      "url": "https://ko.wikipedia.org/wiki/갑상샘저하증",
+      "model": "stepfun-ai/step-5-preview",
+      "date": "2026-12-08",
+      "via": "raw"
+    },
+    {
+      "term": "셧다운",
+      "reading": "",
+      "meaning": "국가 예산안 처리 실패 등으로 정부 기관의 업무가 일시 정지되고 공공서비스가 중단되는 상황을 말한다.",
+      "category": "politics",
+      "categoryName": "정치",
+      "wikiTitle": "셧다운",
+      "url": "https://ko.wikipedia.org/wiki/셧다운",
+      "model": "stepfun-ai/step-5-preview",
+      "date": "2026-12-08",
+      "via": "raw"
+    }
+  ],
+  "runs": [
+    {
+      "at": "2026-12-08T04:55:25+09:00",
+      "added": 4,
+      "via": [
+        "news_terms",
+        "raw"
+      ]
+    }
+  ]
+}
