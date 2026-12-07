@@ -48,6 +48,30 @@
       "model": "stepfun-ai/step-5-preview",
       "date": "2026-12-08",
       "via": "raw"
+    },
+    {
+      "term": "북핵",
+      "reading": "",
+      "meaning": "북한, 즉 조선민주주의인민공화국이 개발하거나 보유한 핵무기와 핵물질 생산 및 무기화 관련 프로그램을 말한다.",
+      "category": "politics",
+      "categoryName": "정치",
+      "wikiTitle": "조선민주주의인민공화국의 대량살상무기",
+      "url": "https://ko.wikipedia.org/wiki/조선민주주의인민공화국의_대량살상무기",
+      "model": "stepfun-ai/step-5-preview",
+      "date": "2026-12-08",
+      "via": "raw"
+    },
+    {
+      "term": "전공의",
+      "reading": "",
+      "meaning": "의사 면허를 취득한 뒤 특정 전문 과목의 임상 수련을 받으며 전문의가 되기 위해 훈련하는 의사를 말한다.",
+      "category": "life",
+      "categoryName": "생활",
+      "wikiTitle": "전공의",
+      "url": "https://ko.wikipedia.org/wiki/전공의",
+      "model": "stepfun-ai/step-5-preview",
+      "date": "2026-12-08",
+      "via": "raw"
     }
   ],
   "runs": [
@@ -56,6 +80,13 @@
       "added": 4,
       "via": [
         "news_terms",
+        "raw"
+      ]
+    },
+    {
+      "at": "2026-12-08T05:45:08+09:00",
+      "added": 2,
+      "via": [
         "raw"
       ]
     }
