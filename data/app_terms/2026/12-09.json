@@ -48,6 +48,30 @@
       "model": "stepfun-ai/step-5-preview",
       "date": "2026-12-09",
       "via": "raw"
+    },
+    {
+      "term": "촉법소년",
+      "reading": "",
+      "meaning": "형사 처벌을 받을 능력이 없는 일정 연령 미만의 소년으로, 범죄를 저질러도 보호 처분을 받는 아동·청소년을 말한다.",
+      "category": "society",
+      "categoryName": "사회",
+      "wikiTitle": "촉법소년",
+      "url": "https://ko.wikipedia.org/wiki/촉법소년",
+      "model": "stepfun-ai/step-5-preview",
+      "date": "2026-12-09",
+      "via": "raw"
+    },
+    {
+      "term": "비용 효율성",
+      "reading": "",
+      "meaning": "투입된 비용에 비해 산출되는 효과나 성과가 얼마나 큰지를 나타내는 비율이나 정도를 말한다.",
+      "category": "it",
+      "categoryName": "IT",
+      "wikiTitle": "비용 효과 분석",
+      "url": "https://ko.wikipedia.org/wiki/비용_효과_분석",
+      "model": "stepfun-ai/step-5-preview",
+      "date": "2026-12-09",
+      "via": "raw"
     }
   ],
   "runs": [
@@ -56,6 +80,13 @@
       "added": 4,
       "via": [
         "news_terms",
+        "raw"
+      ]
+    },
+    {
+      "at": "2026-12-09T05:45:09+09:00",
+      "added": 2,
+      "via": [
         "raw"
       ]
     }
