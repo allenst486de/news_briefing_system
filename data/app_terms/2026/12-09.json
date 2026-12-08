@@ -72,6 +72,18 @@
       "model": "stepfun-ai/step-5-preview",
       "date": "2026-12-09",
       "via": "raw"
+    },
+    {
+      "term": "양자 물리학",
+      "reading": "",
+      "meaning": "원자나 전자 등 미시세계의 물질과 에너지가 지니는 양자적 성질과 상호작용을 다루는 물리학의 한 분야를 말한다.",
+      "category": "science",
+      "categoryName": "과학",
+      "wikiTitle": "양자역학",
+      "url": "https://ko.wikipedia.org/wiki/양자역학",
+      "model": "stepfun-ai/step-5-preview",
+      "date": "2026-12-09",
+      "via": "raw"
     }
   ],
   "runs": [
@@ -86,6 +98,13 @@
     {
       "at": "2026-12-09T05:45:09+09:00",
       "added": 2,
+      "via": [
+        "raw"
+      ]
+    },
+    {
+      "at": "2026-12-09T07:30:10+09:00",
+      "added": 1,
       "via": [
         "raw"
       ]
