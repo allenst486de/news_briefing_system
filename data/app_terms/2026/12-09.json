@@ -1,0 +1,63 @@
+{
+  "date": "2026-12-09",
+  "terms": [
+    {
+      "term": "낙인 효과",
+      "reading": "",
+      "meaning": "특정한 속성이나 행동에 부정적인 평가가 따라붙어 그 대상이 사회적으로 차별받거나 불이익을 받는 현상을 말한다.",
+      "category": "society",
+      "categoryName": "사회",
+      "wikiTitle": "낙인 이론",
+      "url": "https://ko.wikipedia.org/wiki/낙인_이론",
+      "model": "stepfun-ai/step-5-preview",
+      "date": "2026-12-09",
+      "via": "news_terms"
+    },
+    {
+      "term": "사이버 보안",
+      "reading": "",
+      "meaning": "인터넷이나 네트워크에 연결된 정보와 시스템을 무단 접근이나 공격으로부터 보호하는 활동을 말한다.",
+      "category": "it",
+      "categoryName": "IT",
+      "wikiTitle": "컴퓨터 보안",
+      "url": "https://ko.wikipedia.org/wiki/컴퓨터_보안",
+      "model": "stepfun-ai/step-5-preview",
+      "date": "2026-12-09",
+      "via": "news_terms"
+    },
+    {
+      "term": "법치주의",
+      "reading": "",
+      "meaning": "국가의 권력 행사와 사회 질서가 법률에 따라 이루어져야 하며, 누구든 법 앞에 평등하다는 정치 원리를 말한다.",
+      "category": "politics",
+      "categoryName": "정치",
+      "wikiTitle": "법치주의",
+      "url": "https://ko.wikipedia.org/wiki/법치주의",
+      "model": "stepfun-ai/step-5-preview",
+      "date": "2026-12-09",
+      "via": "raw"
+    },
+    {
+      "term": "장내 세균",
+      "reading": "",
+      "meaning": "사람이나 동물의 장 속에 서식하는 세균의 총체를 말하며, 소화와 면역에 관여한다.",
+      "category": "science",
+      "categoryName": "과학",
+      "wikiTitle": "장내미생물군",
+      "url": "https://ko.wikipedia.org/wiki/장내미생물군",
+      "model": "stepfun-ai/step-5-preview",
+      "date": "2026-12-09",
+      "via": "raw"
+    }
+  ],
+  "runs": [
+    {
+      "at": "2026-12-09T04:10:52+09:00",
+      "added": 4,
+      "via": [
+        "news_terms",
+        "raw"
+      ]
+    }
+  ]
+}
