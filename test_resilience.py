@@ -356,6 +356,10 @@ def test_foreign_script_in_summary_is_rejected():
     assert not foreign_leak("이란 美에 7일 휴전안 재제안"), "신문 한자(美)는 허용해야 한다"
     assert foreign_leak("두 달간同居하며")
     assert not foreign_leak("鄭 의원 발언", "鄭 의원이 말했다"), "원문에 있던 한자는 허용"
+    for glued in ("작품도 creations했다", "의원들이 urged했다", "specialized한 조직", "struggles하며"):
+        assert foreign_leak(glued, glued), f"영어 낱말+한국어 어미를 놓쳤다: {glued}"
+    for ok in ("github에 올렸다", "iPhone은 팔렸다", "OpenAI가 발표했다", "AI를 활용했다", "uber한테 물었다"):
+        assert not foreign_leak(ok), f"정상 표기를 막았다: {ok}"
 
 
 def test_terms_keep_one_card_when_names_are_filtered():

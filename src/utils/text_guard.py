@@ -15,9 +15,17 @@ _CJK = re.compile(r"[\u3040-\u30ff\u31f0-\u31ff\u3400-\u4dbf\u4e00-\u9fff\uf900-
 _KANA = re.compile(r"[\u3040-\u30ff\u31f0-\u31ff]")
 PRESS_HANJA = set("美中日北韓英佛獨露伊印與野靑靑檢軍警朝前現新舊故親反非核外總黨政法")
 
+# 번역하다 만 영어 낱말에 한국어 어미가 붙은 것 — 대체 모델(minimax)이 쓴다
+# (2026-12-06~09 발행분: 'birth했다', 'urged했다', 'struggles하며', 'artistry됐다').
+# 소문자로만 된 낱말 + 하다·되다·시키다 활용만 잡는다. 'github에'·'iPhone은'처럼 조사가 붙은
+# 제품명은 정상이라 두고, 원문에 있는 낱말이어도 이 꼴은 번역 실패라 막는다.
+_GLUED_EN = re.compile(r"\b[a-z]{3,}(?=했|됐|하[였며고는다여지게]|한(?!테)|해|되|된|돼|시키|시켰)")
+
 
 def foreign_leak(text: str, source: str = "") -> bool:
-    """원문(source)에 없던 중국어·일본어 글자가 섞였는가"""
+    """원문(source)에 없던 중국어·일본어 글자나, 번역하다 만 영어 낱말이 섞였는가"""
+    if _GLUED_EN.search(text or ""):
+        return True
     for char in _CJK.findall(text or ""):
         if _KANA.match(char):
             if char not in (source or ""):
