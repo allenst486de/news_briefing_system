@@ -1,0 +1,63 @@
+{
+  "date": "2026-12-10",
+  "terms": [
+    {
+      "term": "Licence Fee",
+      "reading": "수신료",
+      "meaning": "방송 수신 기기를 보유한 가구나 사업자가 공영 방송의 운영 재원을 위해 정기적으로 납부하는 요금을 말한다.",
+      "category": "politics",
+      "categoryName": "정치",
+      "wikiTitle": "수신료 징수제",
+      "url": "https://ko.wikipedia.org/wiki/수신료_징수제",
+      "model": "nvidia/nemotron-3-ultra-550b-a55b",
+      "date": "2026-12-10",
+      "via": "news_terms"
+    },
+    {
+      "term": "Structural Color",
+      "reading": "구조색",
+      "meaning": "물질 표면의 미세한 나노 구조가 빛을 간섭·회절시켜 색을 나타내는 현상을 말한다.",
+      "category": "science",
+      "categoryName": "과학",
+      "wikiTitle": "구조색",
+      "url": "https://ko.wikipedia.org/wiki/구조색",
+      "model": "nvidia/nemotron-3-ultra-550b-a55b",
+      "date": "2026-12-10",
+      "via": "news_terms"
+    },
+    {
+      "term": "Dot Plot",
+      "reading": "점도표",
+      "meaning": "두 변수의 관측값을 직교 좌표 평면 위에 점으로 찍어 분포와 상관관계를 시각화하는 그래프를 말한다.",
+      "category": "economy",
+      "categoryName": "경제",
+      "wikiTitle": "점 도표",
+      "url": "https://ko.wikipedia.org/wiki/점_도표",
+      "model": "nvidia/nemotron-3-ultra-550b-a55b",
+      "date": "2026-12-10",
+      "via": "news_terms"
+    },
+    {
+      "term": "재사용 발사체",
+      "reading": "",
+      "meaning": "발사 후 회수하여 다시 쓸 수 있도록 설계된 우주발사체를 말한다.",
+      "category": "science",
+      "categoryName": "과학",
+      "wikiTitle": "재사용 가능 우주발사체",
+      "url": "https://ko.wikipedia.org/wiki/재사용_가능_우주발사체",
+      "model": "nvidia/nemotron-3-ultra-550b-a55b",
+      "date": "2026-12-10",
+      "via": "raw"
+    }
+  ],
+  "runs": [
+    {
+      "at": "2026-12-10T03:35:35+09:00",
+      "added": 4,
+      "via": [
+        "news_terms",
+        "raw"
+      ]
+    }
+  ]
+}
