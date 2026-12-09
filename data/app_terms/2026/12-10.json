@@ -48,6 +48,18 @@
       "model": "nvidia/nemotron-3-ultra-550b-a55b",
       "date": "2026-12-10",
       "via": "raw"
+    },
+    {
+      "term": "유엔 안보리 결의",
+      "reading": "",
+      "meaning": "유엔 안전보장이사회가 국제 평화와 안전을 유지하기 위해 채택하는 구속력 있는 결정을 말한다.",
+      "category": "politics",
+      "categoryName": "정치",
+      "wikiTitle": "유엔 안전 보장 이사회 결의",
+      "url": "https://ko.wikipedia.org/wiki/유엔_안전_보장_이사회_결의",
+      "model": "nvidia/nemotron-3-ultra-550b-a55b",
+      "date": "2026-12-10",
+      "via": "raw"
     }
   ],
   "runs": [
@@ -56,6 +68,13 @@
       "added": 4,
       "via": [
         "news_terms",
+        "raw"
+      ]
+    },
+    {
+      "at": "2026-12-10T05:45:09+09:00",
+      "added": 1,
+      "via": [
         "raw"
       ]
     }
