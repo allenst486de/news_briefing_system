@@ -60,6 +60,18 @@
       "model": "nvidia/nemotron-3-ultra-550b-a55b",
       "date": "2026-12-10",
       "via": "raw"
+    },
+    {
+      "term": "증안펀드",
+      "reading": "",
+      "meaning": "증권시장의 안정을 위해 금융기관들이 공동으로 조성하여 주식을 매입하는 펀드를 말한다.",
+      "category": "economy",
+      "categoryName": "경제",
+      "wikiTitle": "증권시장안정펀드",
+      "url": "https://ko.wikipedia.org/wiki/증권시장안정펀드",
+      "model": "nvidia/nemotron-3-ultra-550b-a55b",
+      "date": "2026-12-10",
+      "via": "raw"
     }
   ],
   "runs": [
@@ -73,6 +85,13 @@
     },
     {
       "at": "2026-12-10T05:45:09+09:00",
+      "added": 1,
+      "via": [
+        "raw"
+      ]
+    },
+    {
+      "at": "2026-12-10T07:30:10+09:00",
       "added": 1,
       "via": [
         "raw"
