@@ -49,7 +49,8 @@ MODEL_LIMITED_STREAK = 3     # 같은 모델에서 429가 이만큼 연달아 �
 # 9/25 추가 — deepseek-v4.1-flash: 대기열이 짧고(뜻풀이 3개 34초) 뜻이 정확하다. glm 뒤, nemotron 앞.
 # nemotron-super 는 9/24 '벤처캐피털'을 it 로 분류하는 등 가장 부정확해 맨 뒤에 둔다.
 # 12/3: deepseek-v4.1-flash·nemotron-3-super가 NVIDIA에서 내려가(410) 남은 모델로 바꿈.
-FALLBACK_MODELS = ["z-ai/glm-5.3-flash", "minimaxai/minimax-m3.1-flash"]
+# 12/10: 기사 번역과 같은 사다리로 맞춤(주력 nemotron-3-ultra, llm_client 주석 참고).
+FALLBACK_MODELS = ["nvidia/nemotron-3.5-super-vl-120b-a12b", "stepfun-ai/step-5-preview"]
 
 _RETRY_AFTER_CAP = 60
 _FATAL_KEY = (401, 403)

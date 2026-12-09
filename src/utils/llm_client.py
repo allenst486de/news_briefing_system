@@ -20,7 +20,7 @@ from .logger import setup_logger
 logger = setup_logger()
 
 NVIDIA_API_URL = "https://integrate.api.nvidia.com/v1/chat/completions"
-NVIDIA_MODEL = "stepfun-ai/step-5-preview"  # NVIDIA NIM 카탈로그에서 모델 폐기/변경 시 갱신 필요
+NVIDIA_MODEL = "nvidia/nemotron-3-ultra-550b-a55b"  # NVIDIA NIM 카탈로그에서 모델 폐기/변경 시 갱신 필요
 
 # ── 클라우드 모델 사다리 ──────────────────────────────────────────────────
 # 2026-09-18부터 나흘 연속 번역·시사용어가 무너졌다. 키도 계정도 멀쩡했고, gemma-4-31b-it
@@ -51,7 +51,16 @@ NVIDIA_MODEL = "stepfun-ai/step-5-preview"  # NVIDIA NIM 카탈로그에서 모�
 #   minimax-m3.1-flash      3/6 · 41초 · 제목에 한자·일본 문장부호 섞음(text_guard가 걸러냄)
 #   nemotron-3.5-lightning  5/6 · 15초 · 빠르지만 차종 오역('이스케이프'→'익스플로러')·배경 창작
 #   glm-5.3-flash(252초)·mistral-large-4(300초 시간초과)·kimi-k3.1-pro(503 과부하)·gemma-3-12b → 0/6
-_DEFAULT_CLOUD_FALLBACKS = ["minimaxai/minimax-m3.1-flash", "nvidia/nemotron-3.5-lightning-30b-a3b"]
+# 2026-12-10: step-5-preview가 하루 50번 안팎 빈 응답을 내 minimax(한자·'urged했다' 섞임)가
+# 대신 번역하는 일이 잦았다. 퇴역 전 gemma-4가 번역한 11/19~21 해외 기사 6건(원문 다시 받음,
+# 상세 포함)으로 다시 비교:
+#   nemotron-3-ultra-550b   11/11 · 6건 109~208초 · 외국 문자 0 · 원문 대조에서 지어 붙인 내용 없음
+#                           (9/21에는 창작이 많아 뺐던 모델 — 이번 비교에선 gemma 수준으로 충실) → 주력
+#   nemotron-3.5-super-vl   6건 31~48초로 가장 빠르고 문장이 좋지만 1~2건씩 한자('广泛')·영어 낱말
+#                           ('compromise했는지')을 섞음(text_guard가 걸러냄) → 대체 1
+#   step-5-preview          같은 6건 묶음에서 300초 시간초과 2/2 → 대체 2
+#   inkling-2-small 0/6(시간초과) · minimax 3/6 · kimi 503 · mistral-large-4 시간초과
+_DEFAULT_CLOUD_FALLBACKS = ["nvidia/nemotron-3.5-super-vl-120b-a12b", "stepfun-ai/step-5-preview"]
 _DEFAULT_LAST_RESORT = []
 
 # 응답 대기(읽기) 상한. gemma는 붐비면 대기열에서 헤더 없이 서 있다가 차례가 오면
@@ -778,7 +787,8 @@ def call_llm_json(system_prompt: str, user_prompt: str, *, retries: int = 2,
 def _try_parse(raw: Optional[str]) -> Optional[Union[dict, list]]:
     if not raw:
         return None
-    for candidate in (raw, _extract_json_block(raw)):
+    block = _extract_json_block(raw)
+    for candidate in (raw, block, _escape_inner_quotes(block or raw)):
         if not candidate:
             continue
         try:
@@ -786,3 +796,29 @@ def _try_parse(raw: Optional[str]) -> Optional[Union[dict, list]]:
         except (json.JSONDecodeError, TypeError):
             continue
     return None
+
+
+_CLOSES_STRING = re.compile(r'\s*(?:[}\]:]|,\s*["{\[]|$)')
+
+
+def _escape_inner_quotes(text: str) -> str:
+    """문자열 값 안에 이스케이프 없이 들어간 큰따옴표를 \\" 로 바꾼다.
+
+    nemotron-3.5-super 가 인용문을 '의원은 "상무장관이 …"라고' 처럼 그대로 넣어 응답 전체가
+    깨졌다(2026-12-10 실측, 6건 묶음이 통째로 실패). 문자열 안의 " 뒤에 , } ] : 가 오지 않으면
+    (',' 는 다음 키 '"' 나 '{' 가 이어질 때만) 닫는 따옴표가 아니라 본문으로 본다.
+    """
+    out, in_str, i = [], False, 0
+    while i < len(text):
+        ch = text[i]
+        if in_str and ch == "\\":
+            out.append(text[i:i + 2]); i += 2; continue
+        if ch == '"':
+            if not in_str:
+                in_str = True
+            elif _CLOSES_STRING.match(text, i + 1):
+                in_str = False
+            else:
+                out.append('\\"'); i += 1; continue
+        out.append(ch); i += 1
+    return "".join(out)

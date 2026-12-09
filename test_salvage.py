@@ -51,6 +51,16 @@ def test_salvage_ignores_braces_inside_strings():
     assert items[0]["id"] == 1
 
 
+def test_unescaped_quotes_inside_strings_are_repaired():
+    """nemotron-3.5-super 가 인용문 큰따옴표를 이스케이프하지 않아 묶음 전체가 깨졌다(12/10)."""
+    raw = ('[{"id": 1, "summary_250": "의원은 "장관이 안보를 해쳤다"고 말했다", "exclude": false},'
+           ' {"id": 2, "summary_250": "정상 \\"인용\\" 문장"}]')
+    items = llm_client._try_parse(raw)
+    assert items and len(items) == 2, f"깨진 따옴표를 못 고쳤다: {items}"
+    assert items[0]["summary_250"] == '의원은 "장관이 안보를 해쳤다"고 말했다'
+    assert items[1]["summary_250"] == '정상 "인용" 문장'
+
+
 def test_salvage_returns_none_without_array():
     assert llm_client._salvage_array("설명만 있고 JSON이 없음") is None
 
@@ -578,6 +588,7 @@ def main():
     test_salvage_truncated_array()
     test_salvage_ignores_braces_inside_strings()
     test_salvage_returns_none_without_array()
+    test_unescaped_quotes_inside_strings_are_repaired()
 
     original = llm_client.call_llm
     llm_client.call_llm = lambda s, u, **k: (
