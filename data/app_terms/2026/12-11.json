@@ -60,6 +60,18 @@
       "model": "nvidia/nemotron-3-ultra-550b-a55b",
       "date": "2026-12-11",
       "via": "raw"
+    },
+    {
+      "term": "디지털 디톡스",
+      "reading": "",
+      "meaning": "스마트폰, 컴퓨터 등 디지털 기기 사용을 자제하거나 중단하여 심신의 피로를 해소하고 일상생활의 균형을 되찾는 활동을 말한다.",
+      "category": "life",
+      "categoryName": "생활",
+      "wikiTitle": "디지털 디톡스",
+      "url": "https://ko.wikipedia.org/wiki/디지털_디톡스",
+      "model": "nvidia/nemotron-3-ultra-550b-a55b",
+      "date": "2026-12-11",
+      "via": "raw"
     }
   ],
   "runs": [
@@ -68,6 +80,13 @@
       "added": 5,
       "via": [
         "news_terms",
+        "raw"
+      ]
+    },
+    {
+      "at": "2026-12-11T05:45:10+09:00",
+      "added": 1,
+      "via": [
         "raw"
       ]
     }
