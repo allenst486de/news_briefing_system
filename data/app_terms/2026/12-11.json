@@ -1,0 +1,75 @@
+{
+  "date": "2026-12-11",
+  "terms": [
+    {
+      "term": "Bilbao effect",
+      "reading": "빌바오 효과",
+      "meaning": "유명 건축가의 독창적인 건물이 지역 경제와 도시 이미지를 활성화하는 현상을 말한다.",
+      "category": "culture",
+      "categoryName": "문화",
+      "wikiTitle": "스타키텍트",
+      "url": "https://ko.wikipedia.org/wiki/스타키텍트",
+      "model": "nvidia/nemotron-3-ultra-550b-a55b",
+      "date": "2026-12-11",
+      "via": "news_terms"
+    },
+    {
+      "term": "경제사회노동위원회",
+      "reading": "",
+      "meaning": "노사정 대표가 참여해 노동 정책과 경제 현안을 논의·합의하는 대통령 직속 사회적 대화 기구를 말한다.",
+      "category": "society",
+      "categoryName": "사회",
+      "wikiTitle": "경제사회노동위원회",
+      "url": "https://ko.wikipedia.org/wiki/경제사회노동위원회",
+      "model": "nvidia/nemotron-3-ultra-550b-a55b",
+      "date": "2026-12-11",
+      "via": "news_terms"
+    },
+    {
+      "term": "HEV",
+      "reading": "하이브리드 차량",
+      "meaning": "내연기관과 전기모터를 함께 동력원으로 사용하는 자동차를 말한다.",
+      "category": "science",
+      "categoryName": "과학",
+      "wikiTitle": "하이브리드 차량",
+      "url": "https://ko.wikipedia.org/wiki/하이브리드_차량",
+      "model": "nvidia/nemotron-3-ultra-550b-a55b",
+      "date": "2026-12-11",
+      "via": "news_terms"
+    },
+    {
+      "term": "에볼라",
+      "reading": "",
+      "meaning": "에볼라 바이러스에 감염되어 발열, 출혈, 장기 부전 등을 일으키는 급성 열성 감염병을 말한다.",
+      "category": "science",
+      "categoryName": "과학",
+      "wikiTitle": "에볼라 출혈열",
+      "url": "https://ko.wikipedia.org/wiki/에볼라_출혈열",
+      "model": "nvidia/nemotron-3-ultra-550b-a55b",
+      "date": "2026-12-11",
+      "via": "raw"
+    },
+    {
+      "term": "North Star",
+      "reading": "북극성",
+      "meaning": "지구의 자전축 연장선상에 위치해 밤하늘에서 거의 움직이지 않고 북쪽을 가리키는 별을 말한다.",
+      "category": "science",
+      "categoryName": "과학",
+      "wikiTitle": "북극성",
+      "url": "https://ko.wikipedia.org/wiki/북극성",
+      "model": "nvidia/nemotron-3-ultra-550b-a55b",
+      "date": "2026-12-11",
+      "via": "raw"
+    }
+  ],
+  "runs": [
+    {
+      "at": "2026-12-11T03:38:04+09:00",
+      "added": 5,
+      "via": [
+        "news_terms",
+        "raw"
+      ]
+    }
+  ]
+}
