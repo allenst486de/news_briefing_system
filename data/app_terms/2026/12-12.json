@@ -24,6 +24,42 @@
       "model": "nvidia/nemotron-3-ultra-550b-a55b",
       "date": "2026-12-12",
       "via": "news_terms"
+    },
+    {
+      "term": "아시안게임",
+      "reading": "",
+      "meaning": "아시아 지역 국가들이 참가하여 4년마다 열리는 종합 스포츠 대회를 말한다.",
+      "category": "culture",
+      "categoryName": "문화",
+      "wikiTitle": "아시안 게임",
+      "url": "https://ko.wikipedia.org/wiki/아시안_게임",
+      "via": "stock",
+      "model": "deepseek-ai/deepseek-v4.1-flash",
+      "date": "2026-12-12"
+    },
+    {
+      "term": "정보통신망법",
+      "reading": "",
+      "meaning": "정보통신망의 이용 촉진과 정보 보호 등에 관한 사항을 규정한 법률을 말한다.",
+      "category": "it",
+      "categoryName": "IT",
+      "wikiTitle": "정보통신망 이용촉진 및 정보보호 등에 관한 법률",
+      "url": "https://ko.wikipedia.org/wiki/정보통신망_이용촉진_및_정보보호_등에_관한_법률",
+      "via": "stock",
+      "model": "deepseek-ai/deepseek-v4.1-flash",
+      "date": "2026-12-12"
+    },
+    {
+      "term": "SFTS",
+      "reading": "중증열성혈소판감소증후군",
+      "meaning": "진드기에 물려 발생하며 발열과 혈소판 감소를 일으키는 바이러스성 감염병을 말한다.",
+      "category": "life",
+      "categoryName": "생활",
+      "wikiTitle": "중증열성혈소판감소증후군",
+      "url": "https://ko.wikipedia.org/wiki/중증열성혈소판감소증후군",
+      "via": "stock",
+      "model": "deepseek-ai/deepseek-v4.1-flash",
+      "date": "2026-12-12"
     }
   ],
   "runs": [
@@ -32,6 +68,13 @@
       "added": 2,
       "via": [
         "news_terms"
+      ]
+    },
+    {
+      "at": "2026-12-12T07:30:03+09:00",
+      "added": 3,
+      "via": [
+        "stock"
       ]
     }
   ]
