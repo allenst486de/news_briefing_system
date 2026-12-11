@@ -1,0 +1,38 @@
+{
+  "date": "2026-12-12",
+  "terms": [
+    {
+      "term": "Hemp",
+      "reading": "헴프",
+      "meaning": "대마초와 같은 종이지만 환각 성분(THC)이 극히 낮아 산업용 섬유, 종이, 식품, 화장품 원료 등으로 재배·이용되는 대마 품종을 말한다.",
+      "category": "society",
+      "categoryName": "사회",
+      "wikiTitle": "헴프",
+      "url": "https://ko.wikipedia.org/wiki/헴프",
+      "model": "nvidia/nemotron-3-ultra-550b-a55b",
+      "date": "2026-12-12",
+      "via": "news_terms"
+    },
+    {
+      "term": "HBM3E",
+      "reading": "",
+      "meaning": "HBM(고대역 메모리) 3세대 제품의 성능을 높인 확장 버전으로, 데이터 처리 속도와 전력 효율을 개선한 고성능 메모리 반도체를 말한다.",
+      "category": "it",
+      "categoryName": "IT",
+      "wikiTitle": "고대역 메모리",
+      "url": "https://ko.wikipedia.org/wiki/고대역_메모리",
+      "model": "nvidia/nemotron-3-ultra-550b-a55b",
+      "date": "2026-12-12",
+      "via": "news_terms"
+    }
+  ],
+  "runs": [
+    {
+      "at": "2026-12-12T03:38:31+09:00",
+      "added": 2,
+      "via": [
+        "news_terms"
+      ]
+    }
+  ]
+}
