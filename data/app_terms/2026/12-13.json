@@ -1,0 +1,123 @@
+{
+  "date": "2026-12-13",
+  "terms": [
+    {
+      "term": "Think tank",
+      "reading": "싱크탱크",
+      "meaning": "정책 수립에 필요한 정보와 대안을 연구·제공하는 전문 연구 기관을 말한다.",
+      "category": "politics",
+      "categoryName": "정치",
+      "wikiTitle": "싱크탱크",
+      "url": "https://ko.wikipedia.org/wiki/싱크탱크",
+      "model": "nvidia/nemotron-3-ultra-550b-a55b",
+      "date": "2026-12-13",
+      "via": "news_terms"
+    },
+    {
+      "term": "힉스 보손",
+      "reading": "",
+      "meaning": "입자 물리학의 표준 모형에서 다른 입자들에게 질량을 부여하는 메커니즘과 관련된 기본 입자를 말한다.",
+      "category": "science",
+      "categoryName": "과학",
+      "wikiTitle": "힉스 보손",
+      "url": "https://ko.wikipedia.org/wiki/힉스_보손",
+      "model": "nvidia/nemotron-3-ultra-550b-a55b",
+      "date": "2026-12-13",
+      "via": "news_terms"
+    },
+    {
+      "term": "USTR",
+      "reading": "무역대표부",
+      "meaning": "미국 대통령 직속으로 통상 정책 수립과 교섭을 총괄하는 행정 기관을 말한다.",
+      "category": "economy",
+      "categoryName": "경제",
+      "wikiTitle": "미국 무역대표부",
+      "url": "https://ko.wikipedia.org/wiki/미국_무역대표부",
+      "model": "nvidia/nemotron-3-ultra-550b-a55b",
+      "date": "2026-12-13",
+      "via": "news_terms"
+    },
+    {
+      "term": "열전도도",
+      "reading": "",
+      "meaning": "물질이 열을 전도하는 능력을 나타내는 물리량으로, 단위 면적당 단위 시간당 온도 기울기에 비례하는 열유량을 말한다.",
+      "category": "science",
+      "categoryName": "과학",
+      "wikiTitle": "열전도율",
+      "url": "https://ko.wikipedia.org/wiki/열전도율",
+      "model": "nvidia/nemotron-3-ultra-550b-a55b",
+      "date": "2026-12-13",
+      "via": "news_terms"
+    },
+    {
+      "term": "Mortgage",
+      "reading": "모기지",
+      "meaning": "부동산 등을 담보로 제공하고 자금을 빌리는 대출 방식 또는 그 담보권 자체를 말한다.",
+      "category": "economy",
+      "categoryName": "경제",
+      "wikiTitle": "모기지 론",
+      "url": "https://ko.wikipedia.org/wiki/모기지_론",
+      "model": "nvidia/nemotron-3-ultra-550b-a55b",
+      "date": "2026-12-13",
+      "via": "news_terms"
+    },
+    {
+      "term": "피싱",
+      "reading": "",
+      "meaning": "전자우편이나 문자메시지 등으로 신뢰할 수 있는 기관을 가장해 개인정보나 금융정보를 빼내는 범죄 수법을 말한다.",
+      "category": "society",
+      "categoryName": "사회",
+      "wikiTitle": "피싱",
+      "url": "https://ko.wikipedia.org/wiki/피싱",
+      "model": "nvidia/nemotron-3-ultra-550b-a55b",
+      "date": "2026-12-13",
+      "via": "raw"
+    },
+    {
+      "term": "폴스타",
+      "reading": "",
+      "meaning": "볼보자동차그룹과 지리자동차그룹이 합작해 설립한 고성능 전기자동차 브랜드를 말한다.",
+      "category": "economy",
+      "categoryName": "경제",
+      "wikiTitle": "폴스타",
+      "url": "https://ko.wikipedia.org/wiki/폴스타",
+      "model": "nvidia/nemotron-3-ultra-550b-a55b",
+      "date": "2026-12-13",
+      "via": "raw"
+    },
+    {
+      "term": "저작권 침해",
+      "reading": "",
+      "meaning": "저작권자의 허락 없이 저작물을 복제, 배포, 공연, 공중송신 등 저작권법이 보호하는 방식으로 이용하는 행위를 말한다.",
+      "category": "it",
+      "categoryName": "IT",
+      "wikiTitle": "저작권 침해",
+      "url": "https://ko.wikipedia.org/wiki/저작권_침해",
+      "model": "nvidia/nemotron-3-ultra-550b-a55b",
+      "date": "2026-12-13",
+      "via": "raw"
+    },
+    {
+      "term": "전력망",
+      "reading": "",
+      "meaning": "발전소에서 생산된 전기를 변전소와 송전선, 배전선을 통해 수요자에게 전달하는 설비와 체계를 말한다.",
+      "category": "science",
+      "categoryName": "과학",
+      "wikiTitle": "전력 계통",
+      "url": "https://ko.wikipedia.org/wiki/전력_계통",
+      "model": "nvidia/nemotron-3-ultra-550b-a55b",
+      "date": "2026-12-13",
+      "via": "raw"
+    }
+  ],
+  "runs": [
+    {
+      "at": "2026-12-13T04:20:42+09:00",
+      "added": 9,
+      "via": [
+        "news_terms",
+        "raw"
+      ]
+    }
+  ]
+}
