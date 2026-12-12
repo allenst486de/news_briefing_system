@@ -108,6 +108,18 @@
       "model": "nvidia/nemotron-3-ultra-550b-a55b",
       "date": "2026-12-13",
       "via": "raw"
+    },
+    {
+      "term": "지구넘이",
+      "reading": "",
+      "meaning": "지구 표면을 기어 다니는 곤충이나 작은 동물을 뜻한다.",
+      "category": "science",
+      "categoryName": "과학",
+      "wikiTitle": "지구넘이",
+      "url": "https://ko.wikipedia.org/wiki/지구넘이",
+      "model": "nvidia/nemotron-3-ultra-550b-a55b",
+      "date": "2026-12-13",
+      "via": "raw"
     }
   ],
   "runs": [
@@ -116,6 +128,13 @@
       "added": 9,
       "via": [
         "news_terms",
+        "raw"
+      ]
+    },
+    {
+      "at": "2026-12-13T05:45:04+09:00",
+      "added": 1,
+      "via": [
         "raw"
       ]
     }
