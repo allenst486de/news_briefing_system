@@ -60,6 +60,18 @@
       "model": "nvidia/nemotron-3-ultra-550b-a55b",
       "date": "2026-12-14",
       "via": "raw"
+    },
+    {
+      "term": "토큰증권",
+      "reading": "",
+      "meaning": "블록체인 기술을 이용해 발행·유통되는 디지털 형태의 증권을 뜻한다.",
+      "category": "it",
+      "categoryName": "IT",
+      "wikiTitle": "토큰증권",
+      "url": "https://ko.wikipedia.org/wiki/토큰증권",
+      "model": "nvidia/nemotron-3-ultra-550b-a55b",
+      "date": "2026-12-14",
+      "via": "raw"
     }
   ],
   "runs": [
@@ -68,6 +80,13 @@
       "added": 5,
       "via": [
         "news_terms",
+        "raw"
+      ]
+    },
+    {
+      "at": "2026-12-14T05:45:07+09:00",
+      "added": 1,
+      "via": [
         "raw"
       ]
     }
