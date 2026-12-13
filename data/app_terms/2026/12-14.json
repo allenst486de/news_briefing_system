@@ -72,6 +72,42 @@
       "model": "nvidia/nemotron-3-ultra-550b-a55b",
       "date": "2026-12-14",
       "via": "raw"
+    },
+    {
+      "term": "그린수소",
+      "reading": "",
+      "meaning": "재생에너지로 생산한 전기로 물을 분해해 만드는 이산화탄소 배출이 없는 수소를 말한다.",
+      "category": "science",
+      "categoryName": "과학",
+      "wikiTitle": "그린 수소",
+      "url": "https://ko.wikipedia.org/wiki/그린_수소",
+      "model": "nvidia/nemotron-3-ultra-550b-a55b",
+      "date": "2026-12-14",
+      "via": "raw"
+    },
+    {
+      "term": "전수조사",
+      "reading": "",
+      "meaning": "조사 대상 전체를 빠짐없이 살펴보는 조사 방법을 말한다.",
+      "category": "society",
+      "categoryName": "사회",
+      "wikiTitle": "전수조사",
+      "url": "https://ko.wikipedia.org/wiki/전수조사",
+      "model": "nvidia/nemotron-3-ultra-550b-a55b",
+      "date": "2026-12-14",
+      "via": "raw"
+    },
+    {
+      "term": "70mm 필름",
+      "reading": "",
+      "meaning": "폭 70밀리미터의 영화 필름으로, 일반 35밀리미터 필름보다 화질과 음질이 뛰어난 대형 포맷을 말한다.",
+      "category": "culture",
+      "categoryName": "문화",
+      "wikiTitle": "70mm 필름",
+      "url": "https://ko.wikipedia.org/wiki/70mm_필름",
+      "model": "nvidia/nemotron-3-ultra-550b-a55b",
+      "date": "2026-12-14",
+      "via": "raw"
     }
   ],
   "runs": [
@@ -86,6 +122,13 @@
     {
       "at": "2026-12-14T05:45:07+09:00",
       "added": 1,
+      "via": [
+        "raw"
+      ]
+    },
+    {
+      "at": "2026-12-14T07:30:12+09:00",
+      "added": 3,
       "via": [
         "raw"
       ]
