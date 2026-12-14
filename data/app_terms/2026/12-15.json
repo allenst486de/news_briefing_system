@@ -1,0 +1,135 @@
+{
+  "date": "2026-12-15",
+  "terms": [
+    {
+      "term": "NES, Night Eating Syndrome",
+      "reading": "야식증후군",
+      "meaning": "저녁 이후나 야간에 과도하게 음식을 섭취하고 수면 중에도 깨어나 먹는 증상이 반복되는 질환을 말한다.",
+      "category": "life",
+      "categoryName": "생활",
+      "wikiTitle": "야식증",
+      "url": "https://ko.wikipedia.org/wiki/야식증",
+      "model": "nvidia/nemotron-3-ultra-550b-a55b",
+      "date": "2026-12-15",
+      "via": "news_terms"
+    },
+    {
+      "term": "End-to-End Encryption",
+      "reading": "종단간 암호화",
+      "meaning": "데이터를 보낸 사람과 받는 사람만 내용을 볼 수 있도록 송신자 단말에서 암호화해 수신자 단말에서만 복호화하는 방식을 말한다.",
+      "category": "it",
+      "categoryName": "IT",
+      "wikiTitle": "단대단 암호화",
+      "url": "https://ko.wikipedia.org/wiki/단대단_암호화",
+      "model": "nvidia/nemotron-3-ultra-550b-a55b",
+      "date": "2026-12-15",
+      "via": "news_terms"
+    },
+    {
+      "term": "SGLT2 억제제",
+      "reading": "",
+      "meaning": "신장에서 포도당 재흡수를 담당하는 SGLT2 단백질을 억제해 소변으로 당을 배출시킴으로써 혈당을 낮추는 당뇨병 치료제를 말한다.",
+      "category": "science",
+      "categoryName": "과학",
+      "wikiTitle": "SGLT2 억제제",
+      "url": "https://ko.wikipedia.org/wiki/SGLT2_억제제",
+      "model": "nvidia/nemotron-3-ultra-550b-a55b",
+      "date": "2026-12-15",
+      "via": "news_terms"
+    },
+    {
+      "term": "복막투석",
+      "reading": "",
+      "meaning": "복막을 투석막으로 이용해 복강 내에 투석액을 넣고 노폐물과 수분을 제거하는 신대체 요법을 말한다.",
+      "category": "life",
+      "categoryName": "생활",
+      "wikiTitle": "복막투석",
+      "url": "https://ko.wikipedia.org/wiki/복막투석",
+      "model": "nvidia/nemotron-3-ultra-550b-a55b",
+      "date": "2026-12-15",
+      "via": "news_terms"
+    },
+    {
+      "term": "핵연료 재처리",
+      "reading": "",
+      "meaning": "사용 후 핵연료에서 재사용 가능한 물질을 분리 추출하는 과정을 말한다.",
+      "category": "science",
+      "categoryName": "과학",
+      "wikiTitle": "핵연료 재처리",
+      "url": "https://ko.wikipedia.org/wiki/핵연료_재처리",
+      "model": "nvidia/nemotron-3-ultra-550b-a55b",
+      "date": "2026-12-15",
+      "via": "raw"
+    },
+    {
+      "term": "K-ETA",
+      "reading": "전자여행허가",
+      "meaning": "사증 면제 대상 외국인이 한국 입국 전 온라인으로 여행 허가를 받는 제도를 말한다.",
+      "category": "society",
+      "categoryName": "사회",
+      "wikiTitle": "전자사증",
+      "url": "https://ko.wikipedia.org/wiki/전자사증",
+      "model": "nvidia/nemotron-3-ultra-550b-a55b",
+      "date": "2026-12-15",
+      "via": "raw"
+    },
+    {
+      "term": "악액질",
+      "reading": "",
+      "meaning": "만성 질환으로 인해 체중 감소와 근육 위축이 동반되는 대사 장애 증후군을 말한다.",
+      "category": "life",
+      "categoryName": "생활",
+      "wikiTitle": "악액질",
+      "url": "https://ko.wikipedia.org/wiki/악액질",
+      "model": "nvidia/nemotron-3-ultra-550b-a55b",
+      "date": "2026-12-15",
+      "via": "raw"
+    },
+    {
+      "term": "보안 취약점",
+      "reading": "",
+      "meaning": "소프트웨어나 시스템에 존재하는 보안상 결함이나 약점을 말한다.",
+      "category": "it",
+      "categoryName": "IT",
+      "wikiTitle": "보안 취약점",
+      "url": "https://ko.wikipedia.org/wiki/보안_취약점",
+      "model": "nvidia/nemotron-3-ultra-550b-a55b",
+      "date": "2026-12-15",
+      "via": "raw"
+    },
+    {
+      "term": "FSB",
+      "reading": "러시아 연방보안국",
+      "meaning": "러시아의 대내외 안보와 정보 활동을 담당하는 연방보안기관을 말한다.",
+      "category": "world",
+      "categoryName": "국제",
+      "wikiTitle": "러시아 연방보안국",
+      "url": "https://ko.wikipedia.org/wiki/러시아_연방보안국",
+      "model": "nvidia/nemotron-3-ultra-550b-a55b",
+      "date": "2026-12-15",
+      "via": "raw"
+    },
+    {
+      "term": "노동권",
+      "reading": "",
+      "meaning": "노동자가 인간다운 삶을 영위하기 위해 노동 조건의 결정과 개선에 참여할 권리를 말한다.",
+      "category": "society",
+      "categoryName": "사회",
+      "wikiTitle": "노동권",
+      "url": "https://ko.wikipedia.org/wiki/노동권",
+      "model": "nvidia/nemotron-3-ultra-550b-a55b",
+      "date": "2026-12-15",
+      "via": "raw"
+    }
+  ],
+  "runs": [
+    {
+      "at": "2026-12-15T03:38:35+09:00",
+      "added": 10,
+      "via": [
+        "news_terms",
+        "raw"
+      ]
+    }
+  ]
+}
