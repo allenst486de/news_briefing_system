@@ -1,0 +1,111 @@
+{
+  "date": "2026-12-16",
+  "terms": [
+    {
+      "term": "MIKTA",
+      "reading": "믹타",
+      "meaning": "멕시코, 인도네시아, 한국, 터키, 오스트레일리아 5개 중견국이 결성한 협의체를 말한다.",
+      "category": "politics",
+      "categoryName": "정치",
+      "wikiTitle": "MIKTA",
+      "url": "https://ko.wikipedia.org/wiki/MIKTA",
+      "model": "nvidia/nemotron-3-ultra-550b-a55b",
+      "date": "2026-12-16",
+      "via": "news_terms"
+    },
+    {
+      "term": "Memory semiconductor",
+      "reading": "메모리 반도체",
+      "meaning": "데이터를 저장하고 유지하는 기능을 하는 반도체 소자를 말한다.",
+      "category": "it",
+      "categoryName": "IT",
+      "wikiTitle": "반도체 메모리",
+      "url": "https://ko.wikipedia.org/wiki/반도체_메모리",
+      "model": "nvidia/nemotron-3-ultra-550b-a55b",
+      "date": "2026-12-16",
+      "via": "news_terms"
+    },
+    {
+      "term": "공시지가",
+      "reading": "",
+      "meaning": "국토교통부 장관이 조사·평가하여 공시하는 단위 면적당 토지 가격을 말한다.",
+      "category": "economy",
+      "categoryName": "경제",
+      "wikiTitle": "공시지가",
+      "url": "https://ko.wikipedia.org/wiki/공시지가",
+      "model": "nvidia/nemotron-3-ultra-550b-a55b",
+      "date": "2026-12-16",
+      "via": "news_terms"
+    },
+    {
+      "term": "Agent-Based Model",
+      "reading": "행위자 기반 모형",
+      "meaning": "자율적인 행위자들의 상호작용을 시뮬레이션하여 복잡계 현상을 분석하는 계산 모형을 말한다.",
+      "category": "science",
+      "categoryName": "과학",
+      "wikiTitle": "행위자 기반 모형",
+      "url": "https://ko.wikipedia.org/wiki/행위자_기반_모형",
+      "model": "nvidia/nemotron-3-ultra-550b-a55b",
+      "date": "2026-12-16",
+      "via": "news_terms"
+    },
+    {
+      "term": "마운자로",
+      "reading": "",
+      "meaning": "제2형 당뇨병 및 비만 치료에 쓰이는 티르제파타이드 성분 주사제의 상품명을 말한다.",
+      "category": "life",
+      "categoryName": "생활",
+      "wikiTitle": "티르제파타이드",
+      "url": "https://ko.wikipedia.org/wiki/티르제파타이드",
+      "model": "nvidia/nemotron-3-ultra-550b-a55b",
+      "date": "2026-12-16",
+      "via": "raw"
+    },
+    {
+      "term": "과학기술유공자",
+      "reading": "",
+      "meaning": "과학기술 발전에 현저히 공헌한 사람으로서 국가가 지정하여 예우하는 사람을 말한다.",
+      "category": "science",
+      "categoryName": "과학",
+      "wikiTitle": "과학기술유공자",
+      "url": "https://ko.wikipedia.org/wiki/과학기술유공자",
+      "model": "nvidia/nemotron-3-ultra-550b-a55b",
+      "date": "2026-12-16",
+      "via": "raw"
+    },
+    {
+      "term": "EUV",
+      "reading": "극자외선",
+      "meaning": "파장이 10~124나노미터인 전자기파로, 반도체 미세 공정용 노광 기술에 쓰인다.",
+      "category": "science",
+      "categoryName": "과학",
+      "wikiTitle": "극자외선",
+      "url": "https://ko.wikipedia.org/wiki/극자외선",
+      "model": "nvidia/nemotron-3-ultra-550b-a55b",
+      "date": "2026-12-16",
+      "via": "raw"
+    },
+    {
+      "term": "임의동행",
+      "reading": "",
+      "meaning": "수사기관이 피의자를 체포하지 않고 자발적인 동의를 얻어 수사기관으로 데리고 가는 것을 말한다.",
+      "category": "society",
+      "categoryName": "사회",
+      "wikiTitle": "임의동행",
+      "url": "https://ko.wikipedia.org/wiki/임의동행",
+      "model": "nvidia/nemotron-3-ultra-550b-a55b",
+      "date": "2026-12-16",
+      "via": "raw"
+    }
+  ],
+  "runs": [
+    {
+      "at": "2026-12-16T03:36:54+09:00",
+      "added": 8,
+      "via": [
+        "news_terms",
+        "raw"
+      ]
+    }
+  ]
+}
