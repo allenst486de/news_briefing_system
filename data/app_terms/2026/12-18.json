@@ -84,6 +84,18 @@
       "model": "nvidia/nemotron-3-ultra-550b-a55b",
       "date": "2026-12-18",
       "via": "raw"
+    },
+    {
+      "term": "국보",
+      "reading": "",
+      "meaning": "국가에서 보물로 지정한 문화재 가운데 역사적·예술적·학술적 가치가 매우 뛰어나 인류 문화의 관점에서 볼 때 그 가치가 크고 드문 것을 말한다.",
+      "category": "culture",
+      "categoryName": "문화",
+      "wikiTitle": "국보",
+      "url": "https://ko.wikipedia.org/wiki/국보",
+      "model": "nvidia/nemotron-3-ultra-550b-a55b",
+      "date": "2026-12-18",
+      "via": "raw"
     }
   ],
   "runs": [
@@ -98,6 +110,13 @@
     {
       "at": "2026-12-18T05:45:08+09:00",
       "added": 2,
+      "via": [
+        "raw"
+      ]
+    },
+    {
+      "at": "2026-12-18T07:30:08+09:00",
+      "added": 1,
       "via": [
         "raw"
       ]
