@@ -60,6 +60,30 @@
       "model": "nvidia/nemotron-3-ultra-550b-a55b",
       "date": "2026-12-18",
       "via": "raw"
+    },
+    {
+      "term": "상원",
+      "reading": "",
+      "meaning": "양원제 의회에서 하원과 함께 입법권을 구성하는 상위 의회를 말한다.",
+      "category": "politics",
+      "categoryName": "정치",
+      "wikiTitle": "상원",
+      "url": "https://ko.wikipedia.org/wiki/상원",
+      "model": "nvidia/nemotron-3-ultra-550b-a55b",
+      "date": "2026-12-18",
+      "via": "raw"
+    },
+    {
+      "term": "소세포폐암",
+      "reading": "",
+      "meaning": "폐암의 한 종류로, 암세포 크기가 작고 증식 속도가 빠르며 전이가 잘 되는 악성 종양을 말한다.",
+      "category": "science",
+      "categoryName": "과학",
+      "wikiTitle": "소세포암종",
+      "url": "https://ko.wikipedia.org/wiki/소세포암종",
+      "model": "nvidia/nemotron-3-ultra-550b-a55b",
+      "date": "2026-12-18",
+      "via": "raw"
     }
   ],
   "runs": [
@@ -68,6 +92,13 @@
       "added": 5,
       "via": [
         "news_terms",
+        "raw"
+      ]
+    },
+    {
+      "at": "2026-12-18T05:45:08+09:00",
+      "added": 2,
+      "via": [
         "raw"
       ]
     }
