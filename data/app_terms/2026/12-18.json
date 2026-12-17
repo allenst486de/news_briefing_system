@@ -1,0 +1,75 @@
+{
+  "date": "2026-12-18",
+  "terms": [
+    {
+      "term": "스태그플레이션",
+      "reading": "",
+      "meaning": "경제 성장이 정체되고 실업이 증가하는 가운데 물가 상승이 동시에 발생하는 현상을 말한다.",
+      "category": "economy",
+      "categoryName": "경제",
+      "wikiTitle": "스태그플레이션",
+      "url": "https://ko.wikipedia.org/wiki/스태그플레이션",
+      "model": "nvidia/nemotron-3-ultra-550b-a55b",
+      "date": "2026-12-18",
+      "via": "news_terms"
+    },
+    {
+      "term": "재생에너지",
+      "reading": "",
+      "meaning": "햇빛, 바람, 물, 지열, 생물 유기체 등 자연적으로 재생 가능한 에너지원을 이용해 생산하는 에너지를 말한다.",
+      "category": "science",
+      "categoryName": "과학",
+      "wikiTitle": "재생 가능 에너지",
+      "url": "https://ko.wikipedia.org/wiki/재생_가능_에너지",
+      "model": "nvidia/nemotron-3-ultra-550b-a55b",
+      "date": "2026-12-18",
+      "via": "news_terms"
+    },
+    {
+      "term": "시국선언",
+      "reading": "",
+      "meaning": "사회적·정치적 현안에 대해 지식인·종교인·시민단체 등이 입장을 밝히는 공개 선언을 말한다.",
+      "category": "society",
+      "categoryName": "사회",
+      "wikiTitle": "시국선언",
+      "url": "https://ko.wikipedia.org/wiki/시국선언",
+      "model": "nvidia/nemotron-3-ultra-550b-a55b",
+      "date": "2026-12-18",
+      "via": "raw"
+    },
+    {
+      "term": "Pickleball",
+      "reading": "피클볼",
+      "meaning": "테니스·배드민턴·탁구 요소를 결합한 라켓 스포츠로, 작은 코트에서 플라스틱 공을 주고받는 경기를 말한다.",
+      "category": "life",
+      "categoryName": "생활",
+      "wikiTitle": "피클볼",
+      "url": "https://ko.wikipedia.org/wiki/피클볼",
+      "model": "nvidia/nemotron-3-ultra-550b-a55b",
+      "date": "2026-12-18",
+      "via": "raw"
+    },
+    {
+      "term": "생명정치",
+      "reading": "",
+      "meaning": "권력이 인구의 생명·건강·신체를 관리·통제하는 정치 기제를 뜻한다.",
+      "category": "culture",
+      "categoryName": "문화",
+      "wikiTitle": "생명정치",
+      "url": "https://ko.wikipedia.org/wiki/생명정치",
+      "model": "nvidia/nemotron-3-ultra-550b-a55b",
+      "date": "2026-12-18",
+      "via": "raw"
+    }
+  ],
+  "runs": [
+    {
+      "at": "2026-12-18T03:36:22+09:00",
+      "added": 5,
+      "via": [
+        "news_terms",
+        "raw"
+      ]
+    }
+  ]
+}
