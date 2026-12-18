@@ -60,6 +60,42 @@
       "model": "nvidia/nemotron-3-ultra-550b-a55b",
       "date": "2026-12-19",
       "via": "raw"
+    },
+    {
+      "term": "Recall",
+      "reading": "재현율",
+      "meaning": "전체 실제 정답 데이터 중에서 모델이 정답으로 맞춘 비율을 뜻한다.",
+      "category": "it",
+      "categoryName": "IT",
+      "wikiTitle": "정밀도와 재현율",
+      "url": "https://ko.wikipedia.org/wiki/정밀도와_재현율",
+      "model": "nvidia/nemotron-3-ultra-550b-a55b",
+      "date": "2026-12-19",
+      "via": "news_terms"
+    },
+    {
+      "term": "사유지",
+      "reading": "",
+      "meaning": "개인이나 법인이 소유하여 자유롭게 처분할 수 있는 토지를 말한다.",
+      "category": "economy",
+      "categoryName": "경제",
+      "wikiTitle": "사유재산",
+      "url": "https://ko.wikipedia.org/wiki/사유재산",
+      "model": "nvidia/nemotron-3-ultra-550b-a55b",
+      "date": "2026-12-19",
+      "via": "raw"
+    },
+    {
+      "term": "독일 연방참사원",
+      "reading": "",
+      "meaning": "독일의 16개 주 정부를 대표하는 상원 의회를 말한다.",
+      "category": "politics",
+      "categoryName": "정치",
+      "wikiTitle": "독일 연방상원",
+      "url": "https://ko.wikipedia.org/wiki/독일_연방상원",
+      "model": "nvidia/nemotron-3-ultra-550b-a55b",
+      "date": "2026-12-19",
+      "via": "raw"
     }
   ],
   "runs": [
@@ -67,6 +103,14 @@
       "at": "2026-12-19T03:34:53+09:00",
       "added": 5,
       "via": [
+        "raw"
+      ]
+    },
+    {
+      "at": "2026-12-19T05:45:11+09:00",
+      "added": 3,
+      "via": [
+        "news_terms",
         "raw"
       ]
     }
