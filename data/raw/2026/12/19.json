@@ -1,0 +1,2438 @@
+{
+  "date": "2026-12-19",
+  "categories": {
+    "politics": {
+      "domestic": [
+        {
+          "title": "고려대생 2000여 명 밤샘 총회…조희대 대법원장 탄핵소추 규탄 결의",
+          "link": "https://www.donga.com/news/Society/article/all/20261219/135229048/2",
+          "published": "2026-12-18T16:40:00+00:00",
+          "summary": "고려대 학생 2201명 중 2166명(98.4%)이 참여한 학생총회에서 조희대 대법원장 탄핵소추를 규탄하는 결의안을 채택했다. 전날 오후 6시 30분부터 이튿날 새벽 3시 37분까지 약 9시간 동안 중앙광장에서 진행됐으며, 2024년 12월 윤석열 전 대통령 비상계엄 반대 총회 이후 처음 열린 정치 현안 총회다.",
+          "source": "동아일보",
+          "category": "politics",
+          "is_important": true
+        },
+        {
+          "title": "이재명 대통령 지지율 31%로 취임 후 최저…부정 평가 61% 첫 돌파",
+          "link": "https://www.donga.com/news/Politics/article/all/20261218/135229042/2",
+          "published": "2026-12-18T16:40:00+00:00",
+          "summary": "한국갤럽 조사에서 이재명 대통령 직무 긍정 평가가 31%로 취임 후 최저치를 기록했고, 부정 평가는 61%로 처음 60%를 넘었다. 조희대 대법원장 탄핵 추진과 한준호 장관 임명 여파로 풀이된다.",
+          "source": "동아일보",
+          "category": "politics",
+          "is_important": true
+        },
+        {
+          "title": "일본, '안보 3대 문서' 개정안 의결…핵추진 잠수함 도입 검토 공식화",
+          "link": "https://www.donga.com/news/Inter/article/all/20261218/135229038/2",
+          "published": "2026-12-18T16:40:00+00:00",
+          "summary": "일본 정부가 18일 각의에서 '안보 3대 문서' 개정안을 의결했다. 2022년 이후 4년 만의 개정으로, 핵추진 잠수함 도입 여부를 2027년 회계연도 중 결론 내기로 목표를 명시했다. 다카이치 사나에 총리는 방위상 큰 이점이 있다며 도입 의욕을 보였다. 비핵 3원칙은 정책 방침으로 유지하되, 미국 핵자산 반입 예외 조항은 자민당 내 반발로 제외했다. 향후 5년간 방위비는 기존 계획보다 약 54% 늘어난 66조 3천억 엔 규모로 책정됐다. 독도 영유권 억지 주장도 문서에 계속 담겼다.",
+          "source": "동아일보",
+          "category": "politics",
+          "is_important": true
+        },
+        {
+          "title": "국민의힘 서울역 집회…장동혁·한동훈 갈등 재점화",
+          "link": "https://www.yonhapnewstv.co.kr/news/MYH20261219002141BCU",
+          "published": "2026-12-18T15:21:42+00:00",
+          "summary": "국민의힘이 서울역에서 대법원장 탄핵소추에 반대하는 국민저항 집회를 열었다. 고려대 학생 결의안에 경의를 표했으나, 장동혁 대표가 한동훈 의원 관련 '당원 게시판 사건' 새 증거를 공개하며 내부 갈등이 재점화됐다. 장 대표는 한 의원 측이 다중 아이디로 여론조작을 시도했다고 주장했고, 친한계는 당 위기 상황에서 내부 분열을 비판했다.",
+          "source": "연합뉴스TV",
+          "category": "politics",
+          "is_important": true
+        },
+        {
+          "title": "민주당·여당 지지율 동반 최저치…대학가 총회 확산 등 정국 불안",
+          "link": "https://www.yonhapnewstv.co.kr/news/MYH20261218225327hNV",
+          "published": "2026-12-18T13:53:29+00:00",
+          "summary": "갤럽 조사에서 대통령 지지율이 3주 새 10%p 하락해 31%를 기록했고, 국민의힘 지지도가 출범 후 처음 민주당을 오차범위 내 앞섰다. 여당 중도층 지지율도 11%p 급락했다. 민주당은 텃밭 호남에서 지도부 향한 공개 비판이 터져 나왔고, 박지원 의원은 정청래 의원 논란에 단호한 처리를 요구했다. 고려대 학생들이 대법원장 탄핵 비판 성명을 의결하는 등 대학가 반발도 확산 중이다. 국민의힘 내부에선 한동훈 의원 제명 가처분 심문과 당원 게시판 증거 공개 등 내홍이 이어지고 있다.",
+          "source": "연합뉴스TV",
+          "category": "politics",
+          "is_important": true
+        },
+        {
+          "title": "이명박 전 대통령 \"보수 통합해 이재명 정부 맞서 총공격 나서야\"",
+          "link": "https://www.hankyung.com/article/2026121897977",
+          "published": "2026-12-18T13:36:55+00:00",
+          "summary": "이명박 전 대통령이 친이계 인사 30여 명과 오찬에서 보수진영 통합을 강조하며 이재명 정부에 맞서 총공격을 주문했다. 정 안 되는 사람은 떼고 가야 한다며 분수 모르고 대선 생각하는 인사와 결별 필요성도 언급했다. 나경원 의원 등도 참석해 과거 보수정부 성과를 재조명하며 현 정부를 비판했다.",
+          "source": "한국경제",
+          "category": "politics",
+          "is_important": true
+        },
+        {
+          "title": "정부, 일본 총괄공사·방위주재관 초치…독도 표기 항의",
+          "link": "https://www.khan.co.kr/article/202612181848001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=politic_news",
+          "published": "2026-12-18T09:48:00+00:00",
+          "summary": "외교부와 국방부가 일본 정부의 개정 안보 3문서 독도 영유권 표기에 항의하기 위해 추조 가즈오 주한 일본대사관 총괄공사와 나가요시 다케시 방위주재관을 각각 초치했다. 정부는 독도가 대한민국 고유 영토임을 재확인하며 즉각 철회를 촉구했다. 일본은 국가안전보장전략에서 독도를 '다케시마'로 표기했다.",
+          "source": "경향신문",
+          "category": "politics",
+          "is_important": true
+        },
+        {
+          "title": "국방부, 독도 영유권 주장한 일본에 방위주재관 초치해 항의",
+          "link": "https://www.hani.co.kr/arti/politics/defense/1292691.html",
+          "published": "2026-12-18T09:41:00+00:00",
+          "summary": "국방부가 일본 정부의 개정 안보 3문서에 독도를 자국 영토로 표기한 데 대해 주한 일본 방위주재관을 초치해 강력 항의했다. 독도는 역사적·지리적·국제법적으로 대한민국 고유 영토이며 영유권 분쟁이 존재하지 않는다는 입장을 재확인했다. 일본은 국가안전보장전략 등 3문서 개정안에서 독도를 '다케시마'로 칭하며 영유권 주장을 되풀이했다.",
+          "source": "한겨레",
+          "category": "politics",
+          "is_important": true
+        },
+        {
+          "title": "일본 안보전략서 또 '독도 일본 땅' 주장…정부 즉각 철회 촉구",
+          "link": "https://www.hani.co.kr/arti/politics/politics_general/1292690.html",
+          "published": "2026-12-18T09:22:00+00:00",
+          "summary": "일본 정부가 개정 안보 3문서 국가안전보장전략에 독도를 '일본 고유 영토 다케시마'로 표기했다. 한국 정부는 외교부 대변인 논평과 국방부 입장으로 강력 항의하며 즉각 철회를 요구했다. 한일 관계의 전략적 중요성을 언급하며 셔틀외교 지속과 한미일 연계 강화를 명시했으나 독도 도발은 반복됐다.",
+          "source": "한겨레",
+          "category": "politics",
+          "is_important": true
+        },
+        {
+          "title": "민주당 지지율 추락에 위기감 고조…\"국민 뜻 거슬러 매 맞는 수밖에\"",
+          "link": "https://www.hani.co.kr/arti/politics/politics_general/1292682.html",
+          "published": "2026-12-18T08:45:00+00:00",
+          "summary": "한준호 장관 임명과 대법원장 탄핵 추진 여파로 이재명 대통령 지지율이 31%, 민주당 지지율이 32%로 동반 하락하자 여당 내에서는 출구 없는 지지율 추락에 대한 위기감과 자성론이 확산되고 있다.",
+          "source": "한겨레",
+          "category": "politics",
+          "is_important": true
+        },
+        {
+          "title": "한은 지방 이전 놓고 여권·한은 정면 충돌…한은 29년 만 장외 집회",
+          "link": "https://www.khan.co.kr/article/202612181723001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=politic_news",
+          "published": "2026-12-18T08:23:00+00:00",
+          "summary": "한국은행 본점 지방 이전을 두고 재정경제부 차관이 노조 파업 예고를 '과도하다'고 비판하고 여당도 모순을 지적하자, 한은 노조가 29년 만에 장외 집회를 열며 강하게 반발했다.",
+          "source": "경향신문",
+          "category": "politics",
+          "is_important": true
+        },
+        {
+          "title": "한국은행 직원들 지방 이전 반대 집회…여러 매체 보도",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5MQVhtTUdDaHh1R2NrR2xiRk9fNzFWM21iWmVfakhZUUNpTEpSZTNUcG9KX0JLSmFRbmtCUFN1dFIzLVVGenJ6RUFfTnlSSmRnOHlKQ2lWZThzZFBzcWhCQTFmM09SZ1JzTVNVMVBSZmN0dkVPNkHSAWZBVV95cUxQTXA1ODBnRXhYQ2l0Wkd4QlFsZUlTeDcwWlozMWFsVDMydG9TSmRYR3NTNnZpU3poTndURFFqMWtWUFhxWWkzWW9IaEtyLXlKaWhWSXREdGF2TmVWR3Vlb3Zwdk1kemc?oc=5",
+          "published": "2026-12-18T16:45:07+00:00",
+          "summary": "한국은행 노동조합이 지방 이전 계획에 반발해 청와대 앞 등에서 집회를 열었다. 직원들은 한은의 책무 수행을 정부가 방해한다며 반발하고 있으며, 금융허브 경쟁력 약화를 우려하는 목소리도 나온다. 동아일보, MBC, 연합뉴스, 뉴시스 등 다수 매체가 관련 소식을 전했다.",
+          "source": "구글 뉴스",
+          "category": "politics",
+          "is_important": false
+        },
+        {
+          "title": "청와대 \"한미 정상 골프 라운딩 계획 없다\"",
+          "link": "https://www.yonhapnewstv.co.kr/news/MYH20261218225956NRk",
+          "published": "2026-12-18T13:59:56+00:00",
+          "summary": "청와대는 이재명 대통령의 미국 방문 중 도널드 트럼프 대통령과의 골프 회동 가능성이 제기되자 \"준비된 일정이 없다\"고 밝혔다.",
+          "source": "연합뉴스TV",
+          "category": "politics",
+          "is_important": false
+        },
+        {
+          "title": "연합뉴스 종합기사…MB 발언·등산객 구조·중국 돼지 도축 등 혼재",
+          "link": "https://www.yna.co.kr/view/AKR20261218176700001",
+          "published": "2026-12-18T13:26:51+00:00",
+          "summary": "연합뉴스 기사 목록에 이명박 전 대통령의 보수 통합·총공격 발언, 평창 등산객 130m 추락 구조, 병무청 실수로 IQ 54 현역 입대, 중국 병든 돼지 대량 도축 의혹 등 정치·사회·국제 뉴스가 혼재돼 있다. 서울대 학생총회 소집, 트럼프 마러라고 회동, 일본 핵잠수함 도입, 서울 토허구역 재지정 등도 포함됐다.",
+          "source": "연합뉴스",
+          "category": "politics",
+          "is_important": false
+        },
+        {
+          "title": "김지용 중수청장, 첫 전국 지방청장 회의 주재…책임수사제 논의",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQQVdjcWoyLWpJbUQzeTBtTHQyb2lYamVETzl1eW5Ha25pVVZXSGNTOVI5cmVNc2stcGlBa2dISS1QUFBfM2o1V2tMVFd3b0ZrODRhZmctTmIzMVpiMU5iLV9fMnFiS1RtcnlQcFNBNDlaNUNqWmctTFktTXpnU29MaGNBVGVlMDQ?oc=5",
+          "published": "2026-12-18T13:19:25+00:00",
+          "summary": "김지용 중수청장이 출범 두 달 만에 첫 전국 지방중수청장 회의를 소집해 책임수사제 도입과 조직 안착 방안을 논의했다.",
+          "source": "구글 뉴스",
+          "category": "politics",
+          "is_important": false
+        },
+        {
+          "title": "임은정, 한준호 장관 학력 논란 직격…행안부 홈페이지에 원광보건대 졸업 명시",
+          "link": "https://www.hankyung.com/article/2026121897827",
+          "published": "2026-12-18T12:49:48+00:00",
+          "summary": "임은정 광주중수청장이 한준호 행정안전부 장관의 학력 누락 논란을 비판했다. 행안부는 취임식에 맞춰 장관 소개란에 원광보건대 졸업 이력을 새로 게시했다.",
+          "source": "한국경제",
+          "category": "politics",
+          "is_important": false
+        },
+        {
+          "title": "연합뉴스 종합 뉴스 모음…일본 핵잠 도입·서울 토허구역 재지정 등",
+          "link": "https://www.yna.co.kr/view/AKR20261218175300504",
+          "published": "2026-12-18T12:20:15+00:00",
+          "summary": "연합뉴스 기사 목록 형태로, 일본 정부가 핵추진 잠수함 도입 결론을 내년도 내기로 했다는 소식과 다카이치 총리의 발언, 서울 전역과 경기 12개 지역 토지거래허가구역 6개월 재연장, 이재명 대통령의 미국 도착 및 트럼프와의 회담, 서울대 학생총회 소집 등 주요 정치·사회 뉴스 헤드라인이 나열돼 있다. 개별 기사 전문은 제공되지 않았다.",
+          "source": "연합뉴스",
+          "category": "politics",
+          "is_important": false
+        },
+        {
+          "title": "한미 정상 골프 회동 계획 없다…소인수 회담 형식으로 진행",
+          "link": "https://www.hankyung.com/article/2026121897457",
+          "published": "2026-12-18T11:51:09+00:00",
+          "summary": "청와대 관계자는 이재명 대통령과 트럼프 미국 대통령의 골프 라운딩 계획이 없다고 밝혔다. 앞서 트럼프 대통령이 G20 회의 당시 골프클럽 소지 여부를 물었다는 보도가 있었으나, 공식 일정에는 포함되지 않았다. 한미 정상회담은 소수 참모만 배석하는 소인수 회담 형식으로 진행되며, 공동 기자회견이나 만찬도 현재로선 예정돼 있지 않다. 트럼프 대통령의 돌발 행보 가능성을 배제할 수 없다는 관측도 나온다.",
+          "source": "한국경제",
+          "category": "politics",
+          "is_important": false
+        }
+      ],
+      "overseas": [
+        {
+          "title": "영국 정치: 번햄 '10년 계획 국왕에 사전 전달', 바데노크 '터무니없다' 비판",
+          "link": "https://www.theguardian.com/politics/live/2026/dec/18/andy-burnham-house-of-lords-reform-king-charles-buckingham-palace-10-year-plan-latest-news-updates",
+          "published": "2026-12-18T17:56:38+00:00",
+          "summary": "앤디 번햄 노동당 의원이 10년 계획을 국왕에게 미리 보냈다고 밝힌 가운데, 보수당 대표 바데노크는 이를 '터무니없는 일'이라 비판했다. 바데노크는 상원 개혁 필요성도 일축하며 '고장 나지 않았으면 고치지 말라'는 입장을 보였다.",
+          "source": "The Guardian",
+          "category": "politics",
+          "is_important": true
+        },
+        {
+          "title": "앤디 번햄, 찰스 3세 개입에도 상원 폐지 계획 고수",
+          "link": "https://www.theguardian.com/politics/2026/dec/18/andy-burnham-plan-to-abolish-lords-charles-intervention",
+          "published": "2026-12-18T17:47:02+00:00",
+          "summary": "앤디 번햄 영국 총리가 찰스 3세의 우려 표명에도 불구하고 상원(House of Lords)을 선출직 상원으로 대체하는 헌법 개혁안을 밀어붙이겠다고 밝혔다. 버킹엄궁은 상원의 경험과 입법 심사 기능을 보호할 방안을 논의 중이라고 밝혔으나, 번햄 총리는 영국이 '박물관 국가'가 될 수 없다며 개혁 의지를 굽히지 않았다.",
+          "source": "The Guardian",
+          "category": "politics",
+          "is_important": true
+        },
+        {
+          "title": "밴스 부통령, 2028년 대선 겨냥해 '혁명' 경고하며 포퓰리즘 노선 시험",
+          "link": "https://www.nytimes.com/2026/12/18/us/politics/vance-populism-economy.html",
+          "published": "2026-12-18T17:27:15+00:00",
+          "summary": "J.D. 밴스 부통령이 보수 진영의 정통 교리에 도전하며 '혁명'을 경고, 2028년 대선을 염두에 둔 포퓰리즘 행보를 보였다. 트럼프 대통령 임기 말이 다가오며 공화당 내부가 정체성 논쟁에 휩싸였다.",
+          "source": "New York Times",
+          "category": "politics",
+          "is_important": true
+        },
+        {
+          "title": "밀리밴드 영국 외무장관, 이란 분쟁 재격화에 미국 경고",
+          "link": "https://www.theguardian.com/world/2026/dec/18/miliband-warns-us-against-renewing-hostilities-against-iran",
+          "published": "2026-12-18T17:17:44+00:00",
+          "summary": "데이비드 밀리밴드 영국 외무장관이 베를린에서 열린 유럽·중동 8개국 외무장관 회의에서 이란 분쟁의 외교적 해결을 촉구하며 미국에 군사 행동 재개를 자제할 것을 경고했다. 분쟁이 영국 등 세계의 에너지 요금 상승으로 이어지고 있다고 강조했다.",
+          "source": "The Guardian",
+          "category": "politics",
+          "is_important": true
+        },
+        {
+          "title": "레이철 리브스 전 재무장관, 50억 파운드 리즈 트램 사업 조속 추진 촉구",
+          "link": "https://www.theguardian.com/uk-news/2026/dec/18/leeds-tram-delivery-rachel-reeves",
+          "published": "2026-12-18T17:15:12+00:00",
+          "summary": "레이철 리브스 전 재무장관이 50억 파운드 규모의 리즈 트램 사업을 즉각 추진하라고 정부에 촉구했습니다. 헤이디 알렉산더 교통장관이 내년 봄까지 트램 승인 여부를 결정할 예정인 가운데, 리브스는 이미 예산이 확보됐다며 대안이 없다고 강조했습니다.",
+          "source": "The Guardian",
+          "category": "politics",
+          "is_important": true
+        },
+        {
+          "title": "찰스 3세, 번햄의 상원 개혁안에 이례적 개입… '입법부 간섭' 논란",
+          "link": "https://www.theguardian.com/commentisfree/2026/dec/18/king-charles-andy-burnham-plan-pm-government",
+          "published": "2026-12-18T17:07:23+00:00",
+          "summary": "찰스 3세 국왕이 앤디 번햄 총리의 상원 폐지·지역 상원 대체 계획에 대해 '상원의 기존 강점 보호'를 요구하며 이례적으로 개입했다. 가디언 칼럼니스트 조너선 프리들랜드는 이를 정치적 중립 의무를 위반한 직접적 간섭으로 비판하며, 모친 엘리자베스 2세와 대조된다고 지적했다.",
+          "source": "The Guardian",
+          "category": "politics",
+          "is_important": true
+        },
+        {
+          "title": "크리스 메이슨 분석: 번햄 상원 폐지 의지 확고하나 실현 가능성은 미지수",
+          "link": "https://www.bbc.co.uk/news/articles/cqn0d03ywprro?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-18T16:36:56+00:00",
+          "summary": "BBC 크리스 메이슨 기자는 앤디 번햄 총리의 상원 폐지 의지는 확고해 보이나, 역대 정부도 실패한 과제인 만큼 실현까지는 험로가 예상된다고 분석했다. 노동당은 100년간 상원 개혁을 논의해왔으나 전면 교체는 단 한 번도 성사되지 않았다.",
+          "source": "BBC News",
+          "category": "politics",
+          "is_important": true
+        },
+        {
+          "title": "미 의회, 10년 만의 첫 장기 농업법안 통과",
+          "link": "https://www.nytimes.com/2026/12/18/us/politics/senate-passes-farm-bill.html",
+          "published": "2026-12-18T16:16:42+00:00",
+          "summary": "미 의회가 거의 10년 만에 첫 장기 농업법안(Farm Bill)을 초당적 합의로 처리했다. 법안에는 농가 가격 보장 인상과 트럼프 행정부 세법에 따른 식량지원(SNAP) 예산 삭감 2년 유예 내용이 담겼다.",
+          "source": "New York Times",
+          "category": "politics",
+          "is_important": true
+        },
+        {
+          "title": "버넘 영국 총리, 상원 폐지·지방 상원 신설 추진",
+          "link": "https://www.bbc.co.uk/news/articles/c9rkggkp74lpo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-18T16:03:19+00:00",
+          "summary": "앤디 버넘 영국 총리가 귀족원(House of Lords)을 폐지하고 전국 득표율에 기반한 '국가·지역 상원(Senate of the Nations and Regions)'을 신설하는 10개년 국정 계획을 발표했다. 왕실과 보수당은 실현 가능성과 실익에 의문을 제기했다.",
+          "source": "BBC News",
+          "category": "politics",
+          "is_important": true
+        },
+        {
+          "title": "엔비디아 스캔들로 잠잠하던 미 의회, 공화당 주도로 강경 감독 태세 전환",
+          "link": "https://www.nytimes.com/2026/12/18/us/politics/nvidia-congress-power.html",
+          "published": "2026-12-18T15:46:02+00:00",
+          "summary": "엔비디아 관련 스캔들이 터지면서 2년간 트럼프 전 대통령에게 권한을 양보해온 공화당 의원들이 임기 말미에 공격적인 감독 자세로 돌아섰습니다. 의회가 다시 적극적인 감시 역할을 자임하고 나섰습니다.",
+          "source": "New York Times",
+          "category": "politics",
+          "is_important": true
+        },
+        {
+          "title": "BBC 이사회 노동자 참여 무산…정부 백서에 포함 안 돼",
+          "link": "https://www.theguardian.com/media/2026/dec/18/union-accuses-ministers-of-going-back-on-plan-to-give-bbc-staff-place-on-the-board",
+          "published": "2026-12-18T14:26:02+00:00",
+          "summary": "영국 정부가 BBC 이사회에 직원 대표를 두겠다는 기존 약속을 백서에서 철회했다. 대신 직원 자문 패널 네트워크를 지원하는 이사 1명을 두는 안을 제시했다. 전국언론인노조(NUJ)는 정부가 공영방송을 더 대표성 있게 만들 기회를 놓쳤다고 비판했다.",
+          "source": "The Guardian",
+          "category": "politics",
+          "is_important": true
+        },
+        {
+          "title": "스코틀랜드국민당 자금 모금 추가 수사 거부, 법정 다툼으로 비화",
+          "link": "https://www.bbc.co.uk/news/articles/cm5y111g5wjlo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-18T11:05:57+00:00",
+          "summary": "경찰이 스코틀랜드국민당(SNP) 자금 모금 관련 추가 수사를 거부하자, 블로거 스튜어트 캠벨이 사법 심사를 청구했습니다. 앞서 4년간 수사 끝에 전 사무총장 피터 머렐이 40만 파운드 횡령으로 징역 5년 3개월을 선고받은 바 있습니다.",
+          "source": "BBC News",
+          "category": "politics",
+          "is_important": true
+        },
+        {
+          "title": "러트닉 상무장관 청문회, 트럼프 행정부 내분·이해충돌 의혹 부각",
+          "link": "https://www.nytimes.com/2026/12/18/podcasts/the-daily/lutnick-hearing-nvidia-testimony-congress-senate.html",
+          "published": "2026-12-18T11:00:19+00:00",
+          "summary": "하워드 러트닉 미 상무장관이 의회 청문회에 출석해 트럼프 행정부 내부의 갈등과 본인의 이해충돌 가능성을 노출했다. 의원들은 그의 증언에 불만을 표하며 추가 해명을 요구했다.",
+          "source": "New York Times",
+          "category": "politics",
+          "is_important": true
+        },
+        {
+          "title": "미 민주당 \"국토안보부, 놈 지지 업체에 14억 달러 몰아줘\"",
+          "link": "https://www.nytimes.com/2026/12/18/us/politics/dhs-deportations-contracts-whistleblower.html",
+          "published": "2026-12-18T06:03:57+00:00",
+          "summary": "미 하원 민주당이 내부고발자 폭로를 인용해 크리스티 놈 국토안보부 장관 지지자의 회사들이 중고 제트기 구매와 이민자 '자진 출국' 지원 계약 등에서 14억 달러 특혜를 받았다고 주장했다. 민주당은 편애와 무능이 개입됐다고 비판했다.",
+          "source": "New York Times",
+          "category": "politics",
+          "is_important": true
+        },
+        {
+          "title": "영국 내무장관, 외국인 범죄자 추방 계획 '르완다 정책과 완전히 달라' 선 그어",
+          "link": "https://www.bbc.co.uk/news/articles/cqx2ee7z7xmgo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-17T18:43:37+00:00",
+          "summary": "샤바나 마무드 내무장관이 앤디 번햄의 10년 계획에 포함된 외국인 중범죄자 제3국 추방 구상이 보수당 정부의 르완다 망명 정책과 '완전히 다르다'고 강조했다. 법적·외교적 장벽으로 본국 송환이 불가능한 위험 범죄자들을 대상으로 하며, 피해자 정의 실현이 목적이라고 밝혔다.",
+          "source": "BBC News",
+          "category": "politics",
+          "is_important": true
+        },
+        {
+          "title": "요크 시장 '관광세 도입 옳은 일', 업계 반발 속 40만 파운드 타당성 조사 결정",
+          "link": "https://www.bbc.co.uk/news/articles/cm4gnglpp342o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-18T17:11:21+00:00",
+          "summary": "데이비드 스카이스 요크·노스요크셔 시장이 숙박 관광세 도입을 강행하겠다는 의지를 밝혔다. 환대 업계는 관광 위축을 우려하며 반대했고, 합동위원회는 40만 파운드를 들여 타당성 조사를 하기로 했다.",
+          "source": "BBC News",
+          "category": "politics",
+          "is_important": false
+        },
+        {
+          "title": "미국 보수 청년들, 터닝 포인트 USA 행사에서 배우자 탐색",
+          "link": "https://www.nytimes.com/2026/12/18/us/politics/turning-point-usa-speed-dating.html",
+          "published": "2026-12-18T17:09:40+00:00",
+          "summary": "미국 최대 보수 청년 단체 터닝 포인트 USA(Turning Point USA)의 연례 콘퍼런스에서 대학생들이 '스피드 데이팅' 행사를 통해 가치관이 맞는 배우자를 찾았다. 일부 보수 진영은 공화당을 '가정의 정당'으로 재정립하려 시도 중이다.",
+          "source": "New York Times",
+          "category": "politics",
+          "is_important": false
+        },
+        {
+          "title": "가디언 칼럼, 리폼 UK 크리스마스 광고와 파라지의 '배타적' 메시지 비판",
+          "link": "https://www.theguardian.com/commentisfree/2026/dec/18/nigel-farage-reform-christmas-video-scrooge-christian-culture-refugees",
+          "published": "2026-12-18T14:54:12+00:00",
+          "summary": "로버트 허튼 칼럼니스트가 리폼 UK의 크리스마스 광고를 비판했다. 나이절 파라지가 출연하는 이 광고는 기독교 문화를 차용하면서도 성경의 난민 환대 가르침과 배치되는 '보트 중단' 반이민 메시지를 담고 있다고 지적했다.",
+          "source": "The Guardian",
+          "category": "politics",
+          "is_important": false
+        },
+        {
+          "title": "미국 진보파 원로 짐 맥더멋 전 하원의원 89세로 별세",
+          "link": "https://www.nytimes.com/2026/12/18/us/politics/jim-mcdermott-dead.html",
+          "published": "2026-12-18T10:02:44+00:00",
+          "summary": "워싱턴주 출신 14선 하원의원 짐 맥더멋이 89세로 사망했다. 이라크전 반대와 부시 행정부 비판으로 공화당으로부터 '바그다드 짐'이라는 조롱을 받았으나, 훗날 대량살상무기 부재가 확인되며 그의 주장이 정당했음이 입증됐다.",
+          "source": "New York Times",
+          "category": "politics",
+          "is_important": false
+        },
+        {
+          "title": "번햄 총리, 국왕의 상원 개혁 개입 성명에 \"합리적\" 평가",
+          "link": "https://www.bbc.co.uk/news/videos/cx9877qvz432o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-18T08:37:28+00:00",
+          "summary": "앤디 번햄 영국 총리가 버킹엄궁의 상원 개혁안 관련 성명을 \"매우 합리적\"이라고 평가하며 정면 충돌을 피했다. 궁은 상원의 경험·입법 심사 기능 보장을 정부에 요구했다.",
+          "source": "BBC News",
+          "category": "politics",
+          "is_important": false
+        }
+      ]
+    },
+    "economy": {
+      "domestic": [
+        {
+          "title": "미국 11월 경기선행지수 두 달 연속 하락…건축허가 부진이 주도",
+          "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450404",
+          "published": "2026-12-19T02:23:10+00:00",
+          "summary": "미국 콘퍼런스보드(CB) 발표에 따르면 11월 경기선행지수(LEI)가 전월 대비 0.5% 하락한 98.8을 기록하며 두 달 연속 내렸다. 건축허가, 주가, 소비자 기대심리 하락이 다른 부문 상승분을 상쇄했으며, 특히 건축허가가 2020년 4월 이후 최저 수준으로 떨어져 최대 하락 요인이 됐다. 콘퍼런스보드는 내년 미국 실질 GDP 성장률을 올해 2.5%보다 낮은 2.4%로 전망했다. 동행지수(CEI)는 0.1% 상승한 115.2, 후행지수(LAG)는 0.2% 오른 121.3을 나타냈다.",
+          "source": "연합인포맥스",
+          "category": "economy",
+          "is_important": true
+        },
+        {
+          "title": "미국 12월 소비심리 10개월 만에 최고…기대 인플레 하락",
+          "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450403",
+          "published": "2026-12-19T02:14:09+00:00",
+          "summary": "미국 12월 미시간대 소비자심리지수 확정치가 56.4로 전월 대비 4.9포인트 상승해 10개월 만에 최고치를 기록했다. 1년 기대 인플레이션은 3.5%로 0.2%포인트 하락했고, 장기 기대 인플레이션도 3.2%로 0.1%포인트 내렸다. 다만 소비심리는 여전히 2월 수준을 밑돌며 불확실성이 크다.",
+          "source": "연합인포맥스",
+          "category": "economy",
+          "is_important": true
+        },
+        {
+          "title": "중국산 저가 감자튀김 공세에 벨기에 등 유럽 업계 휘청",
+          "link": "https://www.donga.com/news/Inter/article/all/20261219/135229230/1",
+          "published": "2026-12-18T16:55:54+00:00",
+          "summary": "중국산 냉동 감자튀김 수출이 올해 1분기 11만 4,000톤으로 전년 동기 대비 44% 증가하며 세계 수출시장 점유율 10%를 넘었다. 저렴한 인건비·에너지 비용과 정부 지원을 앞세운 중국 업체에 한국·필리핀 등 아시아 시장에서 유럽 업체들이 고객을 빼앗기고 있다.",
+          "source": "동아일보",
+          "category": "economy",
+          "is_important": true
+        },
+        {
+          "title": "삼성전자·SK하이닉스 주가 반토막…반도체 전문가 \"본격 하락기 진입\" 경고",
+          "link": "https://view.asiae.co.kr/article/2026121820062563027",
+          "published": "2026-12-18T11:18:20+00:00",
+          "summary": "삼성전자와 SK하이닉스 주가가 연고점 대비 절반 수준으로 하락한 가운데, 이주완 인더스트리 애널리스트가 반도체 업황이 본격적인 하락 국면에 접어들었다고 경고했다. AI 열풍으로 인한 메모리 슈퍼사이클이 실은 감산에 따른 공급 축소 착시였으며, 내년부터 메모리 가격 급락과 HBM 공급 과잉이 예상된다고 분석했다.",
+          "source": "아시아경제",
+          "category": "economy",
+          "is_important": true
+        },
+        {
+          "title": "미국 반도체 랠리에도 코스피 보합…마이크론 실적 실망에 삼전·하이닉스 약세",
+          "link": "https://www.hani.co.kr/arti/economy/finance/1292675.html",
+          "published": "2026-12-18T08:08:00+00:00",
+          "summary": "미국 증시에서 필라델피아 반도체 지수가 8.65% 급등하는 등 반도체 랠리가 이어졌으나, 국내 증시는 마이크론 실적 발표 후 시간외 급락 여파로 코스피가 0.06% 하락한 5150.48에 마감했다. 삼성전자(-0.50%)와 SK하이닉스(+0.08%) 모두 약세였고, 외국인은 11거래일 연속 순매도(2977억 원)를 기록했다. 시장 기대치(길바닥 컨센서스)를 웃도는 실적에도 매출 증가율 둔화 우려와 과거 PC·스마트폰 사이클 논리가 작용해 실망 매물이 출회됐다. 조선·자동차·건설 등 비반도체 업종으로 순환매가 나타났다.",
+          "source": "한겨레",
+          "category": "economy",
+          "is_important": true
+        },
+        {
+          "title": "업무상 딥페이크 활용 시 AI 표시 의무화…AI 기본법 개정안 공개",
+          "link": "https://www.hani.co.kr/arti/economy/it/1292660.html",
+          "published": "2026-12-18T07:03:00+00:00",
+          "summary": "과기정통부가 AI 기본법 개정 초안을 공개하며, 영리 여부와 관계없이 업무상으로 딥페이크 콘텐츠를 게시할 때 가시적 AI 표시를 의무화했다. AI 시스템 개발사에는 비가시적 디지털 지문 삽입 의무를 부과하고, 사업자 유형을 4가지로 세분화해 고영향 AI 운용자에게 고지·관리 의무를 부여했다.",
+          "source": "한겨레",
+          "category": "economy",
+          "is_important": true
+        },
+        {
+          "title": "일본은행 기준금리 0.25%p 인상…근원물가 상승 대응",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQVG45czhDZVVMcVJpM21qT1Q1OUx4dk9pWUplaXVFUnZuS3RvYXlqdzNwQXZ0czVyR3NuZFZVN1ZIS3ZHb0h4LWtNd1A2U2NJdGg4N1B1d3V6UmNDdzdWNFl4Sk1jX2VvVC1sT0REaU04bDhjRzJreFprRWYxZU1uNXFKTFNNT3pZ?oc=5",
+          "published": "2026-12-18T06:07:19+00:00",
+          "summary": "일본은행이 근원물가 2.6% 상승에 대응해 기준금리를 0.25%포인트 인상했다. 우에다 총재는 추가 인상 기조를 유지하되 속도는 예단하지 않겠다고 밝혔다. 이번 인상으로 금리는 1.5%가 되었으며, 37년 만에 연 3회 인상을 단행했다.",
+          "source": "구글 뉴스",
+          "category": "economy",
+          "is_important": true
+        },
+        {
+          "title": "미국 12월 소비자심리지수 10개월 만 최고…여전히 위축된 분위기",
+          "link": "https://www.yonhapnewstv.co.kr/news/AKR20261219021207Dzd",
+          "published": "2026-12-18T17:12:09+00:00",
+          "summary": "미시간대 발표 12월 확정 소비자심리지수가 56.4로 전월 대비 9.5% 상승하며 10개월 만에 최고치를 기록했다. 현재여건지수(52.9)와 기대지수(58.7) 모두 올랐고 전문가 전망치(55.7)도 상회했다. 다만 조안 슈 미시간대 책임자는 \"전반적 분위기는 여전히 위축돼 있다\"고 평가했다. 휘발유 가격 하락과 연말 할인, 중간선거 효과가 반등을 뒷받침했으나 식료품·주거비 부담은 지속되고 있으며, 향후 1~2년 내 실업보다 인플레이션 고통이 더 클 것이라는 인식이 우세하다.",
+          "source": "연합뉴스TV",
+          "category": "economy",
+          "is_important": false
+        },
+        {
+          "title": "주식·금·비트코인 동반 하락 속 달러·현금으로 자금 쏠림",
+          "link": "https://www.donga.com/news/Economy/article/all/20261219/135229247/1",
+          "published": "2026-12-18T16:57:56+00:00",
+          "summary": "주요 자산 가격이 동반 하락하는 가운데 글로벌 투자 자금이 달러와 단기 현금성 자산으로 몰리고 있다. 달러인덱스가 21개월 만의 최고 수준까지 올랐으며, 김병철 씨는 이를 '달러 스마일' 현상으로 해석했다. 미국 경제 호황기에는 주식 매수용 달러 수요가, 불확실기에는 관망용 현금 확보 수요가 달러 강세를 이끈다는 설명이다. 고금리와 경기 불확실성 지속으로 투자자들이 새로운 투자처 모색보다 현금 확보에 나서고 있다는 진단이다.",
+          "source": "동아일보",
+          "category": "economy",
+          "is_important": false
+        },
+        {
+          "title": "산타랠리 변수 마이크론 실적…'네 마녀의 날' 앞둔 증시 향방",
+          "link": "https://www.hankyung.com/article/202612199821i",
+          "published": "2026-12-18T16:33:21+00:00",
+          "summary": "한국경제 박신영 특파원이 마이크론 실적 발표 이후 증시 변동성 확대와 '네 마녀의 날'(선물·옵션 동시 만기일) 앞둔 시장 상황을 분석했다. 마이크론발 악재로 코스피가 롤러코스터 장세를 보이며 약보합 마감했고, 삼성전자와 SK하이닉스가 1%대 하락했다. 주주환원 정책 실망감이 겹치며 산타랠리 기대감을 약화시키는 요인으로 작용하고 있다.",
+          "source": "한국경제",
+          "category": "economy",
+          "is_important": false
+        },
+        {
+          "title": "연말 먹거리, 전통시장이 대형마트보다 18.3% 저렴",
+          "link": "https://www.yonhapnewstv.co.kr/news/MYH202612182256227QX",
+          "published": "2026-12-18T13:56:23+00:00",
+          "summary": "소상공인시장진흥공단 조사 결과, 연말 주요 소비 품목 30개 평균 가격이 전통시장 28만 4,811원, 대형마트 34만 8,810원으로 전통시장이 18.3% 저렴했다. 축산물 24.7%, 수산물 18.7% 각각 저렴해 가계 부담 완화에 도움이 될 전망이다.",
+          "source": "연합뉴스TV",
+          "category": "economy",
+          "is_important": false
+        },
+        {
+          "title": "한은·금융 공공기관 지방 이전, 서울 금융허브 경쟁력 약화 우려 제기",
+          "link": "https://www.yna.co.kr/view/AKR20261218176200002",
+          "published": "2026-12-18T13:10:25+00:00",
+          "summary": "한국은행과 금융 공공기관의 지방 이전 추진에 대해 서울 금융허브 경쟁력이 약화될 수 있다는 우려가 제기됐다. 연합뉴스 보도에 따르면 한은 직원 절반 이상이 이전 반대 시위에 나서는 등 반발이 확산되고 있다. 금융 중심지로서 서울의 인프라와 인적 자본 집적 효과가 훼손될 수 있다는 지적이 나오고 있다.",
+          "source": "연합뉴스",
+          "category": "economy",
+          "is_important": false
+        },
+        {
+          "title": "연말정산 꿀팁: 연봉 8,000만 원 남편 둔 아내가 4,000만 원 카드 쓴 이유",
+          "link": "https://www.hankyung.com/article/2026120245736",
+          "published": "2026-12-18T13:00:01+00:00",
+          "summary": "한국경제 '연말정산의 고수' 코너에서 연말정산 환급액을 늘리기 위한 연금계좌 납입, 카드 사용 조절, 혼인신고, 기부 등 연내 마쳐야 할 절세 전략을 다뤘다.",
+          "source": "한국경제",
+          "category": "economy",
+          "is_important": false
+        },
+        {
+          "title": "VIP운용, 대원산업 장부 열람 가처분 일부 인용…배당 적정성 공방",
+          "link": "https://view.asiae.co.kr/article/2026121820372580000",
+          "published": "2026-12-18T11:37:25+00:00",
+          "summary": "VIP자산운용이 대원산업을 상대로 낸 회계장부 등 열람·등사 가처분 신청을 수원지방법원 안산지원이 일부 인용했다. 2016~2025년 특수관계사 간 거래 계약서, 회계장부, 법인계좌 거래내역, 세무조사 추징 서류 등이 열람 대상이다. VIP운용은 대원산업 순현금이 시가총액의 2배에 육박하나 지난해 순이익의 6.5%만 배당했다며 배당 적정성 문제를 제기하고 있다.",
+          "source": "아시아경제",
+          "category": "economy",
+          "is_important": false
+        },
+        {
+          "title": "BNK경남은행장 김태한 연임…BNK시스템 대표에 배진호",
+          "link": "https://www.yna.co.kr/view/AKR20261218173400051",
+          "published": "2026-12-18T11:25:53+00:00",
+          "summary": "BNK금융지주가 경남은행장에 김태한 현 행장을 연임시키고, BNK시스템 대표에 배진호 씨를 선임했다.",
+          "source": "연합뉴스",
+          "category": "economy",
+          "is_important": false
+        },
+        {
+          "title": "엔저에 세금 혜택까지…내년 일본 여행 비용 더 낮아질까",
+          "link": "https://www.khan.co.kr/article/202612181813001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+          "published": "2026-12-18T09:13:00+00:00",
+          "summary": "원·엔 환율이 100엔당 800원대 초반까지 하락한 엔저 현상 속에 일본 정부가 외국인 관광객 대상 소비세 면세 확대 등 세제 혜택을 검토 중이다. 올해 11월까지 방일 한국인이 사상 첫 1000만 명을 돌파한 가운데, 환율 효과와 세제 혜택이 맞물려 내년 일본 여행 비용이 추가로 낮아질 가능성이 거론된다.",
+          "source": "경향신문",
+          "category": "economy",
+          "is_important": false
+        },
+        {
+          "title": "F&F, 테일러메이드 인수 포기하고 실리 선택",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9IZWdVQy1SaXBkSnpNU1VKNXpkcUNmdGpYQ3NJXzJjbzh4T0dqcW90SHJTN1dwU25TUld3QnJnUnNsZmFETmZsVVB6TWRUWklQdzEtc1FmLU5hNzR3YU0tWC1fc2doSlAxdGFRbw?oc=5",
+          "published": "2026-12-18T06:25:02+00:00",
+          "summary": "F&F가 수조 원대 인수 자금 부담으로 골프용품 업체 테일러메이드 인수를 포기하고 실리를 택했다.",
+          "source": "비즈워치",
+          "category": "economy",
+          "is_important": false
+        },
+        {
+          "title": "정부, AI 활용해 AI 해킹 막는 보안 특화 AI 투입",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5MT0pkaEpybVdaaUVqZWs3NE5VYUR4azlyYVQ1VDFrVnozeWdoWXhCX3VNanBiQXUyU19fRDlRV1Z4SDEtUDhKcjAtR01EdnZLZk9OMVRyeUNvdVZNdl9UWjNWNjBqZXBXdHc?oc=5",
+          "published": "2026-12-18T04:44:02+00:00",
+          "summary": "정부가 AI 기술을 악용한 해킹 시도를 방어하기 위해 보안에 특화된 AI 시스템을 도입한다고 밝혔다. AI로 AI 공격을 예방한다는 전략이다.",
+          "source": "비즈워치",
+          "category": "economy",
+          "is_important": false
+        }
+      ],
+      "overseas": [
+        {
+          "title": "브라이언 톰슨 피살 2년 후에도 유나이티드헬스케어, 소비자 분노 표적",
+          "link": "https://www.nytimes.com/2026/12/18/nyregion/unitedhealthcare-cost-mangione-thompson.html",
+          "published": "2026-12-18T18:13:57+00:00",
+          "summary": "유나이티드헬스케어 CEO 브라이언 톰슨 피살 2주년이 지났으나, 의료비 상승과 보험 적용 지연 문제로 소비자 분노가 지속되고 있다. 보험 대기업에 대한 비판 여론이 여전히 거세다.",
+          "source": "New York Times",
+          "category": "economy",
+          "is_important": true
+        },
+        {
+          "title": "미국 증시, 전날 급등세 이어 추가 상승",
+          "link": "https://www.ft.com/content/ac21d00c-5b60-4c5b-8d37-207ae080376f?syn-25a6b1a6=1",
+          "published": "2026-12-18T17:57:15+00:00",
+          "summary": "뉴욕 증시가 장 초반 하락세를 딛고 반등해 전날의 큰 폭 상승분을 더 늘렸다. 주요 지수가 동반 강세를 보이며 투자 심리가 개선됐다.",
+          "source": "Financial Times",
+          "category": "economy",
+          "is_important": true
+        },
+        {
+          "title": "미 상원 청문회, 엔비디아 칩 중국 유입 책임 공방",
+          "link": "https://www.nytimes.com/video/business/100000011350267/who-should-have-stopped-nvidia-chips-from-reaching-china.html",
+          "published": "2026-12-18T17:42:05+00:00",
+          "summary": "미 상원 청문회에서 하워드 러트닉 상무장관이 엔비디아 첨단 칩의 중국 유출 책임을 트럼프 행정부 타 부처와 엔비디아 측에 돌렸다. 아나 스완슨 기자가 무역 관점에서 배경을 설명한다.",
+          "source": "New York Times",
+          "category": "economy",
+          "is_important": true
+        },
+        {
+          "title": "연준 대형은행 자본규제 완화 표결, 트럼프 영향력 부각",
+          "link": "https://www.nytimes.com/2026/12/18/business/fed-bank-rules-trump-influence.html",
+          "published": "2026-12-18T16:35:25+00:00",
+          "summary": "미 연방준비제도(Fed)가 대형은행 자본요건 완화안을 놓고 분열된 표결을 진행했다. 행정부의 규칙 제정 개입력이 커진 상황에서 이번 결정이 트럼프 전 대통령의 입김을 반영한다는 분석이 나온다.",
+          "source": "New York Times",
+          "category": "economy",
+          "is_important": true
+        },
+        {
+          "title": "401(k) 수익률 좌우하는 AI 기대감과 금리 상승의 줄다리기",
+          "link": "https://www.nytimes.com/2026/12/18/business/ai-interest-rates-stock-market-2027.html",
+          "published": "2026-12-18T16:34:31+00:00",
+          "summary": "월가 강세론자들은 AI가 2027년까지 증시를 끌어올릴 것으로 기대하지만, 금리 상승과 AI 수익성에 대한 투자자 우려가 랠리를 방해할 수 있다는 분석이다.",
+          "source": "New York Times",
+          "category": "economy",
+          "is_important": true
+        },
+        {
+          "title": "사이버 공격 전례 없는 급증… \"이렇게 많은 건 처음\"",
+          "link": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-18T16:25:48+00:00",
+          "summary": "영국 정보위원회(ICO)가 올해 사이버 사고 신고 건수가 역대 최다를 기록할 전망이라고 밝혔다. 정부·금융·의료·보안 기업까지 전방위적으로 공격이 쏟아지고 있다.",
+          "source": "BBC News",
+          "category": "economy",
+          "is_important": true
+        },
+        {
+          "title": "영국 크리스마스 직전 '패닉 주말' 쇼핑, 역대 최대 36억 파운드 예상",
+          "link": "https://www.theguardian.com/business/2026/dec/18/christmas-panic-weekend-shopping-sales-uk",
+          "published": "2026-12-18T16:07:13+00:00",
+          "summary": "영국에서 크리스마스 전 마지막 주말 동안 역대 최대인 36억 파운드(약 6조 5천억 원) 소비가 예상된다. 의류 업체들이 최대 50% 할인으로 막바지 쇼핑객을 끌어모으고 있으며, 온라인보다 오프라인 매장에 인파가 몰릴 전망이다.",
+          "source": "The Guardian",
+          "category": "economy",
+          "is_important": true
+        },
+        {
+          "title": "칼 아이칸, 250억 달러 자산 대부분 증발… 공매도 실패와 개인 대출 얽혀",
+          "link": "https://www.nytimes.com/2026/12/18/business/carl-icahn-fortune.html",
+          "published": "2026-12-18T15:40:39+00:00",
+          "summary": "월가 거물 칼 아이칸의 250억 달러 규모 자산이 주식 시장과 유가 하락 베팅 실패, 복잡한 개인 대출 구조 탓에 사실상 사라졌다고 뉴욕타임스가 보도했다. 그의 투자 제국이 급격히 위축된 배경에는 무리한 레버리지와 시장 전망 오판이 깔려 있다.",
+          "source": "New York Times",
+          "category": "economy",
+          "is_important": true
+        },
+        {
+          "title": "앤트로픽 영국 직원 평균 연봉 120만 파운드, AI 인재 전쟁 반영",
+          "link": "https://www.theguardian.com/technology/2026/dec/18/anthropic-paid-uk-staff-12m-on-average-last-year",
+          "published": "2026-12-18T14:57:29+00:00",
+          "summary": "AI 기업 앤트로픽의 영국 직원 103명 평균 보수가 지난해 120만 파운드로 전년 56만 파운드의 두 배 이상으로 뛰었다. 스톡옵션 등 주식 보상이 8,250만 파운드로 급증한 영향이다. 오픈AI 런던 직원 평균 230만 파운드와 함께 영국 AI 허브 위상을 보여준다.",
+          "source": "The Guardian",
+          "category": "economy",
+          "is_important": true
+        },
+        {
+          "title": "프레시필즈 파트너들, 중동 관련 발언 유출 후 사임",
+          "link": "https://www.ft.com/content/41436b6b-afee-41b8-9949-d3649164e2f7?syn-25a6b1a6=1",
+          "published": "2026-12-18T13:59:18+00:00",
+          "summary": "글로벌 로펌 프레시필즈의 아부다비 사무소 파트너들이 선임 동료의 중동 지역 비하 발언이 유출된 후 업무를 배제당하자 사임하기로 했다.",
+          "source": "Financial Times",
+          "category": "economy",
+          "is_important": true
+        },
+        {
+          "title": "영국 건설업체 13곳, 입찰 담합 혐의로 조사… 학교·병원 공사 1,100건 이상 조작 의혹",
+          "link": "https://www.theguardian.com/business/2026/dec/18/13-firms-accused-of-forming-cartel-to-rig-bids-uk-construction-projects-tenders-competition-watchdog-finds",
+          "published": "2026-12-18T13:27:31+00:00",
+          "summary": "영국 경쟁시장청(CMA)이 13개 건설업체와 감리사가 입찰 담합 카르텔을 형성해 학교, 병원 등 공공시설 공사 1,100건 이상을 조작했다고 잠정 결론 내렸다. 이들은 왓츠앱과 시그널, 대포폰을 이용해 담합 사실을 은폐하고, 낙찰 예정 업체를 사전에 정해 입찰가를 조율한 혐의를 받는다.",
+          "source": "The Guardian",
+          "category": "economy",
+          "is_important": true
+        },
+        {
+          "title": "FT 올해의 인물: 앤트로픽 공동창업자 다리오·다니엘라 아모데이 남매",
+          "link": "https://www.ft.com/content/879ec638-f7ff-43f3-9409-ca734c639a0a?syn-25a6b1a6=1",
+          "published": "2026-12-18T13:00:10+00:00",
+          "summary": "파이낸셜타임스가 역대 최대 규모 기업공개(IPO)를 앞둔 앤트로픽의 공동창업자 남매를 올해의 인물로 선정하며 AI 산업 궤적을 정의하는 주역으로 조명했다.",
+          "source": "Financial Times",
+          "category": "economy",
+          "is_important": true
+        },
+        {
+          "title": "건설사 담합으로 학교·병원 공사비 과다 청구, 경쟁당국 발표",
+          "link": "https://www.bbc.co.uk/news/articles/c9n70004py6ko?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-18T12:20:42+00:00",
+          "summary": "영국 경쟁시장청(CMA)은 13개 건설사가 1,100건 이상 입찰을 조작해 학교, 병원 등 공공 프로젝트 비용을 부풀렸다고 잠정 결론지었다. 업체들은 해외 여행, 스포츠 관람, 고급 식사 등으로 담합을 유지하고 암호화 메신저와 대포폰으로 은폐했다.",
+          "source": "BBC News",
+          "category": "economy",
+          "is_important": true
+        },
+        {
+          "title": "GTA 6 출시 효과로 영국 11월 소매판매 증가",
+          "link": "https://www.bbc.co.uk/news/articles/ckvg22dl1nq2o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-18T10:28:56+00:00",
+          "summary": "영국 통계청(ONS)에 따르면 11월 소매판매량이 전월 대비 0.3% 증가했다. GTA 6 출시와 블랙프라이데이 할인이 전자제품 판매를 견인했다.",
+          "source": "BBC News",
+          "category": "economy",
+          "is_important": true
+        },
+        {
+          "title": "영국 11월 자동차 생산량, 1952년 이후 최저 기록",
+          "link": "https://www.theguardian.com/business/2026/dec/18/uk-car-production-lowest-level-november-since-1952",
+          "published": "2026-12-18T10:25:41+00:00",
+          "summary": "영국 11월 자동차 생산량이 전년 대비 16.1% 감소한 55,369대에 그쳐 1952년 이후 11월 기준 최저치를 기록했다. BMW 미니 공장의 부품 부족에 따른 2주간 가동 중단이 주요 원인으로 지목된다.",
+          "source": "The Guardian",
+          "category": "economy",
+          "is_important": true
+        },
+        {
+          "title": "일본은행, 올해 세 번째 금리 인상… 1989년 이후 37년 만",
+          "link": "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-18T08:12:12+00:00",
+          "summary": "일본은행(BOJ)이 정책금리를 1.25%에서 1.5%로 0.25%포인트 인상했다. 올해 6월과 9월에 이어 세 번째 인상으로, 1989년 이후 37년 만에 연간 세 차례 금리 인상을 단행했다.",
+          "source": "BBC News",
+          "category": "economy",
+          "is_important": true
+        },
+        {
+          "title": "페렐라 와인버그 주가 급락, 핵심 인력 경쟁사로 이직",
+          "link": "https://www.ft.com/content/df2d51c3-8037-406d-bfb7-0e2219fe1088?syn-25a6b1a6=1",
+          "published": "2026-12-18T16:21:46+00:00",
+          "summary": "월가 부티크 투자은행 페렐라 와인버그(Perella Weinberg) 주가가 핵심 인력(레인메이커)들의 경쟁사 이탈 소식에 급락했다. 올해 파이퍼 샌들러(Piper Sandler)와의 합병 협상 결렬 후 인재 유출이 가속화되는 양상이다.",
+          "source": "Financial Times",
+          "category": "economy",
+          "is_important": false
+        },
+        {
+          "title": "케링 CEO 드 메오, 구찌 직원 탓하며 강경 발언… '의욕 저하가 실적 부진 원인'",
+          "link": "https://www.ft.com/content/a76046bd-fc1e-48d1-8959-b754f6ae3f48?syn-25a6b1a6=1",
+          "published": "2026-12-18T12:41:39+00:00",
+          "summary": "케링 그룹 프랑수아-앙리 드 메오 CEO가 구찌 타운홀 미팅에서 직원들을 강하게 질책했다. 그는 구찌의 부진 원인이 '의욕 잃은(depressed) 직원들'이 건설적 태도로 턴어라운드에 임하지 않기 때문이라고 지적하며 내부 분위기를 다잡으려 했다.",
+          "source": "Financial Times",
+          "category": "economy",
+          "is_important": false
+        },
+        {
+          "title": "엘리자베스 홈스, 사기 유죄 판결 뒤집으려 시도…증거 은폐 주장",
+          "link": "https://www.bbc.co.uk/news/articles/cqx2ee6evd8eo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-18T07:48:21+00:00",
+          "summary": "테라노스 창업자 엘리자베스 홈스가 검찰의 핵심 증거 은폐를 주장하며 유죄 판결 무효화를 위한 소송을 제기했다. 2022년 투자자 사기로 11년형 선고 후 항소 기각됐으나, 새로운 증거를 근거로 재심을 노린다.",
+          "source": "BBC News",
+          "category": "economy",
+          "is_important": false
+        }
+      ]
+    },
+    "society": {
+      "domestic": [
+        {
+          "title": "청담 고급 아파트 배달 오토바이 출입 금지…'사유지' 명분으로 차별 논란",
+          "link": "https://www.pressian.com/pages/articles/2026121714494311060&ref=rss",
+          "published": "2026-12-19T01:05:36+00:00",
+          "summary": "청담동 한 고급 아파트가 지난 4월부터 배달 오토바이의 지상·지하 주차장 진입을 막아 라이더들이 단지 밖에서 도보로 배달해야 하는 상황 발생. 일반 차량·택배차·우체국 오토바이는 허용되면서 배달 오토바이만 차별한다는 비판 제기. 강동·서초 등 다른 고급 아파트에서도 보행로 폐쇄·외부인 통행료 부과 등 유사 사례 잇따라. '사유지에서 차별이 정당화되는가'라는 본질적 문제 제기.",
+          "source": "프레시안",
+          "category": "society",
+          "is_important": true
+        },
+        {
+          "title": "풍천리 양수발전소 벌목 재개에 주민 반발 격화…8년째 반대 투쟁",
+          "link": "https://www.pressian.com/pages/articles/2026121818134176427&ref=rss",
+          "published": "2026-12-18T22:29:40+00:00",
+          "summary": "강원 홍천 풍천리에서 한국수력원자력이 양수발전소 하부댐 부지 벌목 작업을 재개하자 주민과 시민단체가 강하게 반발하고 있다. 주민들은 2019년부터 삶터와 생태계 파괴를 우려하며 반대해 왔으며, 현재 감시 활동을 벌이고 있다.",
+          "source": "프레시안",
+          "category": "society",
+          "is_important": true
+        },
+        {
+          "title": "일본, 안보문서 개정해 독도 영유권 주장…한국 정부 강력 항의",
+          "link": "https://www.pressian.com/pages/articles/2026121817145425470&ref=rss",
+          "published": "2026-12-18T22:00:05+00:00",
+          "summary": "일본이 각의를 열어 국가안전보장전략 등 안보 3문서를 개정하며 독도 영유권 주장을 다시 포함시켰다. 한국 외교부는 대변인 논평을 통해 역사적·지리적·국제법적으로 명백한 한국 고유 영토인 독도에 대한 부당한 주장을 즉각 철회하라고 강력히 촉구했다. 외교부는 주한일본대사관 총괄공사와 주한 일본 방위주재관을 초치해 항의 뜻을 전달했다. 일본은 이번 개정에서 비핵 3원칙을 유지했으나 핵잠수함 보유 검토 등 군비 확충 기조를 보였다.",
+          "source": "프레시안",
+          "category": "society",
+          "is_important": true
+        },
+        {
+          "title": "고려대 비대위원장 \"무슨 일 있어도 총회 열자는 결의 모여\"…학생총회 뒷이야기",
+          "link": "https://www.nocutnews.co.kr/news/6624317",
+          "published": "2026-12-18T20:24:38+00:00",
+          "summary": "고려대 이지민 비대위원장이 라디오 인터뷰에서 기말고사 기간 추운 날씨에도 2000명 넘게 모여 탄핵 규탄 결의안을 98.4% 찬성으로 가결한 과정을 설명했다. 정치권의 '복붙' 발언과 막걸리 선거 비하 등에 반박하며 대학생 목소리를 이용하지 말라고 호소했다.",
+          "source": "노컷뉴스",
+          "category": "society",
+          "is_important": true
+        },
+        {
+          "title": "서울북부·남부지법 판사들, 대법원장 탄핵소추에 공식 유감 표명",
+          "link": "https://www.nocutnews.co.kr/news/6624311",
+          "published": "2026-12-18T19:32:37+00:00",
+          "summary": "서울북부지법과 서울남부지법이 전체 판사회의를 열고 대법원장 탄핵소추에 대해 깊은 유감을 표명하는 공식 입장을 발표했다. 북부지법은 탄핵소추권이 사법 독립을 침해하는 정치적 수단으로 남용돼서는 안 된다고 지적했으며, 남부지법은 사법권 독립이 헌법적 가치임을 강조했다. 인천지법 부장판사회의도 유감을 표명했다. 북부지법 회의에는 소속 법관 66명 중 45명이 참석해 의결했다.",
+          "source": "노컷뉴스",
+          "category": "society",
+          "is_important": true
+        },
+        {
+          "title": "연세대, 22일 자정 대법원장 탄핵 규탄 학생총회 개최 확정",
+          "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008900312",
+          "published": "2026-12-18T17:31:00+00:00",
+          "summary": "연세대 총학생회가 중앙운영위원 19명 찬성과 온라인 연서명 1,650명 참여로 소집 요건 충족. 22일 자정 신촌캠퍼스 중앙도서관 앞 잔디광장에서 총회 열고 탄핵소추안 가결 규탄 결의 논의. 고려대·서울대 이어 주요 대학으로 확산.",
+          "source": "SBS 뉴스",
+          "category": "society",
+          "is_important": true
+        },
+        {
+          "title": "고려대·서울대·연세대 연이어 대법원장 탄핵 규탄 학생총회 개최",
+          "link": "https://www.yna.co.kr/view/AKR20261219001100004",
+          "published": "2026-12-18T16:15:47+00:00",
+          "summary": "고려대 학생총회에서 탄핵소추 규탄 결의안 통과 후 서울대·연세대도 소집 요건 충족. 한양대 등 다른 대학에서도 연서명 진행 중. 학생 사회의 집단적 입장 표명 지속 전망.",
+          "source": "연합뉴스",
+          "category": "society",
+          "is_important": true
+        },
+        {
+          "title": "특검, 선관위 투표지분류기 입찰 비리 직원 2명 구속영장 청구",
+          "link": "https://www.yonhapnewstv.co.kr/news/MYH202612182323384In",
+          "published": "2026-12-18T14:23:39+00:00",
+          "summary": "중앙선관위 전현직 5급 공무원 2명 배임·공무상비밀누설 혐의. 2023년 납품 업체 선정 과정에서 특정 회사 특혜로 147억 원 계약 체결 관여 혐의. 감사원 감사로 정황 포착돼 정직 처분 요구됨.",
+          "source": "연합뉴스TV",
+          "category": "society",
+          "is_important": true
+        },
+        {
+          "title": "용인 반도체클러스터 방류수 갈등, 추가 상생협약으로 새 국면",
+          "link": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003295650",
+          "published": "2026-12-18T14:13:40+00:00",
+          "summary": "경기도·정부·안성시·SK하이닉스·농어촌공사 참여해 수질관리 기준 강화와 고삼저수지 우회 방류시설 설치 합의. 추미애 지사 취임 후 세 차례 행정지도와 협의 거쳐 산업 경쟁력과 지역 환경 보호 동시 고려한 합의 도출.",
+          "source": "오마이뉴스",
+          "category": "society",
+          "is_important": true
+        },
+        {
+          "title": "고려대 이어 서울대·연세대도 학생총회 추진…조희대 대법원장 탄핵 규탄 대학가 확산",
+          "link": "https://www.khan.co.kr/article/202612182117001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=society_news",
+          "published": "2026-12-18T12:17:00+00:00",
+          "summary": "고려대가 조희대 대법원장 탄핵소추를 규탄하는 학생총회를 열어 결의안을 의결한 데 이어 서울대와 연세대, 한양대 등에서도 학생총회 소집을 위한 서명 운동이 진행되고 있다. 대학가 집단 대응이 확산하는 양상이다.",
+          "source": "경향신문",
+          "category": "society",
+          "is_important": true
+        },
+        {
+          "title": "서울대도 대법원장 탄핵 규탄 학생총회 소집 요건 충족",
+          "link": "https://www.hani.co.kr/arti/society/society_general/1292698.html",
+          "published": "2026-12-18T12:16:00+00:00",
+          "summary": "서울대 학내 커뮤니티 연서명에 774명 참여해 총학생회 회칙상 소집 기준 500명 넘어. 단과대학생회장연석회의가 유효성 검증 후 일정 공고 예정. 안건은 국회 탄핵소추 규탄 결의와 헌법재판소 신속·공정 심리 촉구. 연세대·한양대에서도 연서명 진행 중.",
+          "source": "한겨레",
+          "category": "society",
+          "is_important": true
+        },
+        {
+          "title": "북한이탈주민 맹효심, 제네바 유엔 회의서 장애인 인권 실태 증언",
+          "link": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003295348",
+          "published": "2026-12-18T11:15:31+00:00",
+          "summary": "북한이탈주민이자 장애인 인권 활동가인 맹효심 씨가 스위스 제네바 유엔 회의에서 북한 장애인 인권 실태를 증언했다. 그는 17세 때 가족과 압록강을 건너 탈북했으며, 북한 내 부패와 폭력을 겪고 자유를 찾아 한국에 정착했다. 국제 인권단체 프리덤하우스는 2026년 평가에서 북한의 정치적 권리와 시민적 자유 점수를 100점 만점에 3점으로 매겨 최하위권으로 분류했다. 유엔 장애인권리위원회도 2025년 북한의 장애인 관련 법률 미이행과 차별, 접근성 격차를 지적했다. 맹 씨는 위험을 감수하며 얼굴과 실명을 공개한 채 국내외에서 북한 장애인 인권 개선을 요구하는 활동을 이어가고 있다.",
+          "source": "오마이뉴스",
+          "category": "society",
+          "is_important": true
+        },
+        {
+          "title": "서대문구청, 대학가 화재 빌라 불법 개조 확인…시정 조치 예정",
+          "link": "https://www.hani.co.kr/arti/society/society_general/1292697.html",
+          "published": "2026-12-18T10:48:00+00:00",
+          "summary": "서울 서대문구 남가좌동 빌라 화재로 7명이 다친 사고와 관련해 구청 현장 점검 결과, 다중주택으로 등록된 건물에 개별 취사 시설이 설치되고 근린생활시설로 등록된 곳이 주택으로 쓰인 불법 용도 변경 사실이 확인됐다. 구청은 행정 조처에 나설 예정이다.",
+          "source": "한겨레",
+          "category": "society",
+          "is_important": true
+        },
+        {
+          "title": "\"계단 중간에서 숨이 턱\"…나이 탓인 줄 알았는데 만성폐쇄성폐질환 진단",
+          "link": "https://www.donga.com/news/Society/article/all/20261219/135229242/1",
+          "published": "2026-12-18T16:57:41+00:00",
+          "summary": "65세 남성이 계단 오를 때 숨이 차고 기침, 가래 증상으로 병원을 찾아 만성폐쇄성폐질환(COPD) 진단을 받았다. 의료계는 초기에는 운동할 때만 증상이 나타나 방치하기 쉽다며 조기 발견과 금연, 흡입제 치료의 중요성을 강조했다.",
+          "source": "동아일보",
+          "category": "society",
+          "is_important": false
+        },
+        {
+          "title": "경북 경산서 엽사 총에 60대 부상…멧돼지로 착각해 발포",
+          "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008900294",
+          "published": "2026-12-18T15:20:00+00:00",
+          "summary": "경북 경산시 남천면 야산에서 엽사가 60대 남성을 멧돼지로 오인해 엽총을 발사, 오른쪽 다리 등에 총상을 입혔다. 피해자는 병원으로 이송됐으며 경찰이 엽사를 상대로 정확한 사고 경위를 조사 중이다.",
+          "source": "SBS 뉴스",
+          "category": "society",
+          "is_important": false
+        },
+        {
+          "title": "연합뉴스 종합: 민형배 전남광주시장 측근 비리 논란 등 주요 단신 모음",
+          "link": "https://www.yna.co.kr/view/AKR20261218180000054",
+          "published": "2026-12-18T15:11:53+00:00",
+          "summary": "연합뉴스가 민형배 전남광주시장 측근의 뇌물·횡령 기용 논란, 평창 선자령 등산객 추락 구조, IQ 54 지적장애인 현역 입대 오류, 조성진 피아니스트 독일 공항 인종차별 폭로, 중국 하얼빈 병든 돼지 유통 의혹 등 주요 단신 뉴스를 종합 보도했다.",
+          "source": "연합뉴스",
+          "category": "society",
+          "is_important": false
+        },
+        {
+          "title": "[포인트뉴스] 주말 더 춥다…일요일 강원 산지 또 폭설 외",
+          "link": "https://www.yonhapnewstv.co.kr/news/MYH202612182318135fO",
+          "published": "2026-12-18T14:18:13+00:00",
+          "summary": "주말 중부 내륙 체감온도 영하 10도 안팎으로 떨어지고 일요일 강원 산지에 폭설 예보. 서울광장 스케이트장 18일 개장, 조성진 독일 공항 인종차별 폭로, 제주항 꼬리 다친 참돌고래 열흘째 맴돎 등 소식도 전해졌다.",
+          "source": "연합뉴스TV",
+          "category": "society",
+          "is_important": false
+        },
+        {
+          "title": "서울지하철 2호선 퇴근길 신호장애로 22분간 운행 중단",
+          "link": "https://www.khan.co.kr/article/202612181917001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=society_news",
+          "published": "2026-12-18T10:17:00+00:00",
+          "summary": "18일 오후 6시 15분경 서울지하철 2호선 신대방역~합정역 구간에서 관제시스템 현장정보전송장치 이상으로 신호장애가 발생했다. 서울교통공사는 직원을 투입해 수신호로 열차를 안내했으며, 약 22분 만인 오후 6시 37분경 복구를 완료했다. 퇴근 시간대 발생한 장애로 열차 운행이 지연되어 시민들이 불편을 겪었다.",
+          "source": "경향신문",
+          "category": "society",
+          "is_important": false
+        }
+      ],
+      "overseas": [
+        {
+          "title": "영국 정부, 6개 지방자치단체의 최대 150% 재산세 인상 요청 거부",
+          "link": "https://www.theguardian.com/society/2026/dec/17/government-blocks-six-councils-extraordinary-council-tax-rises",
+          "published": "2026-12-17T19:29:19+00:00",
+          "summary": "영국 정부가 완즈워스 등 6개 런던 자치구의 최대 150% 재산세 인상 요청을 주민투표 없이 불허했다. 당초 예외를 기대했던 자치구들은 갑작스러운 결정에 반발하며 파산 위기와 필수 서비스 축소를 경고했다.",
+          "source": "The Guardian",
+          "category": "society",
+          "is_important": true
+        }
+      ]
+    },
+    "life": {
+      "domestic": [
+        {
+          "title": "계단 오를 때 숨찬 증상, 단순 노화 아닌 만성폐쇄성폐질환 가능성",
+          "link": "https://www.donga.com/news/Society/article/all/20261219/135229242/1",
+          "published": "2026-12-18T16:57:41+00:00",
+          "summary": "65세 A씨가 계단 오르기와 짧은 거리 걷기 시 숨찬 증상을 노화 탓으로 여겼으나, 만성폐쇄성폐질환(COPD) 진단을 받았다. 의료계에 따르면 COPD는 초기에는 운동 시에만 증상이 나타나고 휴식 시에는 불편함을 느끼지 못해 조기 발견이 어렵다. 숨이 차는 원인은 공기를 들이마시는 것보다 내쉬는 과정의 문제로, 장기간 흡연이나 유해물질 노출로 폐포가 손상되어 날숨 시 공기가 원활히 배출되지 않기 때문이다. 기침과 가래가 간헐적으로 나타날 수 있어 주의가 필요하다.",
+          "source": "동아일보",
+          "category": "life",
+          "is_important": true
+        },
+        {
+          "title": "사춘기 자녀 등 한쪽 튀어나옴, 특발성 척추측만증 의심해야",
+          "link": "https://www.donga.com/news/It/article/all/20261218/135228066/2",
+          "published": "2026-12-18T16:40:00+00:00",
+          "summary": "중학생 김양(14)이 어머니에 의해 등이 한쪽 튀어나온 것이 발견되어 병원 진료 결과 특발성 척추측만증으로 진단받았다. 척추가 35도 가까이 휘어 있었으며, 통증은 없지만 어깨와 허리 뒤틀림이 나타난다. 척추측만증은 척추가 옆으로 휘고 회전하는 3차원적 변형으로 전체 유병률은 약 2%이나 수술이 필요한 중증은 드물다. 최근 성장호르몬 주사 아동 증가로 조기 발견 사례가 늘고 있으며, 급성장기에 발병이 많다.",
+          "source": "동아일보",
+          "category": "life",
+          "is_important": true
+        },
+        {
+          "title": "전문가 \"이노시톨, 난임 치료 효과 근거 없어…정상 식사면 보충 불필요\"",
+          "link": "https://www.donga.com/news/Society/article/all/20261218/135229131/1",
+          "published": "2026-12-18T14:52:08+00:00",
+          "summary": "김지연 서울과학기술대 교수가 식약처 브리핑에서 이노시톨이 난임 치료나 다낭성 난소 증후군에 효과가 있다는 광고에 과학적 근거가 없다고 밝혔다. 체내 합성이 가능해 정상적인 식사 시 별도 섭취가 불필요하다고 강조했다.",
+          "source": "동아일보",
+          "category": "life",
+          "is_important": true
+        },
+        {
+          "title": "정신과 의사 74% 폭행 경험…\"사법입원 등 국가 책임 강화 필요\"",
+          "link": "https://www.yna.co.kr/view/AKR20261218159000530",
+          "published": "2026-12-18T09:07:13+00:00",
+          "summary": "정신과 의사 74%가 폭행 경험을 가진 것으로 나타났으며, 사법입원 제도 도입 등 국가 차원의 책임 강화가 필요하다는 주장이 제기됐다. 기사에는 평창 등산객 구조, 병무청 입대 실수, 연예인 결별, 조성진 인종차별, 중국 배우 체포, 10대 여성 폭행, 정신병원 환자 간 폭행, 중국 병든 돼지 유통, 한국은행 지방 이전 반대, G20, 서울대 탄핵 규탄, 이재명 대통령 방미, 일본 핵잠수함, 토지거래허가구역 등 다수의 무관한 뉴스가 함께 실려 있다.",
+          "source": "연합뉴스",
+          "category": "life",
+          "is_important": true
+        },
+        {
+          "title": "종근당, 공정거래 자율준수 평가 7회 연속 AA등급 획득",
+          "link": "https://www.donga.com/news/It/article/all/20261218/135226992/1",
+          "published": "2026-12-18T08:07:26+00:00",
+          "summary": "종근당이 공정거래위원회 주관 '2026년 공정거래 자율준수 프로그램(CP) 등급평가'에서 AA등급을 받아 2016년부터 7회 연속 최고 등급을 유지했다. 회사는 매년 자율준수 선포식과 내부 모니터링을 실시하고, 위반 임직원 제재 및 우수 부서 시상, 온·오프라인 교육을 병행하고 있다. 또한 부패방지경영시스템(ISO 37001)과 규범준수경영시스템(ISO 37301) 인증을 획득해 준법 경영 체계를 운영 중이다.",
+          "source": "동아일보",
+          "category": "life",
+          "is_important": true
+        },
+        {
+          "title": "순천시, 국립의대 부지 연말까지 교육부로 소유권 이전",
+          "link": "https://www.yna.co.kr/view/AKR20261218133100054",
+          "published": "2026-12-18T07:13:11+00:00",
+          "summary": "순천시가 국립의대 설립 예정 부지의 소유권을 올해 연말까지 교육부로 이전할 계획이다.",
+          "source": "연합뉴스",
+          "category": "life",
+          "is_important": true
+        },
+        {
+          "title": "전기장판·온수매트 장시간 사용 시 저온화상 주의 필요",
+          "link": "https://www.khan.co.kr/article/202612181232001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=life_news",
+          "published": "2026-12-18T03:32:00+00:00",
+          "summary": "겨울철 필수품인 전기장판과 온수매트를 장시간 사용할 경우 저온화상 위험이 있어 주의가 필요하다. 피부와 장시간 접촉 시 낮은 온도에서도 화상을 입을 수 있으므로 사용 시 적절한 온도 조절과 사용 시간 제한, 이불 등을 깔고 사용하는 등 안전 수칙 준수가 중요하다.",
+          "source": "경향신문",
+          "category": "life",
+          "is_important": true
+        },
+        {
+          "title": "오키나와 한국인 관광객 70% 렌터카 이용, 연말연시 20% 할인 진행",
+          "link": "https://www.khan.co.kr/article/202612181132001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=life_news",
+          "published": "2026-12-18T02:32:00+00:00",
+          "summary": "2025년 오키나와를 찾은 한국인 관광객이 60만 6600명으로 전년 대비 28.8% 증가했다. 이들 중 70%가 렌터카를 이용하는 것으로 나타나 예약 편의성과 가격이 여행 준비의 핵심 요소로 떠올랐다. 이에 오키렌이 연말연시 20% 할인 프로모션을 진행한다.",
+          "source": "경향신문",
+          "category": "life",
+          "is_important": true
+        },
+        {
+          "title": "올해 대한민국 최고 관광지에 부산 광안리해수욕장 선정",
+          "link": "https://www.khan.co.kr/article/202612180956001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=life_news",
+          "published": "2026-12-18T00:56:00+00:00",
+          "summary": "부산 광안리해수욕장이 광안대교 경관과 드론라이트쇼를 결합한 야간 관광 콘텐츠로 '올해의 관광지'에 선정됐다. 전남 장흥의 옛 교도소를 리모델링한 '빠삐용집' 등도 함께 뽑혔다.",
+          "source": "경향신문",
+          "category": "life",
+          "is_important": true
+        },
+        {
+          "title": "한국관광공사, '관광 플러스테크'로 기술 스타트업 8곳 선정",
+          "link": "https://www.khan.co.kr/article/202612180800005/?utm_source=khan_rss&utm_medium=rss&utm_campaign=life_news",
+          "published": "2026-12-17T23:00:00+00:00",
+          "summary": "한국관광공사가 '관광 플러스테크' 사업을 통해 기술 스타트업 8곳을 선정, 관광 현장과의 접점을 마련한다. AI 자동계산대·통번역으로 외국인 접근성을 높이고 숙박·체험·지역상권 정보를 제공하며, 캠핑카 공유 플랫폼과 외국인 유학생 주거 지원 서비스 '엔코스테이', 여행 크리에이터 데이터 마케팅 플랫폼 '세시간전' 등이 포함됐다.",
+          "source": "경향신문",
+          "category": "life",
+          "is_important": true
+        },
+        {
+          "title": "중앙대병원 김한구 교수, 의료데이터 활용 공로로 복지부장관 표창 수상",
+          "link": "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045619",
+          "published": "2026-12-18T17:54:11+00:00",
+          "summary": "중앙대병원 성형외과 김한구 교수가 의료 AI와 보건의료데이터의 체계적 수집·활용 기반을 마련하고 국가 데이터 활성화에 기여한 공로로 보건복지부장관 표창을 받았다. 김 교수는 의료마이데이터 조성사업, 건강정보고속도로사업, 의료데이터중심병원 사업 등 국가사업에서 데이터 수집·활용 기반을 구축했으며, 국가통합바이오빅데이터구축사업의 기관 연구책임자로서 임상정보 생산과 인체유래물 수집 체계 마련, 정보시스템 연계 등을 수행했다.",
+          "source": "청년의사",
+          "category": "life",
+          "is_important": false
+        },
+        {
+          "title": "동아에스티, 공정위 CP 등급평가서 AA 등급 획득",
+          "link": "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045616",
+          "published": "2026-12-18T17:51:41+00:00",
+          "summary": "동아에스티가 공정거래위원회 주관 '2026년 공정거래 자율준수 프로그램(CP) 등급평가'에서 AA 등급을 받았다. CP 등급평가는 CP 도입 1년 이상 기업을 대상으로 운영 현황과 실적을 종합 평가하는 제도다. 동아에스티는 매년 자율준수 강화 프로그램 선포식을 열고 임직원 실천 의지를 다지며, 법규 위반 예방을 위한 다양한 활동을 펼치고 있다. CP 위험 평가와 사전 업무 협의 제도 등을 운영 중이다.",
+          "source": "청년의사",
+          "category": "life",
+          "is_important": false
+        },
+        {
+          "title": "박홍근 \"순천대 의대, 지역의료·지방소멸 해법 되도록 지원\"",
+          "link": "https://www.yna.co.kr/view/AKR20261218149951054",
+          "published": "2026-12-18T09:16:46+00:00",
+          "summary": "박홍근 의원이 순천대 의과대학이 지역의료 강화와 지방소멸 문제 해결의 대안이 될 수 있도록 지원하겠다고 밝혔다. 해당 기사에는 평창 선자령 등산객 추락 사고, 병무청 입대 실수, 연예인 결별, 조성진 인종차별 토로, 중국 배우 체포, 정신병원 환자 폭행, 중국 병든 돼지 유통, 한국은행 지방 이전 반대, G20 정상회의, 서울대 탄핵 규탄, 이재명 대통령 방미, 일본 핵잠수함 도입, 토지거래허가구역 재지정 등 다수의 무관한 뉴스가 혼재되어 있다.",
+          "source": "연합뉴스",
+          "category": "life",
+          "is_important": false
+        },
+        {
+          "title": "인간개발연구원, 제12회 HDI인간경영대상 시상식 개최",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE93R29HcXpwdnNQWkVfTURrMFFoTzFMU3dIdmxtcHBRRG5lV3dPY1dERUgwejJIWVd0OVRQWTVudlBDT0NKUFZPeEZkZFlIM2VuOGZ5NERUR2p4Zw?oc=5",
+          "published": "2026-12-18T01:45:00+00:00",
+          "summary": "인간개발연구원이 제12회 HDI인간경영대상 시상식을 개최했다. 기사 제목 외에 구체적인 수상자, 선정 기준, 시상 내용 등 상세 정보는 제공되지 않았다.",
+          "source": "농민신문",
+          "category": "life",
+          "is_important": false
+        },
+        {
+          "title": "가락시장 도매법인 사장단과 농민신문사, 유통환경 변화 공동 대응 다짐",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5kZFg1NXE5SzJzb3lhdURKTVcya2s1eGdIaDdyLWpDbUxTMGpCMEYtdS1Bb0FIRDlROFg4eFpWaVJ1d0pudE0tZFk0ZjdaM0JDdHFja0tfa25yZw?oc=5",
+          "published": "2026-12-18T00:02:00+00:00",
+          "summary": "가락시장 도매법인 사장단과 농민신문사가 급변하는 유통 환경에 함께 대응하기로 다짐했다.",
+          "source": "농민신문",
+          "category": "life",
+          "is_important": false
+        },
+        {
+          "title": "기본소득 시범지역 전입자 39% \"이주 결정 시 기본소득 고려했다\"",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9oc1hlT2tFa2FnYnE1WFFYMXNfUHY4WEItRVc1RWVjUXhGUUJuSmk5X1dZaDZBc1pqOEJMMW53djZ6bUVpWng3c2U0aEJOMklueHpfdnM4UEwxdw?oc=5",
+          "published": "2026-12-16T09:42:00+00:00",
+          "summary": "기본소득 시범지역으로 전입한 사람의 39%가 이주지 선택 시 기본소득 지급 여부를 고려했다고 답했다.",
+          "source": "농민신문",
+          "category": "life",
+          "is_important": false
+        },
+        {
+          "title": "경북 새의성농협, 공공형 계절근로사업 4년차 마무리",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE53ekJLclYyZWRWQ3JVSVJpWFhRaHRBV2QwS1BPY2kxQ3dNTGZoRVZRTE9fSFVKX3FaOHdYYVJ0VWFvcXVkZ2tlWVpaQThYUVBHM2VkZmZmTjYtZw?oc=5",
+          "published": "2026-12-16T08:00:00+00:00",
+          "summary": "경북 새의성농협이 공공형 계절근로사업 4년차를 성공적으로 마쳤다.",
+          "source": "농민신문",
+          "category": "life",
+          "is_important": false
+        }
+      ],
+      "overseas": [
+        {
+          "title": "세계 최고령 산타 학교 운영자 체험기: 50년간 산타 양성해온 부부의 이야기",
+          "link": "https://www.theguardian.com/lifeandstyle/2026/dec/18/experience-run-worlds-oldest-santa-school",
+          "published": "2026-12-18T05:00:01+00:00",
+          "summary": "1937년 설립된 찰스 W 하워드 산타 클로스 스쿨을 1987년부터 부부가 이어받아 50년간 운영해온 사연이 소개되었습니다. 건설 노동자였던 남편이 산타가 되기 위해 입교한 뒤 학교를 인수해 현재까지 산타 양성을 이어오고 있습니다.",
+          "source": "The Guardian",
+          "category": "life",
+          "is_important": true
+        },
+        {
+          "title": "크리스마스 선물로 '물건' 대신 경험·구독·기부 추천",
+          "link": "https://www.theguardian.com/thefilter/2026/dec/18/best-charity-gifts-experiences-subscriptions-christmas-uk",
+          "published": "2026-12-18T15:00:11+00:00",
+          "summary": "가디언이 크리스마스 선물로 물리적 물건 대신 정기 구독 서비스나 경험형 선물을 제안했다. 커피·치즈·차 정기 배송부터 자선 단체 기부까지, 받는 사람이 오래 즐길 수 있고 쓰레기를 줄이는 대안들을 소개했다.",
+          "source": "The Guardian",
+          "category": "life",
+          "is_important": false
+        },
+        {
+          "title": "\"맥주 먼저 와인 나중\" 숙취 예방 속설, 과학적 근거 없다",
+          "link": "https://www.theguardian.com/lifeandstyle/2026/dec/18/is-it-true-drink-beer-before-wine-youll-be-fine",
+          "published": "2026-12-18T12:00:09+00:00",
+          "summary": "랜캐스터 의대 애덤 테일러 교수는 술 마시는 순서가 숙취 심각도에 영향을 주지 않는다고 밝혔다. 2019년 임상영양학 저널 연구에서도 맥주→와인 순서와 와인→맥주 순서 간 숙취 차이는 없었다. 중요한 건 총알코올 양과 마신 속도다.",
+          "source": "The Guardian",
+          "category": "life",
+          "is_important": false
+        },
+        {
+          "title": "빅토리아 시대 구빈원을 현대적 로프트 아파트로 개조",
+          "link": "https://www.theguardian.com/lifeandstyle/2026/dec/18/apartment-victorian-workhouse-party-pad",
+          "published": "2026-12-18T11:30:06+00:00",
+          "summary": "팟캐스터 마이크 울러와 파트너가 런던 캠버웰의 2등급 문화재 '세인트 자일스 타워' 1베드룸 아파트를 1970년대 뉴욕 로프트 스타일로 리모델링했다. 곡선 벽과 높은 천장을 살리고 주방을 확장해 파티 공간으로 탈바꿈시켰다.",
+          "source": "The Guardian",
+          "category": "life",
+          "is_important": false
+        },
+        {
+          "title": "영국에서 아보카도 키우기, 생각보다 즐거운 도전",
+          "link": "https://www.theguardian.com/lifeandstyle/2026/dec/18/growing-avocados-in-uk",
+          "published": "2026-12-18T11:00:08+00:00",
+          "summary": "영국 정원에서도 아보카도 나무를 키울 수 있다는 사실이 밝혀졌다. 가디언 필자는 2년 전 선물 받은 아보카도 묘목이 현관에서 잘 자라고 있다고 전했다. 잭 월링턴의 신간 '그로워 개더러'를 읽고 생각이 바뀌었다며, 씨앗에서 싹 틔우는 방법을 소개했다. 씨앗을 깨끗이 씻어 이쑤시개로 고정해 물에 반쯤 담그면 몇 주에서 몇 달 뒤 싹이 트기 시작한다. 열매를 맺으려면 10년 정도 걸리지만 관엽식물로 즐기기엔 충분하다.",
+          "source": "The Guardian",
+          "category": "life",
+          "is_important": false
+        },
+        {
+          "title": "가디언 선정 최고의 위스키 75종 시음기",
+          "link": "https://www.theguardian.com/thefilter/2024/dec/17/best-whisky",
+          "published": "2026-12-18T10:00:14+00:00",
+          "summary": "가디언이 스카치, 싱글몰트, 블렌디드, 버번 등 위스키 75종을 직접 시음해 최고의 제품을 추천했다. 예산별로 가성비 좋은 블렌디드부터 고급 싱글몰트까지 다양하게 구성됐다. 유기농 보리로 만든 엔시안(Nc'nean) 싱글몰트는 여성 창업, B Corp 인증, 넷제로 달성 등으로 주목받으며 하이볼로 마시기 좋다고 평가했다. 인도 람푸르(Rampur) 더블 캐스크는 히말라야 지하수를 사용해 독특한 풍미를 낸다.",
+          "source": "The Guardian",
+          "category": "life",
+          "is_important": false
+        },
+        {
+          "title": "크리스마스 규칙을 깬 날, 호텔 점심의 기묘한 추억",
+          "link": "https://www.theguardian.com/lifeandstyle/2026/dec/18/the-christmas-i-broke-the-rules-we-went-to-a-hotel-for-lunch-and-it-was-stuffed-with-english-eccentrics",
+          "published": "2026-12-18T07:00:02+00:00",
+          "summary": "1990년대 초반, 매년 크리스마스마다 시어머니와 장인어른의 요리 신경전으로 긴장감이 감돌던 가정이 호텔 외식으로 전통을 깼다. 장인어른이 칠면조 조리 시간을 자꾸 늦춰 시어머니의 채소 요리 일정을 망치곤 했다. 마요네즈와 케첩을 섞어 새우 칵테일 소스 만들기만 담당했던 필자는 이를 편안한 연례 행사로 여겼다. 어머니가 \"내년엔 밖에서 먹자\"고 선언한 뒤 실제로 호텔을 예약했고, 그곳엔 영국 특유의 괴짜들로 가득했다.",
+          "source": "The Guardian",
+          "category": "life",
+          "is_important": false
+        },
+        {
+          "title": "크리스마스 복장 제안: 잠옷 대신 벨벳·새틴 같은 촉감 좋은 소재로 특별하게",
+          "link": "https://www.theguardian.com/fashion/gallery/2026/dec/18/yule-look-great-what-to-wear-on-christmas-day",
+          "published": "2026-12-18T06:00:03+00:00",
+          "summary": "가디언 기사가 크리스마스 당일 입을 옷으로 화려한 잠옷 대신 벨벳이나 새틴 등 촉감이 좋은 고급 소재를 추천했습니다. 편안하면서도 특별한 분위기를 낼 수 있다는 조언입니다.",
+          "source": "The Guardian",
+          "category": "life",
+          "is_important": false
+        }
+      ]
+    },
+    "culture": {
+      "domestic": [
+        {
+          "title": "공주 왕도심, 백제 고도에서 문화 여행지로 재조명",
+          "link": "https://www.donga.com/news/Culture/article/all/20261218/135228074/2",
+          "published": "2026-12-18T16:40:00+00:00",
+          "summary": "공주 구도심을 '왕도심'으로 재명명하며 1500년 백제 고도의 자존심을 되살렸다. 금강변 고마나루에서 출발해 독립서점, 갤러리, 카페가 밀집한 원도심을 달리며 천년 고도의 역사와 현대의 여유를 동시에 체험하는 코스가 소개되었다.",
+          "source": "동아일보",
+          "category": "culture",
+          "is_important": true
+        },
+        {
+          "title": "만해 한용운 '님의 침묵' 출간 100주년 기념 낭독회, 종교·문학계 인사 한자리에",
+          "link": "https://www.hani.co.kr/arti/culture/book/1292701.html",
+          "published": "2026-12-18T14:45:00+00:00",
+          "summary": "만해 한용운의 시집 '님의 침묵' 출간 100주년을 맞아 강원도 양양에서 종교인과 문인들이 함께하는 낭독회가 열렸다. 수녀, 신부, 스님과 조정래, 도종환, 나태주 등 시인·소설가 20여 명이 참여해 만해의 대표작 25편을 250여 명의 청중 앞에서 낭송했다. 소설가 조정래는 만해가 한국 근대사와 시사에 끼친 결정적 역할을 강조하며 '당신을 보았습니다'를 낭독했다.",
+          "source": "한겨레",
+          "category": "culture",
+          "is_important": true
+        },
+        {
+          "title": "걸그룹 베스티, 데뷔 13년 만에 '연애의 조건'으로 음악방송 첫 1위",
+          "link": "https://www.khan.co.kr/article/202612182146001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=culture_news",
+          "published": "2026-12-18T12:46:00+00:00",
+          "summary": "해체했던 걸그룹 베스티가 2013년 발표곡 '연애의 조건'으로 쇼트폼 챌린지 인기에 힘입어 역주행, KBS '뮤직뱅크'에서 데뷔 4900일 만에 첫 1위를 차지했다. K팝 걸그룹 사상 데뷔 후 첫 1위까지 최장 기간 기록을 경신했으며, 멜론 차트 최상위권을 유지 중이다.",
+          "source": "경향신문",
+          "category": "culture",
+          "is_important": true
+        },
+        {
+          "title": "김중업 설계 국내 최초 연구용 원자로 건물, 철거 위기서 보존 가닥",
+          "link": "https://www.hani.co.kr/arti/culture/culture_general/1292689.html",
+          "published": "2026-12-18T09:15:00+00:00",
+          "summary": "건축가 김중업이 설계한 국내 최초 연구용 원자로 1호기 관련 건물들이 철거 위기에서 벗어났다. 국가유산청이 한국전력 등과 협의체를 구성해 보존 범위와 활용 방안을 논의하기로 합의하며 철거 절차를 중단시켰다. 원자로 본체는 이미 국가등록문화유산으로 지정돼 있다.",
+          "source": "한겨레",
+          "category": "culture",
+          "is_important": true
+        },
+        {
+          "title": "함안 아라가야, 국내 여섯 번째 고도로 지정",
+          "link": "https://www.hani.co.kr/arti/culture/culture_general/1292672.html",
+          "published": "2026-12-18T07:59:00+00:00",
+          "summary": "경남 함안의 아라가야 유적이 경주, 부여, 공주, 익산, 고령에 이어 국내 여섯 번째 고도(古都)로 지정됐다. 국가유산청 심의위원회 의결로 결정됐으며, 말이산 고분군 등 유적을 활용한 보존·육성 사업 지원을 받게 된다.",
+          "source": "한겨레",
+          "category": "culture",
+          "is_important": true
+        },
+        {
+          "title": "천명관·천쓰홍, 개발 광풍 속 망령과 땅 다룬 소설 출간",
+          "link": "https://www.khan.co.kr/article/202612181400001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=culture_news",
+          "published": "2026-12-18T05:00:00+00:00",
+          "summary": "한국 천명관과 대만 천쓰홍 작가가 '망령과 땅'을 주제로 협업한 소설집 '흰 밤 검은 낮'을 펴냈다. 개발 열풍에 휩싸인 시골 마을을 배경으로, 귀신 대신 명품과 주식을 믿는 현대인의 욕망과 상실감을 두 작가의 시선으로 풀어냈다.",
+          "source": "경향신문",
+          "category": "culture",
+          "is_important": true
+        },
+        {
+          "title": "채널A '신랑수업2' 류효영·이태성, 명동 데이트서 직진 애정 표현",
+          "link": "https://www.donga.com/news/Culture/article/all/20261219/135229236/1",
+          "published": "2026-12-18T16:56:25+00:00",
+          "summary": "채널A 예능 '신랑수업2'에서 류효영과 이태성이 명동 데이트를 즐겼다. 류효영이 이태성을 '자기야'라고 부르며 포옹하고, 오락실 벌칙으로 딱밤 대신 이마에 입맞춤을 하는 등 적극적인 애정 표현을 보였다. 이태성은 당황하면서도 미소를 감추지 못했다.",
+          "source": "동아일보",
+          "category": "culture",
+          "is_important": false
+        },
+        {
+          "title": "12월 19일 오늘의 운세",
+          "link": "https://www.donga.com/news/Culture/article/all/20261218/135228048/2",
+          "published": "2026-12-18T16:40:00+00:00",
+          "summary": "동아일보가 12월 19일자 띠별 운세를 제공했다.",
+          "source": "동아일보",
+          "category": "culture",
+          "is_important": false
+        },
+        {
+          "title": "연합뉴스 문화 분야 단신 모음",
+          "link": "https://www.yna.co.kr/view/AKR20261218175000005",
+          "published": "2026-12-18T12:26:17+00:00",
+          "summary": "연합뉴스 문화 섹션의 단신 기사 모음으로, 최양업 신부 시복 심사 통과 소식과 정은채·김충재 결별, 조성진의 독일 공항 인종차별 토로, 중국 아역 배우 룽쯔산 체포 등 문화·연예계 관련 짧은 소식들이 나열되어 있다.",
+          "source": "연합뉴스",
+          "category": "culture",
+          "is_important": false
+        },
+        {
+          "title": "배우 정은채·디자이너 김충재, 공개 연애 3년 만에 결별",
+          "link": "https://www.khan.co.kr/article/202612182034001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=culture_news",
+          "published": "2026-12-18T11:34:00+00:00",
+          "summary": "배우 정은채와 디자이너 겸 방송인 김충재가 공개 연애 약 3년 만에 결별했다. 양측 소속사는 서로의 앞날을 응원하기로 했다고 밝혔다. 두 사람의 열애 사실은 2024년 3월 알려졌으며, 정은채는 이후 인터뷰에서 김충재를 언급하며 애정을 드러낸 바 있다.",
+          "source": "경향신문",
+          "category": "culture",
+          "is_important": false
+        },
+        {
+          "title": "씨네21 OTT 리뷰 시즌2 관련 기사",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1Ld2kwU1JUSzRyVjZ2UWZlVmhhYTJSMjBfLWdDenlZRzFfVGtMX1JRVm5EUTI0c0g0LURINm1qdkhab1g0R0JKRUd3aVBhVDV6UjRkTWNR?oc=5",
+          "published": "2026-12-18T11:05:00+00:00",
+          "summary": "씨네21의 'OTT 리뷰 시즌2' 코너 관련 기사이나, 제공된 원문에는 제목 외에 구체적인 리뷰 대상 작품이나 비평 내용 등 세부 정보가 포함되어 있지 않다.",
+          "source": "씨네21",
+          "category": "culture",
+          "is_important": false
+        },
+        {
+          "title": "7대 종단, 내년 서울 세계청년대회 개최와 교황 방한 환영",
+          "link": "https://www.yna.co.kr/view/AKR20261218171600005",
+          "published": "2026-12-18T11:02:54+00:00",
+          "summary": "국내 7대 종단이 내년 서울에서 열리는 세계청년대회 개최와 교황 방한을 환영한다는 입장을 밝혔다.",
+          "source": "연합뉴스",
+          "category": "culture",
+          "is_important": false
+        },
+        {
+          "title": "비틀스 미공개 녹음 테이프, 60여 년 만에 법정 분쟁",
+          "link": "https://www.yna.co.kr/view/AKR20261218170900085",
+          "published": "2026-12-18T10:57:03+00:00",
+          "summary": "사라졌던 비틀스의 녹음 테이프가 60여 년 만에 발견돼 소유권을 둘러싼 법정 다툼이 벌어지고 있다.",
+          "source": "연합뉴스",
+          "category": "culture",
+          "is_important": false
+        },
+        {
+          "title": "김경묵 감독이 바라본 겨울 전시회 특집",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9VYVZPdW04d0hzN2VvaTh4SEwzWWdTMG16THR5bVZ2RXJTaEJmYWIzQWhsZkpVZ1BLTkpuMlhMbHNmaTZ1dkNBU3BwV242TUJwRVRiYi13?oc=5",
+          "published": "2026-12-18T09:05:00+00:00",
+          "summary": "씨네21이 김경묵 감독의 시선으로 겨울철 전시회들을 조명하는 특집 기사를 다뤘다.",
+          "source": "씨네21",
+          "category": "culture",
+          "is_important": false
+        },
+        {
+          "title": "'쇼쇼쇼' 500회 연출한 황정태 전 KBS 이사 별세",
+          "link": "https://www.khan.co.kr/article/202612181749001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=culture_news",
+          "published": "2026-12-18T08:49:00+00:00",
+          "summary": "한국형 버라이어티쇼의 틀을 마련한 것으로 평가받는 황정태 전 KBS 이사가 향년 89세로 별세했다. 고인은 1961년 KBS 공채 1기로 입사해 '쇼쇼쇼' 등 인기 프로그램을 연출했다.",
+          "source": "경향신문",
+          "category": "culture",
+          "is_important": false
+        },
+        {
+          "title": "영화 '아이스 워' 상세 정보 공개",
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9CZnNObUw4SllOenhILUlENHNFODExVGpDdnhFY1BfOTZuVE13OTY0TWhXa2xheWE4ZWVFQ2hhanRqcEJqY2M5WUFKTnJybUFyYVlpT1M3Ung?oc=5",
+          "published": "2026-12-18T07:13:03+00:00",
+          "summary": "씨네21이 영화 '아이스 워'의 상세 정보를 소개했다.",
+          "source": "씨네21",
+          "category": "culture",
+          "is_important": false
+        },
+        {
+          "title": "그림책 '거인의 정원'이 부끄럼 많은 아이를 변화시킨 이야기",
+          "link": "https://www.hani.co.kr/arti/culture/book/1292615.html",
+          "published": "2026-12-18T03:00:00+00:00",
+          "summary": "최정인 작가의 그림책 '거인의 정원'을 통해 낯선 세계와의 만남으로 내면이 성장하는 아이의 모습을 조명했다. 거인의 정원 경험 후 아이는 밝은 표정으로 친구들과 어울리기 시작한다.",
+          "source": "한겨레",
+          "category": "culture",
+          "is_important": false
+        }
+      ],
+      "overseas": [
+        {
+          "title": "2026년 할리우드 교훈: '어벤져스: 둠스데이'는 마블 박사학위 필요, '프로젝트 헤일 메리'와 '스타워즈: 스타파이터'가 희망",
+          "link": "https://www.theguardian.com/film/2026/dec/18/avengers-doomsday-hollywood-marvel",
+          "published": "2026-12-18T15:50:11+00:00",
+          "summary": "가디언 평론에 따르면 2026년 할리우드는 상반된 교훈을 얻었다. '어벤져스: 둠스데이'는 마블 세계관 지식이 필수인 반면, '스타워즈: 스타파이터'는 사전 지식 없이 즐길 수 있고 '프로젝트 헤일 메리'는 신선한 SF로 호평받았다. 디즈니의 폭스 인수로 엑스맨이 합류한 점이 멀티버스 최대 사건으로 꼽힌다.",
+          "source": "The Guardian",
+          "category": "culture",
+          "is_important": true
+        },
+        {
+          "title": "성탄절 카드에 담기엔 너무 불편한 명화 5선, 뭉크부터 레오나르도까지",
+          "link": "https://www.theguardian.com/artanddesign/2026/dec/18/christmas-brothel-munch-leonardo-five-festive-masterpieces-cards",
+          "published": "2026-12-18T11:00:07+00:00",
+          "summary": "기존 명화 속 성탄 이야기를 다룬 작품들이 카드용으로 쓰일 때 불편한 요소들이 잘려 나간다는 점을 지적한다. 런던 내셔널 갤러리가 판매하는 보티첼리 '신비한 탄생' 카드는 악마와 종말 예언 부분을 잘라냈다. 기사에서는 레오나르도 다 빈치의 미완성 '동방박사의 경배' 등 성탄의 어두운 면을 드러내 카드로는 부적합한 걸작 5점을 소개한다.",
+          "source": "The Guardian",
+          "category": "culture",
+          "is_important": true
+        },
+        {
+          "title": "여성 게이머 몰리는 'GTA 6', 첫 여성 주인공 루시아가 바꾼 풍경",
+          "link": "https://www.theguardian.com/games/2026/dec/18/grand-theft-auto-for-the-girls-why-women-are-flocking-to-gta-vi",
+          "published": "2026-12-18T10:00:03+00:00",
+          "summary": "11월 출시된 'GTA 6'가 여성 플레이어 유입을 이끌고 있다. 시리즈 최초 여성 주인공 루시아(라티나)가 등장하면서, 기존에 게임을 접하지 않았던 10대 소녀 등 새로운 여성 유저층이 유입됐다. 일부 우파 인플루언서가 '워크(woke)해졌다'고 비난하지만, 게임의 폭력성과 성인 등급은 전작과 동일하다. 혼혈 가정 등 현실 다양성을 반영한 점이 여성 유저에게 어필했다는 분석이다.",
+          "source": "The Guardian",
+          "category": "culture",
+          "is_important": true
+        },
+        {
+          "title": "가디언 선정 2026년 영국 최고 영화 1위 '미노타우르스'… 즈뱌긴체프가 그린 전쟁의 일상",
+          "link": "https://www.theguardian.com/film/2026/dec/18/best-films-of-2026-in-the-uk-no-1-minotaur",
+          "published": "2026-12-18T06:00:04+00:00",
+          "summary": "안드레이 즈뱌긴체프 감독의 '미노타우르스'가 가디언 선정 2026년 영국 최고 영화 1위에 올랐다. 우크라이나 전쟁 5년 차, 지방의 화이트칼라 부부 삶을 통해 전쟁의 폭력과 배신이 일상에 스며든 러시아 사회의 초상을 그렸다. 감독은 코로나 후유증과 자국 정부의 적대 속에서도 프랑스 망명 중 영화를 완성했다.",
+          "source": "The Guardian",
+          "category": "culture",
+          "is_important": true
+        },
+        {
+          "title": "연극 '뱀불즈드': 1992년 페레스트로이카기 러시아 청년들의 자본주의 적응기",
+          "link": "https://www.theguardian.com/stage/2026/dec/18/mother-russia-review-hampstead-theatre-lauren-yee-soviet-perestroika",
+          "published": "2026-12-18T14:35:20+00:00",
+          "summary": "로렌 이의 신작 '뱀불즈드'가 햄스테드 극장에서 공연 중이다. 1992년 상트페테르부르크를 배경으로 공산주의 붕괴 후 자본주의 자유에 혼란스러워하는 두 청년 드미트리와 예브게니, 그리고 인격화된 '어머니 러시아'가 등장해 소비에트 붕괴기 혼란을 풍자한다.",
+          "source": "The Guardian",
+          "category": "culture",
+          "is_important": false
+        },
+        {
+          "title": "티나셰 '팝스타' 앨범 비하인드: '팝은 끈적하고 재미있는 노래, 멍청한 것 아냐'",
+          "link": "https://www.theguardian.com/music/2026/dec/18/tinashe-popstar-guardian-no1-album-of-the-year-interview",
+          "published": "2026-12-18T14:00:12+00:00",
+          "summary": "티나셰가 2026년 올해의 앨범 1위 '팝스타(Popstar)' 제작 과정을 밝혔다. 당초 3부작 완결용 미니 앨범이었으나 첫 곡 '팝스타'를 쓰며 팝 스타덤의 모순을 탐구하는 대작으로 확장됐다. 임포스터 신드롬과 화려한 무대 뒤 진짜 자아의 갈등을 전자음과 R&B로 풀어냈다.",
+          "source": "The Guardian",
+          "category": "culture",
+          "is_important": false
+        },
+        {
+          "title": "피터 브래드쇼가 선정한 2026년 '브래디상' 영화 베스트 10",
+          "link": "https://www.theguardian.com/film/2026/dec/18/braddies-peter-bradshaw-fillm-picks-of-the-year-2026",
+          "published": "2026-12-18T10:00:05+00:00",
+          "summary": "가디언 수석 평론가 피터 브래드쇼가 2026년 영국 개봉작을 대상으로 개인적 취향의 '브래디상'을 발표했다. 작품상, 감독상, 연기상, 촬영상, 각본상, 신인 감독상, 주류 언론이 외면할 영화 등 10개 부문으로 구성됐다. 제임스 본드 신작에 로버트 패틴슨이 캐스팅되고 드니 빌뇌브가 연출, 스티븐 나이트가 각본을 맡는다는 소식도 함께 전했다.",
+          "source": "The Guardian",
+          "category": "culture",
+          "is_important": false
+        },
+        {
+          "title": "BBC 연말 특선 TV 가이드… '에이드리언 몰'·프랑스 수사극·'오만과 편견' 스핀오프 등",
+          "link": "https://www.theguardian.com/tv-and-radio/ng-interactive/2026/dec/18/sacks-appeal-its-your-bumper-christmas-tv-guide",
+          "published": "2026-12-18T06:00:01+00:00",
+          "summary": "가디언이 BBC 연말 연휴 주요 편성작을 소개했다. 데이비드 니콜스 각색의 '에이드리언 몰의 비밀 일기' 드라마화, 올리비에 노레크 원작 프랑스 수사극 '서피스' 결방, 제인 오스틴 '오만과 편견' 스핀오프 '메리 베넷' 신작 3부작, 부유한 펜들포드 가문 배경의 미스터리 등이 방영된다.",
+          "source": "The Guardian",
+          "category": "culture",
+          "is_important": false
+        }
+      ]
+    },
+    "it": {
+      "domestic": [
+        {
+          "title": "엔비디아 대비 3분의 1 가격…경쟁사 반격 본격화",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8tRjJFbjB1T29US1ZKOHExeDQ3M3VfLWZtTWZITlhxU3lpa0t2d1lCSnFpNkZhTDV5eG93cXlUUnN5dVFzbVl1RmJjMmN0REt6R2RSa1I4YUJsUQ?oc=5",
+          "published": "2026-12-18T17:10:00+00:00",
+          "summary": "엔비디아 제품 가격의 3분의 1 수준이라는 경쟁사 제품이 등장하며 시장 반격이 시작됐다는 보도다. 구체적인 제품명이나 스펙은 기사 제목에만 언급돼 상세 내용은 확인되지 않는다.",
+          "source": "구글 뉴스",
+          "category": "it",
+          "is_important": true
+        },
+        {
+          "title": "AI 클로드, 433년 전 셰익스피어 미공개 소송 기록 발굴",
+          "link": "https://www.aitimes.com/news/articleView.html?idxno=218593",
+          "published": "2026-12-18T16:56:50+00:00",
+          "summary": "앤트로픽의 클로드 5.2를 활용해 1593년 작성된 윌리엄 셰익스피어의 소송 기록이 영국 법률 데이터베이스에서 새로 발견됐다. UC샌타크루즈 벤저민 브린 교수가 발표한 내용으로, AI가 역사학 연구에서도 새로운 성과를 내고 있음을 보여준다.",
+          "source": "AI타임스",
+          "category": "it",
+          "is_important": true
+        },
+        {
+          "title": "미스트랄, 오픈 모델 지능 평가서 글로벌 3위 기록...딥시크와 근소한 차이",
+          "link": "https://www.aitimes.com/news/articleView.html?idxno=218599",
+          "published": "2026-12-18T16:47:10+00:00",
+          "summary": "미스트랄 AI가 중국 외 지역 개발 오픈웨이트 모델 중 최고 지능 지수를 기록했다. 엔비디아와 공동 개발한 '미스트랄 5 플래시'와 '미스트랄 5 나노'가 아티피셜 애널리시스 평가에서 나란히 글로벌 5위 내 진입했다. 플래시는 100만 토큰 컨텍스트를 지원하며 지능 지수 40점으로 문샷AI 키미 K3.1 프로(47점)에 이어 높은 순위를 차지했다.",
+          "source": "AI타임스",
+          "category": "it",
+          "is_important": true
+        },
+        {
+          "title": "구글 AI, 콩고 에볼라 발생 고위험 지역 18곳 중 15곳 사전 예측 성공",
+          "link": "https://www.aitimes.com/news/articleView.html?idxno=218603",
+          "published": "2026-12-18T16:38:31+00:00",
+          "summary": "구글의 지리공간 AI '구글 어스 AI'가 콩고민주공화국 에볼라 유행 당시 새로 발생한 18개 지역 중 15곳을 고위험 지역으로 사전 분류했다. 재현율 83.3%로 기존 모델(약 73%)을 웃돌았다. WHO는 이 기술로 수주 걸리던 분석을 수분 만에 마치고 이동식 검사실 배치 등 대응 우선순위를 정했다. 뎅기열 예측에서도 성능 향상이 확인됐다.",
+          "source": "AI타임스",
+          "category": "it",
+          "is_important": true
+        },
+        {
+          "title": "한양대·고려대 연구진, AI 음성 대화 시 개인정보 우려 감소 확인",
+          "link": "https://www.etnews.com/20261218000475",
+          "published": "2026-12-18T13:48:57+00:00",
+          "summary": "AI와 음성으로 대화할 때 문자 대화보다 개인정보 우려가 낮다는 연구 결과가 나왔다. 170명 대상 실험에서 음성 대화군 우려 점수는 3.81점, 문자 4.77점, 혼합형 5.01점으로 나타났다. 다만 실제 개인정보 제공 횟수에는 유의미한 차이가 없어 '프라이버시 역설'이 확인됐다. 김정원 교수는 우려 감소가 실제 보안 강화를 의미하지 않는다고 강조했다.",
+          "source": "전자신문",
+          "category": "it",
+          "is_important": true
+        },
+        {
+          "title": "대덕전자, 반도체 기판 생산설비에 5040억 원 추가 투자...올해 누적 1.8조 원",
+          "link": "https://zdnet.co.kr/view/?no=20261218203410",
+          "published": "2026-12-18T11:34:10+00:00",
+          "summary": "대덕전자가 반도체 시장 수요 증가 대응을 위해 2030년까지 5040억 원을 추가 투자한다고 밝혔다. 올해 발표한 신규 시설 투자 누적액은 1조 8290억 원에 달한다. 투자는 FC-BGA, FC-CSP 등 고부가가치 기판 생산능력 확충에 쓰일 예정이다. 3분기 누적 매출 1조 1654억 원, 영업이익 2094억 원으로 전년 대비 크게 늘었다.",
+          "source": "ZDNet Korea",
+          "category": "it",
+          "is_important": true
+        },
+        {
+          "title": "정부 '모두의 AI' 출시 3일 만에 일일 활성 이용자 63만 명 돌파",
+          "link": "https://www.etnews.com/20261218000455",
+          "published": "2026-12-18T09:35:41+00:00",
+          "summary": "과기정통부는 대국민 무료 AI 에이전트 '모두의 AI'가 출시 사흘 만에 누적 다운로드 120만 건, 일평균 활성 이용자 63만 명, 전체 이용자 203만 명을 기록했다고 밝혔다. 전화·메신저·포털 등 익숙한 채널로 접근성이 높았고, 증명서 발급·KTX 예매 등 공공 서비스 연계 실적도 나타났다. 참여 기업들은 초기 지적된 추론 오류 등을 국내 데이터와 실시간 검색 확대로 개선 중이다. 정부는 내년 2,500억 원 예산으로 GPU 임차 지원과 중소기업 참여 확대를 추진하며, AI 에이전트의 예약·결제 대행 시 이용자 보호 방안도 검토할 계획이다.",
+          "source": "전자신문",
+          "category": "it",
+          "is_important": true
+        },
+        {
+          "title": "카카오 비즈니스, AI 에이전트 연결로 생태계 전환 추진",
+          "link": "https://byline.network/2026/12/18_29182773-2/",
+          "published": "2026-12-18T09:31:42+00:00",
+          "summary": "카카오가 '카카오 비즈니스 페어 2026' 등 행사를 통해 AI 에이전트 간 연결로 사업자·소비자 관계를 재편하려는 전략을 밝혔다. 황준연 리더는 '아무것도 몰라도 AI가 다 해주는 형태'로 바꾸겠다고 말했다. 카카오톡을 만남의 공간으로 유지하면서 양측 AI 에이전트를 잇는 데 집중한다.",
+          "source": "바이라인네트워크",
+          "category": "it",
+          "is_important": true
+        },
+        {
+          "title": "삼성전자, 하이닉스에 내줬던 반도체 왕좌 탈환 나서",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBRMTRCTE84R1RRNzA5dTlXUXN0NFFDQ2ZBNG1WTE5hZmJFemh4a256NzYwNjFwaVY2bWZ4bzRqOTdIX1hSN2czZ0JpS3VWV2NmOVdMeU0tS3BZQQ?oc=5",
+          "published": "2026-12-18T07:07:12+00:00",
+          "summary": "삼성전자가 SK하이닉스에 내줬던 시장 선두 자리를 되찾기 위한 반격에 나섰다는 보도다. 기사 제목 외에 구체적 제품·기술·일정 등 세부 내용은 제공되지 않았다.",
+          "source": "구글 뉴스",
+          "category": "it",
+          "is_important": true
+        },
+        {
+          "title": "다우기술 '사방넷' 개인정보 유출 사고...API 인증키 탈취당해",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPRk1VbXM1MFdJQ1hwU1ljNFRIVU1NWTNnODg0WExSRVM3VDdObEd1aG5nYjRadFBNY3RBNnU3RDhNRFVGV3NVeFBKcUNvMUhQRmVaT21lTG1Uc21taTg0VzEycXFuaVhEbFNteGU2MHBfZTA5R055eHBLcGFjRmppX1JR0gGWAUFVX3lxTFBvaVdKQVFrdkJGUW5QT084ODRvU3dKUnJtLTctMlBtUnNwOE5nd2VoODVqR2ZFaFozMUpqZlhtT2xGTXBLRUpEYk5UOGJSRGtlS3BmLUxKOU5yLUFodDFIMW05SEttd3RLSHN5ZUxhS1JTMGx0QXVDRkw4c1dTYVZUTXAzUEhwamVRMzNXYnVlRHFNcDJiUQ?oc=5",
+          "published": "2026-12-18T06:05:00+00:00",
+          "summary": "다우기술의 이커머스 통합 관리 솔루션 '사방넷'에서 개인정보 유출 사고가 발생했다. API 인증키가 탈취당한 것으로 알려졌으며, 단독 보도된 사안이다. 피해 규모와 구체적 경위는 제공된 정보만으로는 확인되지 않는다.",
+          "source": "구글 뉴스",
+          "category": "it",
+          "is_important": true
+        },
+        {
+          "title": "한국경제 IT 기사 모음: 연봉 2.7억 직업·AI 통신사 추천·고용 충격·클로드 CEO 발언",
+          "link": "https://www.hankyung.com/article/2026121897877",
+          "published": "2026-12-18T13:18:18+00:00",
+          "summary": "한국경제 보도 여러 건이 묶여 있다. 네이버 검색 1위 통신사는 KT이나 AI 추천은 LG유플러스였다는 테스트 결과, AI로 인한 '조용한 고용 충격'으로 퇴사자 미충원 현상, 다리오 아모데이 앤트로픽 CEO가 '10년 내 인류 멸종 가능성 10% 미만'이라고 반박한 내용 등이 포함돼 있다.",
+          "source": "한국경제",
+          "category": "it",
+          "is_important": false
+        },
+        {
+          "title": "한국경제 기사: 네이버 블로그 미이용자 추천 요청 결과 보도",
+          "link": "https://www.hankyung.com/article/2026121897677",
+          "published": "2026-12-18T12:45:01+00:00",
+          "summary": "한국경제 기사로 네이버 블로그를 보지 않던 이용자에게 추천을 요청했을 때 뜻밖의 결과가 나왔다는 내용이다. 구체적인 기사 본문 내용은 제공된 텍스트에서 확인할 수 없으며, 로그인 후 이용 가능한 유료 기사로 보인다.",
+          "source": "한국경제",
+          "category": "it",
+          "is_important": false
+        },
+        {
+          "title": "티엘아이, 원익디투아이 흡수합병 재추진…18개월 만",
+          "link": "https://zdnet.co.kr/view/?no=20261218212308",
+          "published": "2026-12-18T12:25:03+00:00",
+          "summary": "원익홀딩스 계열 팹리스 티엘아이가 원익디투아이 흡수합병을 다시 추진한다. 2025년 4월 계획 철회 후 18개월 만이다. 양사 모두 DDI 등 디스플레이 반도체 설계가 주력이다. 합병 비율 1:0.1966, 존속사명은 원익디투아이로 변경 예정. 임시주총 1월 15일, 합병기일 2월 16일로 잡혔다.",
+          "source": "ZDNet Korea",
+          "category": "it",
+          "is_important": false
+        },
+        {
+          "title": "경기도의회 민주당, 생성형 AI로 홍보물·영상 제작 실습 교육 진행",
+          "link": "https://www.etnews.com/20261218000470",
+          "published": "2026-12-18T12:19:25+00:00",
+          "summary": "경기도의회 더불어민주당 의원들이 생성형 AI를 활용해 웹자보와 홍보 영상을 직접 만드는 실습 교육을 받았다. 챗GPT와 구글 플로(Flow) 등을 이용해 의정활동 사진과 보도자료로 SNS 홍보물과 숏폼 영상을 제작하는 과정을 익혔다. 의원들은 첨단 기술 교육으로 의정 역량 강화와 미래 지향적 의회 조성을 기대했다.",
+          "source": "전자신문",
+          "category": "it",
+          "is_important": false
+        },
+        {
+          "title": "국방혁신기술보안협회, 내년 2월 'K-RMF 실무교육' 첫 개설",
+          "link": "https://zdnet.co.kr/view/?no=20261218200114",
+          "published": "2026-12-18T11:01:14+00:00",
+          "summary": "국방혁신기술보안협회가 세종대 사이버안보연구소와 함께 국방 사이버보안 위험관리제도(K-RMF) 실무 인력 양성을 위한 교육 과정을 내년 2월 처음 연다. 관리자 과정(3일, 21시간)과 전문가 과정(4일, 28시간)으로 나뉘며, 가상 사업 실습을 통해 6단계 산출물 작성 능력을 기른다. 협회는 교육과 연계한 'K-RMF 전문가' 민간자격 등록도 내년 4월 시행을 목표로 추진 중이다.",
+          "source": "ZDNet Korea",
+          "category": "it",
+          "is_important": false
+        },
+        {
+          "title": "스마일게이트, 인디게임 100팀 참여 '비버롹스 2026' 개최...창작자 육성 확대",
+          "link": "https://byline.network/2026/12/18-660/",
+          "published": "2026-12-18T08:26:58+00:00",
+          "summary": "스마일게이트 퓨처랩이 수도권 최대 인디게임 페스티벌 '비버롹스 2026'을 세텍(SETEC)에서 열었다. 100개 팀이 참가해 역대 최대 규모를 기록했으며, 전시 비용은 주최 측이 전액 부담했다. 단순 전시를 넘어 FGT존 운영, IP 확장 기획전시, 창작자 세션 등 개발·홍보·시장 진출을 지속 지원하는 프로그램으로 확대됐다.",
+          "source": "바이라인네트워크",
+          "category": "it",
+          "is_important": false
+        },
+        {
+          "title": "해시드, 관계 중심 소셜 AI 에이전트 '부이' 전략 공개",
+          "link": "https://byline.network/2026/12/16_2918273-4/",
+          "published": "2026-12-18T07:17:34+00:00",
+          "summary": "블록체인 투자사 해시드가 개인용 AI 에이전트 '부이(Vooy)'를 통해 이용자뿐 아니라 친구·가족과의 관계 맥락까지 이해하는 소셜 AI 전략을 발표했다. 단체 채팅방에 각자 에이전트를 초대해 일정 조율·예약 등을 협업하게 하는 기능이 핵심이다. 김동현 CPO는 내년 2~3분기면 대다수 에이전트가 기본 과업 수행에 도달할 것이라며, 관계 이해를 차별화 포인트로 삼았다. 다만 타인과의 소통 시 개인정보 공개 범위 설정 등은 과제로 남았다.",
+          "source": "바이라인네트워크",
+          "category": "it",
+          "is_important": false
+        },
+        {
+          "title": "대동, 회생절차 신청…국내외 M&A 관심 다수",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBoUEFmNm4xRnNISnh5aWZaT2lFMTE0aEk2Ni1QUnk3Y1VDUzlPVlFFUF96QkxZMUUxc3drZWxaZnltcUk5VFdzZl9VWnBudGtSdlBOUlFfU2ZDQmtOQ1FfeHFJQkE?oc=5",
+          "published": "2026-12-18T05:13:05+00:00",
+          "summary": "농기계 기업 대동이 회생절차를 신청했다. 회사 측은 국내외 다수 기업이 M&A에 관심을 보이고 있으며 일부와 논의 중이라고 밝혔다. 구체적 상대나 조건은 공개되지 않았다.",
+          "source": "디지털데일리",
+          "category": "it",
+          "is_important": false
+        },
+        {
+          "title": "SK하이닉스·기획예산처, 탄소제거 산업 육성 협력...환경성과 크레딧 선구매 확대",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB3bXRBek05ZVpaQlNCcWN4TVY4Nkc5UXpTQnVzZEtpeERuaGNnTlJsNHlxZUdLT3B6NU9uaUdSRDV2OG9wUy1EVHB2MzdpNnBHWEFIVzZEeXg3SEVFRVphUzdnZGU?oc=5",
+          "published": "2026-12-18T03:00:00+00:00",
+          "summary": "SK하이닉스와 기획예산처가 탄소제거 산업 육성을 위해 협력하고 환경성과 크레딧 선구매를 확대하기로 했다. 구체적인 협력 내용과 규모는 제공된 제목 외에 추가 정보가 없다.",
+          "source": "디지털데일리",
+          "category": "it",
+          "is_important": false
+        }
+      ],
+      "overseas": [
+        {
+          "title": "IO 인터랙티브, 제임스 본드 게임 '007 퍼스트 라이트' 후속작 개발 공식 발표",
+          "link": "https://www.bbc.co.uk/news/articles/cxlyllyzmj93o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-18T18:08:57+00:00",
+          "summary": "IO 인터랙티브가 아마존 MGM 스튜디오와 협력해 '007 퍼스트 라이트' 후속작을 개발 중이라고 밝혔다. 하칸 아브락 CEO는 전작이 500만 장 판매되며 성공했고, 후속작에서도 오리지널 스토리와 더 화려한 액션을 선보이겠다고 전했다.",
+          "source": "BBC News",
+          "category": "it",
+          "is_important": true
+        },
+        {
+          "title": "돌고래 소리 모방하는 수중 드론 군집, 유럽 해저 케이블 감시 투입 예정",
+          "link": "https://arstechnica.com/ai/2026/12/drone-swarm-talks-like-dolphins-to-hide-military-comms-while-hunting-subs/",
+          "published": "2026-12-18T17:59:32+00:00",
+          "summary": "독일 유로아틀라스가 개발한 자율 수중 드론 '그레이샤크'가 돌고래 통신 방식을 모방한 암호화 통신으로 잠수함과 기뢰를 탐지한다. 2027년부터 유럽 해저 케이블 인근 순찰에 투입될 예정이며, 유럽 정부들이 초기 물량을 주문했다.",
+          "source": "Ars Technica",
+          "category": "it",
+          "is_important": true
+        },
+        {
+          "title": "엔비디아 이사회, 젠슨 황 CEO 복귀 경위 상원 서한으로 설명",
+          "link": "https://www.nytimes.com/2026/12/18/technology/nvidia-board-congress-letter-jensen-huang.html",
+          "published": "2026-12-18T17:43:00+00:00",
+          "summary": "엔비디아 이사회가 코리 부커 상원의원에게 서한을 보내 젠슨 황 CEO의 신속한 복귀 배경을 설명했다. 트럼프 행정부 당국자들과의 상호작용 내용 등도 일부 포함된 것으로 알려졌다.",
+          "source": "New York Times",
+          "category": "it",
+          "is_important": true
+        },
+        {
+          "title": "AdvancedMD, 보안 우려로 6만5천 의료진용 소프트웨어 중단",
+          "link": "https://techcrunch.com/2026/12/18/advancedmd-takes-healthcare-software-used-by-65000-providers-offline-over-a-security-concern/",
+          "published": "2026-12-18T17:04:15+00:00",
+          "summary": "클라우드 기반 의료 소프트웨어 기업 AdvancedMD가 보안 문제로 이틀째 모든 시스템을 중단했다. 전자의무기록(EHR), 전자처방, 원격진료, 환자 포털, 예약 기능 등이 모두 작동하지 않아 미국 내 1만4천여 의료기관, 6만5천여 의료진이 영향을 받고 있다. 최근 주요 기관을 겨냥한 사이버 공격이 빈번해지자 기업들이 데이터 보호를 위해 시스템을 선제적으로 내리는 사례가 늘고 있다.",
+          "source": "TechCrunch",
+          "category": "it",
+          "is_important": true
+        },
+        {
+          "title": "앤트로픽, 생물학 난제 해결 위해 과학자들과 협업…'단서 없는' 연구비 지원",
+          "link": "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
+          "published": "2026-12-18T17:00:22+00:00",
+          "summary": "앤트로픽이 단백질 접힘 연구자 프리드(Fried) 연구팀에 클로드가 제안한 가설 중 일부를 검증하도록 연구비를 지원했다. 연구자는 AI가 논문 결론을 곧이곧대로 받아들여 인간이라면 거절할 가설도 제안했으나, 인간 직관으로는 떠올리기 힘든 새로운 연구 방향을 제시받았다고 평가했다. 지원금은 초기 12만 달러에 추가 10만 달러로, 조건 없는 자선 기금 형태다.",
+          "source": "Ars Technica",
+          "category": "it",
+          "is_important": true
+        },
+        {
+          "title": "사상 최대 사이버 공격 물결... 전방위적 피해 확산",
+          "link": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-18T16:25:48+00:00",
+          "summary": "영국 정보위원회(ICO)는 2026년 사이버 사고 신고가 역대 최다를 기록할 전망이라고 밝혔다. 9월까지 접수된 3,270건은 연간 최고치에 육박한다. 정부·기업·의료·보안업체 등 전 분야가 타격을 입었으며, 전문가들은 랜섬웨어 서비스화와 공급망 공격 증가를 주원인으로 지목한다.",
+          "source": "BBC News",
+          "category": "it",
+          "is_important": true
+        },
+        {
+          "title": "오픈AI, 챗GPT에 실시간 영상 채팅 기능 추가",
+          "link": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+          "published": "2026-12-18T16:00:00+00:00",
+          "summary": "오픈AI가 챗GPT에 카메라로 주변 사물을 보여주거나 화면을 공유해 답변을 얻는 실시간 영상 채팅 기능을 도입했다. GPT-Live-1.2 모델이 유료 사용자 기본 음성 모드로 적용되며, 15개 신규 음성도 추가됐다. 개발자용 API로도 제공돼 '비 마이 아이즈' 등에서 테스트 중이다.",
+          "source": "TechCrunch",
+          "category": "it",
+          "is_important": true
+        },
+        {
+          "title": "메타, 영국 온라인 안전법 과징금 권한 놓고 옴콤 상대 소송서 패소",
+          "link": "https://www.bbc.co.uk/news/articles/cm4gnnnyq5pzo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-18T15:20:54+00:00",
+          "summary": "영국 고등법원이 메타의 소송을 기각하고 통신규제기관 옴콤(Ofcom)의 손을 들어줬다. 옴콤은 온라인 안전법 위반 시 전 세계 매출의 최대 10% 또는 1800만 파운드 중 큰 금액을 과징금으로 부과하고, 전 세계 매출 기준 수수료로 운영비를 충당할 수 있다. 메타는 '불균형적'이라며 반발했으나 법원은 규제기관 권한 내라고 판단했다. 에픽게임즈도 메타 측을 지지했으나 받아들여지지 않았다.",
+          "source": "BBC News",
+          "category": "it",
+          "is_important": true
+        },
+        {
+          "title": "의사들, AI 환자 피해 우려에도 불구하고 모델 훈련 참여",
+          "link": "https://www.theguardian.com/technology/2026/dec/18/doctors-training-ai",
+          "published": "2026-12-18T12:51:48+00:00",
+          "summary": "전 세계 수만 명의 의사가 부업으로 AI 모델 훈련에 참여하고 있다. 제프리 황 등 의사들은 주 20시간, 시간당 400달러를 받으며 CT·MRI 판독, 진단 보조 등 전문 지식을 AI에 가르친다. 비용 절감과 자동화 수요가 배경이나, 의사들은 알고리즘이 인간 판단을 대체해 오진 위험을 키울까 우려한다.",
+          "source": "The Guardian",
+          "category": "it",
+          "is_important": true
+        },
+        {
+          "title": "듀오링고 'AI 퍼스트' 전환에 파워 유저들 반발·탈퇴 움직임",
+          "link": "https://www.wired.com/story/duolingo-went-ai-first-some-power-users-are-rage-quitting/",
+          "published": "2026-12-18T12:00:00+00:00",
+          "summary": "듀오링고가 'AI 퍼스트' 전략을 선언하며 콘텐츠 제작 등에 생성형 AI를 대폭 도입하자, 일부 열성 사용자들이 서비스 품질 저하와 인간적 요소 상실을 이유로 분노하며 구독 해지 및 탈퇴 움직임을 보이고 있다. 레딧 등 커뮤니티에서는 AI 생성 문장의 부자연스러움과 오류를 지적하는 목소리가 크다.",
+          "source": "WIRED",
+          "category": "it",
+          "is_important": true
+        },
+        {
+          "title": "AI 인프라 핵심 코어위브, 막대한 부채 위기 직면",
+          "link": "https://www.nytimes.com/2026/12/18/business/coreweave-ai-debt.html",
+          "published": "2026-12-18T11:54:01+00:00",
+          "summary": "AI 데이터센터 기업 코어위브(CoreWeave)가 마이크로소프트, 오픈AI, 엔비디아 등 주요 고객사를 확보하며 급성장했으나, 막대한 부채로 붕괴 위험에 직면했다. 창업자들이 취미로 시작한 사업이 제국을 이뤘으나 재무 건전성이 우려된다.",
+          "source": "New York Times",
+          "category": "it",
+          "is_important": true
+        },
+        {
+          "title": "영국 이민국, 아동 난민 사진 무단으로 AI 연령 판정 테스트에 활용",
+          "link": "https://www.theguardian.com/global-development/2026/dec/18/uk-immigration-asylum-seekers-home-office-ai-children-adults-age-verification",
+          "published": "2026-12-18T09:00:02+00:00",
+          "summary": "영국 내무부가 망명 신청 아동의 사진 250만 장을 동의 없이 AI 연령 확인 시스템 테스트에 사용한 사실이 드러났다. 인권 단체들은 아프리카·아시아 출신 아동이 성인으로 오판돼 성인 망명 절차로 넘겨질 위험이 크다고 경고했다. 법적 근거와 동의 절차 부재가 쟁점이다.",
+          "source": "The Guardian",
+          "category": "it",
+          "is_important": true
+        },
+        {
+          "title": "영국, 주당 100건 이상 사이버 공격 발생…AI 악용으로 올해 최악 기록 경신 전망",
+          "link": "https://www.theguardian.com/technology/2026/dec/18/britain-100-cyber-attacks-a-week",
+          "published": "2026-12-18T08:22:11+00:00",
+          "summary": "영국 정보위원회(ICO) 발표에 따르면 올해 1~9월 신고된 개인정보 유출 해킹 건수가 3,270건으로, 이미 작년 연간 총계에 육박했다. 주당 100건 이상 꼴이다. 세인스버리, 뉴룩, AJ벨 등 대형 기업 피해가 잇따르는 가운데, ICO는 AI 기술이 공격 자동화·고도화를 부추겨 2026년이 역대 최악의 해킹 해가 될 것이라고 경고했다.",
+          "source": "The Guardian",
+          "category": "it",
+          "is_important": true
+        },
+        {
+          "title": "앤트로픽, AI '클로드'가 찾아낸 수백 가지 생물학적 가설 공개…연구비 1억 달러 지원",
+          "link": "https://www.bbc.co.uk/news/articles/cq8e00j065nro?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-18T07:06:04+00:00",
+          "summary": "앤트로픽이 AI 모델 클로드가 공공 유전체 데이터를 분석해 도출한 수만 건의 잠재적 생물학적 발견 중 수백 가지를 '클로드 추측(Claude Conjectures)' 카탈로그로 공개했다. 인간 뇌의 미확인 유전자, 상어 후각 관련 유전자 등이 포함되며, 앤트로픽은 검증을 위해 최대 1억 달러의 연구비를 지원할 계획이다. 일부는 자사 실험실에서 예비 검증 중이다.",
+          "source": "BBC News",
+          "category": "it",
+          "is_important": true
+        },
+        {
+          "title": "미라 무라티의 씽킹 머신스, 실시간 AI 모델 '잉클링 인터랙션' 제한적 공개",
+          "link": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+          "published": "2026-12-18T01:32:25+00:00",
+          "summary": "미라 무라티가 이끄는 씽킹 머신스 랩(TML)이 음성, 영상, 화면 공유를 실시간으로 처리하는 AI 모델 '잉클링 인터랙션'의 무료 웹 데모를 미국 사용자 대상으로 제한 공개했다. 이 모델은 대화 맥락을 파악해 개입 시점을 판단하고, 복잡한 작업은 백그라운드 에이전트에 넘기며 대화를 지속한다. 무라티는 오픈AI 임시 CEO 시절을 다룬 영화 'Artificial' 개봉을 앞두고 있다.",
+          "source": "TechCrunch",
+          "category": "it",
+          "is_important": true
+        },
+        {
+          "title": "더 교묘하고 은밀해진 결제 카드 스키밍 공격의 새 시대 도래",
+          "link": "https://arstechnica.com/security/2026/12/credit-card-skimmer-attacks-on-e-commerce-sites-are-back-in-a-big-way/",
+          "published": "2026-12-18T17:23:52+00:00",
+          "summary": "결제 카드 정보를 훔치는 스키밍 공격이 더욱 정교해지고 탐지하기 어려워지고 있다. 스펙트럼(Spectrum) 등 기업들은 지속적인 보안 모니터링으로 대응 중이나, 로우스(Lowe's)와 버버(Vervor)는 논평 요청에 응하지 않았다. 개인이 카드 데이터 도난을 막을 뾰족한 수는 카드 사용을 중단하는 것뿐이며, 카드 사용자는 월간 명세서를 꼼꼼히 확인해 무단 결제 여부를 감시해야 한다.",
+          "source": "Ars Technica",
+          "category": "it",
+          "is_important": false
+        },
+        {
+          "title": "WIRED, AI 칩 '킬 스위치' 보안 위험성 지적",
+          "link": "https://www.wired.com/story/a-kill-switch-for-ai-chips-is-a-security-nightmare/",
+          "published": "2026-12-18T16:00:00+00:00",
+          "summary": "WIRED가 AI 반도체에 내장된 원격 비활성화 기능(킬 스위치)이 오히려 보안 악몽이 될 수 있다고 경고했다. 로렌 구드 선임 기자가 실리콘밸리 AI·반도체 동향을 다루며 이 문제를 조명했다.",
+          "source": "WIRED",
+          "category": "it",
+          "is_important": false
+        },
+        {
+          "title": "르보와 보텍스IQ 프로 무선 청소기 50% 할인 판매",
+          "link": "https://www.wired.com/story/levoit-vortexiq-pro-cordless-vacuum-deal/",
+          "published": "2026-12-18T14:34:03+00:00",
+          "summary": "와이어드 기자가 르보와 보텍스IQ 프로 무선 스틱 청소기를 직접 사용해본 뒤 최고 할인 가격이라며 추천했다. 1.6kg의 가벼운 무게, 60분 배터리, 녹색 먼지 감지 조명, 엉킴 방지 브러시, 원터치 먼지통 비우기 등이 장점으로 꼽혔다.",
+          "source": "WIRED",
+          "category": "it",
+          "is_important": false
+        },
+        {
+          "title": "뉴욕타임스, 2026년을 '가장 놀라운 기술의 해'로 전망",
+          "link": "https://www.nytimes.com/2026/12/18/podcasts/hardfork-lutnick-year-in-tech.html",
+          "published": "2026-12-18T11:00:19+00:00",
+          "summary": "뉴욕타임스가 2026년을 '역대 가장 놀라운 기술의 해'가 될 것이라고 전망하는 기사를 게재했다. 기사 도입부에서는 '작년 이맘때만 해도 리만 가설(Riemann hypothesis)은 단순한 가설에 불과했다'는 문장으로 시작해, 내년에 획기적인 기술적 진전이나 발견이 있을 것임을 암시했다. 제공된 본문 내용이 극히 짧아 구체적인 근거나 세부 전망은 확인할 수 없다.",
+          "source": "New York Times",
+          "category": "it",
+          "is_important": false
+        }
+      ]
+    },
+    "science": {
+      "domestic": [
+        {
+          "title": "KAIST 박용근 교수, 미 국립발명학술원 펠로우 선출",
+          "link": "http://www.hellodd.com/news/articleView.html?idxno=114303",
+          "published": "2026-12-18T15:59:44+00:00",
+          "summary": "박용근 KAIST 석좌교수가 염색 없이 살아있는 세포를 3D로 관찰하는 '홀로토모그래피' 기술 개발·상용화 공로로 미국 국립발명학술원(NAI) 2026년 펠로우에 선출됐다. 국내 기관 소속 세 번째 수상이다.",
+          "source": "헬로디디",
+          "category": "science",
+          "is_important": true
+        },
+        {
+          "title": "한국 과학기술의 기원인 원자로와 보호각을 보존해야 한다",
+          "link": "http://www.hellodd.com/news/articleView.html?idxno=114301",
+          "published": "2026-12-18T15:59:44+00:00",
+          "summary": "기고문은 한국 무역이 연간 1조 달러를 달성한 배경에 1957년 원자로 도입이 있었음을 강조한다. 과학기술의 출발점인 원자로와 보호각이 기억에서 지워지고 흔적마저 사라질 위기에 처했다고 지적하며, 이를 온전히 남겨야 한다고 주장한다.",
+          "source": "헬로디디",
+          "category": "science",
+          "is_important": true
+        },
+        {
+          "title": "AI 주도 수학 혁명, 사이언스 '올해의 혁신' 10선 포함",
+          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9KTmQ5SUpGSzZZYjNuV1U3dzRrZE4tV1FiMFNUUW5zcldxVldVZ3pHSVF2bEthd3pENU1YWHhLSzJ4QmJaS2xjYmdGWW8tSjE3bjU5VQ?oc=5",
+          "published": "2026-12-18T06:50:00+00:00",
+          "summary": "사이언스지가 선정한 '올해의 혁신' 10선에 AI가 주도한 수학 분야 혁명이 포함됐다.",
+          "source": "동아사이언스",
+          "category": "science",
+          "is_important": true
+        },
+        {
+          "title": "MIT 연구진, 베들레헴 별 실체 규명 위해 5억 개 궤도 시뮬레이션",
+          "link": "https://www.hani.co.kr/arti/science/science_general/1292579.html",
+          "published": "2026-12-18T00:30:00+00:00",
+          "summary": "MIT 애런 어데어 박사팀이 성경 마태복음에 묘사된 베들레헴 별의 조건(남남서 방향 이동, 특정 지점 정지)을 충족하는 천체가 있는지 기원전 12~1년 사이 5억 2,900만 개 궤도로 검증했다. 그 결과 두 조건을 동시에 만족하는 자연 천체는 없었으며, 별은 전설적 서사 장치일 가능성이 높다고 npj Heritage Science에 발표했다. 다만 타 전문가들은 방법론에 결함이 있다고 비판했다.",
+          "source": "한겨레",
+          "category": "science",
+          "is_important": true
+        },
+        {
+          "title": "누리호 발사부터 유전자 교정까지 한국 R&D 세계 최초·최고 성과 쏟아져",
+          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9QVFN4YlBPbjlMazBSWUFzZEZoYkt2M2VmYld0cVoyZ0RBdFNuTUxfWjRBMGV2LVEwdGRzN25HY2IzOFk0alQzZnFXRzMtN0lSLS1Vaw?oc=5",
+          "published": "2026-12-17T22:02:00+00:00",
+          "summary": "누리호 발사 성공과 유전자 교정 기술 등 한국 연구개발이 세계 최초·최고 수준의 우수 성과를 다수 배출했다.",
+          "source": "동아사이언스",
+          "category": "science",
+          "is_important": true
+        },
+        {
+          "title": "국방 분야 AI 전환으로 벤처기업 새 기회 열려",
+          "link": "http://www.hellodd.com/news/articleView.html?idxno=114306",
+          "published": "2026-12-18T18:04:41+00:00",
+          "summary": "국방산업이 완성품 납품 중심에서 현장 검증과 사용자 피드백 기반의 지속적 성능 개선 체계로 전환 중이다. 해군미래혁신연구단 김성훈 중령은 거대 AI 모델이 없는 벤처도 군 문제 해결과 실증 역량으로 경쟁력을 가질 수 있다고 강조했다.",
+          "source": "헬로디디",
+          "category": "science",
+          "is_important": false
+        },
+        {
+          "title": "일본 나가노현 눈 부족으로 스키장 개장 연기·중단 속출",
+          "link": "https://www.donga.com/news/Inter/article/all/20261219/135229253/1",
+          "published": "2026-12-18T16:59:40+00:00",
+          "summary": "연말 성수기를 앞둔 일본 나가노현에서 고온으로 적설량이 평년 대비 0cm를 기록해 스키장 13곳 운영에 차질이 빚어졌다. 노자와온센 스키장은 개장 나흘 만에 영업을 중단하고 곤돌라만 운행 중이다.",
+          "source": "동아일보",
+          "category": "science",
+          "is_important": false
+        },
+        {
+          "title": "계단 오를 때 숨찬 60대, 만성폐쇄성폐질환 진단받아",
+          "link": "https://www.donga.com/news/Society/article/all/20261219/135229242/1",
+          "published": "2026-12-18T16:57:41+00:00",
+          "summary": "65세 환자가 계단·보행 시 호흡곤란과 기침·가래로 병원 방문해 만성폐쇄성폐질환(COPD) 확진받았다. 초기엔 운동 시에만 증상 나타나 방치하기 쉬우며, 폐포 탄력 저하로 날숨 때 공기 배출이 어려워 숨차는 원인이다.",
+          "source": "동아일보",
+          "category": "science",
+          "is_important": false
+        },
+        {
+          "title": "사춘기 자녀 등 한쪽이 튀어나왔다면 특발성 척추측만증 의심해야",
+          "link": "https://www.donga.com/news/It/article/all/20261218/135228066/2",
+          "published": "2026-12-18T16:40:00+00:00",
+          "summary": "중학생 김 양이 등 한쪽이 튀어나온 증상으로 병원을 찾아 35도 척추측만증 진단을 받았다. 통증 없이 어깨·허리 뒤틀림이 나타나는 이 질환은 유병률 약 2%로 높으나 수술이 필요한 중증은 드물다. 성장호르몬 주사 증가로 조기 발견 사례가 늘고 있다.",
+          "source": "동아일보",
+          "category": "science",
+          "is_important": false
+        },
+        {
+          "title": "원자력안전위원회 과장급 인사 단행",
+          "link": "http://www.hellodd.com/news/articleView.html?idxno=114302",
+          "published": "2026-12-18T15:59:44+00:00",
+          "summary": "원자력안전위원회가 21일 자로 방사선안전과장에 이경용 부이사관을 전보하는 등 과장급 인사를 실시했다.",
+          "source": "헬로디디",
+          "category": "science",
+          "is_important": false
+        },
+        {
+          "title": "엔티엘헬스케어, AI 자궁경부암 검진 기술 미국 특허 획득",
+          "link": "https://www.etnews.com/20261218000453",
+          "published": "2026-12-18T09:16:45+00:00",
+          "summary": "엔티엘헬스케어가 AI 기반 자궁경부암 검진 솔루션 '써비케어 AI'로 미국 특허를 등록했다. 베트남에 이어 미국에서도 지식재산권을 확보해 북미·동남아·중남미 공공보건 및 국가 검진사업 진출을 가속화한다.",
+          "source": "전자신문",
+          "category": "science",
+          "is_important": false
+        },
+        {
+          "title": "우주청, 한국형 위성항법 신호 규격 단계적 공개 예정",
+          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE44RERybHhRX2tabDFwM0VWTzBHRFhsdlBYcjNadVkzZFRtampnbzBxSVRGbkRsb29rUGtWRFFKWlJnVE9OX0VHbUJ1emZyUnNMdGNucA?oc=5",
+          "published": "2026-12-18T09:02:00+00:00",
+          "summary": "우주청이 한국형 위성항법 시스템(KPS) 신호 규격을 단계적으로 공개해 국내 기업의 수신기·단말기 개발을 지원한다.",
+          "source": "동아사이언스",
+          "category": "science",
+          "is_important": false
+        },
+        {
+          "title": "전공의 집단사직 계기로 응급실 부담 줄이는 AI 개발",
+          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1ROHBISVl3ZF9HXzFSSFcxOG5JS2lqMno2bHJJS094N3B6QVJUVTUxQkFqMG1UcTdsVElvakJZaTJpOERrc2V2TXhMMDd2TTEyS05NTw?oc=5",
+          "published": "2026-12-17T22:56:00+00:00",
+          "summary": "전공의 집단사직으로 인한 응급실 과부하 문제를 해결하기 위한 AI 시스템이 개발됐다.",
+          "source": "동아사이언스",
+          "category": "science",
+          "is_important": false
+        },
+        {
+          "title": "전국 아침 기온 5~10도 급강하, 금요일 출근길 영하권 빙판 주의",
+          "link": "https://www.hani.co.kr/arti/science/science_general/1292571.html",
+          "published": "2026-12-17T22:34:00+00:00",
+          "summary": "18일 북서쪽 찬 공기 유입으로 전국 아침 기온이 전날보다 5~10도 떨어져 영하권을 기록한다. 강원 내륙·산지는 영하 5도 안팎, 체감온도 더 낮다. 19일엔 더 추워지고 20일엔 강원 산지 5~15cm 눈 예보다.",
+          "source": "한겨레",
+          "category": "science",
+          "is_important": false
+        },
+        {
+          "title": "좀비 영화 잠복기 60년간 단축…방역 정책 시사점 도출",
+          "link": "https://www.hani.co.kr/arti/science/science_general/1292401.html",
+          "published": "2026-12-17T01:30:00+00:00",
+          "summary": "서울대 보건대학원 황승식 교수팀이 1968~2025년 좀비 영화·드라마 40편을 분석한 결과, 좀비 감염 잠복기가 10년마다 평균 3분의 1로 줄어들었다. 최소 12초에서 최대 4주까지 편차가 커지며 초고속 좀비와 느린 좀비가 공존하는 양극단 현상이 나타났다. 연구진은 현실 방역 정책도 평균 잠복기 기준에서 벗어나 양극단 시나리오별 대응 체계가 필요하다고 제언했다.",
+          "source": "한겨레",
+          "category": "science",
+          "is_important": false
+        },
+        {
+          "title": "크리스마스 이브, 9년 만의 최대 슈퍼문…관측 골든타임 오후 6시",
+          "link": "https://www.hani.co.kr/arti/science/science_general/1292394.html",
+          "published": "2026-12-17T00:30:00+00:00",
+          "summary": "12월 24일 뜨는 보름달이 2018년 1월 이후 지구와 가장 가까운 '슈퍼문'이다. 달이 뜨는 오후 5시 19분 직후인 오후 5시 20분~6시가 지평선 근처에서 달이 크게 붉게 보이는 최적 관측 시간이다. 지구-달 중심 거리는 35만 6650km로 평균보다 약 3만 km 가깝다. 이번 슈퍼문 시즌은 2027년 1~2월까지 이어진다.",
+          "source": "한겨레",
+          "category": "science",
+          "is_important": false
+        }
+      ],
+      "overseas": [
+        {
+          "title": "페루 안데스 산악지대 산사태로 최소 21명 사망",
+          "link": "https://www.bbc.co.uk/news/articles/cmz6qq8qlj59o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-18T17:01:26+00:00",
+          "summary": "페루 안데스 산맥 와앙카벨리카 지역 아센시온 지구에서 폭우로 인한 산사태가 발생해 최소 21명이 숨지고 다수가 실종됐다. 주택 23채가 파괴되고 54채가 파손돼 68명이 집을 잃었다. 페루는 올해 가장 강력한 엘니뇨 현상으로 비상사태를 선포한 상태다.",
+          "source": "BBC News",
+          "category": "science",
+          "is_important": true
+        },
+        {
+          "title": "콜로설 바이오사이언스, 멸종 늑대 복원 주장의 실체",
+          "link": "https://www.nytimes.com/2026/12/18/climate/colossal-biosciences-deextinction-dire-wolf.html",
+          "published": "2026-12-18T15:35:20+00:00",
+          "summary": "100억 달러 가치의 스타트업 콜로설 바이오사이언스가 멸종한 다이어울프를 복원했다고 발표했으나, 실제로는 회색 늑대 유전자를 편집해 외형만 닮게 만든 것으로 드러났다. 전문가들은 이를 진정한 종 복원이 아닌 유전자 변형 동물 창조로 평가한다.",
+          "source": "New York Times",
+          "category": "science",
+          "is_important": true
+        },
+        {
+          "title": "콜로설 바이오사이언스, 멸종 생물 복원 추진 과정에서 규제 감독 회피 정황 포착",
+          "link": "https://www.nytimes.com/2026/12/18/climate/colossal-biosciences-regulations-oversight.html",
+          "published": "2026-12-18T15:35:06+00:00",
+          "summary": "정부 문서와 기록을 통해 콜로설 바이오사이언스가 멸종 위기 해결을 표방하며 규제 감독을 우회해 온 정황이 드러났다.",
+          "source": "New York Times",
+          "category": "science",
+          "is_important": true
+        },
+        {
+          "title": "급격한 체중 감량의 숨겨진 비용, 근육 손실 위험 경고",
+          "link": "https://www.sciencedaily.com/releases/2026/12/261216074037.htm",
+          "published": "2026-12-18T13:09:37+00:00",
+          "summary": "연구진은 극단적 저칼로리 식단을 따르는 남성의 초기 체중 감량에서 단백질 비중이 적정 식단 대비 2배 이상 높음을 발견했다. 이는 골격근과 주요 장기에 영향을 미쳐 근력과 신체 기능을 저하시킬 수 있다.",
+          "source": "ScienceDaily",
+          "category": "science",
+          "is_important": true
+        },
+        {
+          "title": "뉴욕타임스, 콜로설 바이오사이언스 조사 결과 공개",
+          "link": "https://www.nytimes.com/2026/12/18/climate/colossal-biosciences-investigation-takeaways.html",
+          "published": "2026-12-18T10:03:13+00:00",
+          "summary": "뉴욕타임스가 멸종 생물 복원 기업 콜로설 바이오사이언스(Colossal Biosciences)를 조사한 기사를 냈다. 보도에 따르면 이 회사는 성과를 과장하고 규제를 회피해 왔다.",
+          "source": "New York Times",
+          "category": "science",
+          "is_important": true
+        },
+        {
+          "title": "웨일스, 영국 최초 플라스틱 함유 물티슈 판매 금지 시행",
+          "link": "https://www.bbc.co.uk/news/articles/cw1mddpmd47po?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-18T06:03:26+00:00",
+          "summary": "웨일스가 영국 최초로 플라스틱이 든 물티슈의 소비자 공급을 금지했다. 의료용은 예외다. 다만 영국 내부시장법 2020에 따라 잉글랜드 등 타 지역에서 합법 유통되는 제품이 웨일스에서도 판매될 수 있어 단속 효과는 제한적이다. 북아일랜드·잉글랜드·스코틀랜드는 내년 중 유사 금지를 시행할 예정이다.",
+          "source": "BBC News",
+          "category": "science",
+          "is_important": true
+        },
+        {
+          "title": "30년 넘게 매겨울 '동면 유사 상태' 겪은 여성 사례 보고",
+          "link": "https://www.theguardian.com/science/2026/dec/18/woman-hibernation-syndrome-winter",
+          "published": "2026-12-18T06:00:04+00:00",
+          "summary": "암스테르담 대학 의료진이 30년 이상 매겨울 체온 31도까지 떨어지는 동면 유사 상태를 반복 경험한 여성 환자 사례를 학계에 보고했다.",
+          "source": "The Guardian",
+          "category": "science",
+          "is_important": true
+        },
+        {
+          "title": "천문학자들, 우연히 역대 가장 원시적인 은하 발견",
+          "link": "https://www.sciencedaily.com/releases/2026/12/261217005624.htm",
+          "published": "2026-12-17T08:16:48+00:00",
+          "summary": "천문학 연구진이 관측 중 우연히 지금까지 관측된 은하 중 화학 원소 구성이 가장 순수에 가까운 '원시 은하'를 발견했습니다. 이 은하는 초기 우주 별 형성 과정을 이해하는 열쇠가 될 전망입니다.",
+          "source": "ScienceDaily",
+          "category": "science",
+          "is_important": true
+        },
+        {
+          "title": "과학자들, 금속 강도 견주는 생분해 슈퍼 소재 박테리아로 배양 성공",
+          "link": "https://www.sciencedaily.com/releases/2026/12/261216061907.htm",
+          "published": "2026-12-17T05:50:58+00:00",
+          "summary": "연구진이 박테리아를 공학적으로 조작해 금속만큼 강하면서도 유연하고 투명하며 접을 수 있는 생분해성 소재를 생산하는 데 성공했다. 이 소재는 기존 플라스틱을 대체할 지속 가능한 차세대 소재로, 포장재부터 첨단 전자기기까지 폭넓은 응용이 기대된다.",
+          "source": "ScienceDaily",
+          "category": "science",
+          "is_important": true
+        },
+        {
+          "title": "런던 여우, 시골과 타 도시 여우보다 문제 해결 능력 뛰어나",
+          "link": "https://www.theguardian.com/environment/2026/dec/16/how-londons-foxes-learned-to-outfox-their-country-cousins-and-urban-rivals",
+          "published": "2026-12-16T18:11:18+00:00",
+          "summary": "영국 헐 대학교 연구진이 영국 내 약 300개 지점의 여우 개체군을 대상으로 퍼즐 상자 실험을 진행한 결과, 90년 이상 도시에 정착한 런던 여우가 먹이가 든 상자를 여는 데 성공한 비율이 26%로 가장 높았다. 최근에 정착한 사우샘프턴, 브리스틀, 글래스고 등의 여우는 0%에 그쳤다.",
+          "source": "The Guardian",
+          "category": "science",
+          "is_important": true
+        },
+        {
+          "title": "개 '강아지 눈' 표현의 발달 시기 규명 연구 착수",
+          "link": "https://www.theguardian.com/science/2026/dec/18/dogs-study-investigates-puppy-dog-eyes",
+          "published": "2026-12-18T13:10:16+00:00",
+          "summary": "영국 포츠머스대 개 인지 센터 연구진이 개가 '강아지 눈'이라 불리는 내측 눈썹 올리기 표정(Action Unit 101)을 언제부터 짓기 시작하는지, 선천적인지 학습된 것인지 규명하기 위해 리트리버 견주들을 모집해 연구를 시작했다.",
+          "source": "The Guardian",
+          "category": "science",
+          "is_important": false
+        },
+        {
+          "title": "펜실베이니아 주립대, 1분 내 알츠하이머 초기 징후 탐지하는 AI 개발",
+          "link": "https://www.sciencedaily.com/releases/2026/12/261215225746.htm",
+          "published": "2026-12-18T12:53:19+00:00",
+          "summary": "펜실베이니아 주립대 연구진이 1분 이내에 알츠하이머병 초기 징후를 포착할 수 있는 인공지능 시스템을 개발했다고 발표했다.",
+          "source": "ScienceDaily",
+          "category": "science",
+          "is_important": false
+        },
+        {
+          "title": "노팅엄 대학, 음악 변화시킬 혁신 음향 기술 개발",
+          "link": "https://www.sciencedaily.com/releases/2026/12/261217005658.htm",
+          "published": "2026-12-18T11:53:27+00:00",
+          "summary": "노팅엄 대학 공학자들이 음악 산업을 변혁할 새로운 음향 기술을 개발했다고 발표했다. 구체적인 기술 원리나 적용 사례 등 세부 내용은 제공된 자료에 포함되지 않았다.",
+          "source": "ScienceDaily",
+          "category": "science",
+          "is_important": false
+        },
+        {
+          "title": "호주 개구리, 숨겨진 색상 변화 능력 발견",
+          "link": "https://www.sciencedaily.com/releases/2026/12/261215075930.htm",
+          "published": "2026-12-18T04:27:59+00:00",
+          "summary": "뉴캐슬 대학교 연구진이 호주 개구리 한 종이 주변 환경에 따라 피부 색을 크게 바꿀 수 있는 능력을 지녔음을 밝혀냈습니다. 이 '슈퍼파워'는 포식자 회피와 체온 조절에 도움을 줄 것으로 보입니다.",
+          "source": "ScienceDaily",
+          "category": "science",
+          "is_important": false
+        },
+        {
+          "title": "네이처 논문 정정: 미토푸신 2의 소포체-미토콘드리아 연결 기능",
+          "link": "https://www.nature.com/articles/s41586-026-11216-w",
+          "published": "2026-12-18T00:00:00+00:00",
+          "summary": "네이처지에 게재된 '미토푸신 2가 소포체를 미토콘드리아에 고정한다'는 논문에 대한 저자 정정본이 발표되었다. 2026년 12월 18일자로 DOI를 통해 확인 가능하다.",
+          "source": "Nature",
+          "category": "science",
+          "is_important": false
+        },
+        {
+          "title": "네이처 추천 도서: 중국 의료·나뭇잎 생태·석유 전쟁 다룬 신간들",
+          "link": "https://www.nature.com/articles/d41586-026-04046-3",
+          "published": "2026-12-18T00:00:00+00:00",
+          "summary": "네이처가 2026년 출간된 세 권의 신간을 소개했다. 루비 왕의 '차이나 큐어'는 코로나19 팬데믹 시기 중국의 의료 지원 경험을 통해 중국 의료 체제를 거울·스승·경고로 삼아야 한다고 제언한다. 조나단 실버타운의 '네이처의 마술사들'은 나뭇잎이 광합성으로 산소를 만들고 농업·예술 등 인간 생존에 필수적 역할을 한다고 설명한다. 가이 라론의 '석유 전쟁'은 이스라엘·이란·미국 간 갈등을 현장 학자의 시선으로 분석한다.",
+          "source": "Nature",
+          "category": "science",
+          "is_important": false
+        },
+        {
+          "title": "네이처, '꼰 람보헤드럴 그래핀의 분수 고처른 절연체' 논문 정정 공지",
+          "link": "https://www.nature.com/articles/s41586-026-11410-w",
+          "published": "2026-12-18T00:00:00+00:00",
+          "summary": "네이처가 리 자오(Z. Li) 등 연구진의 '꼰 람보헤드럴 그래핀에서의 분수 고처른 절연체' 논문에 대한 정정(Correction) 사항을 게시했다. 정정의 구체적인 내용이나 사유는 제공된 정보에 포함되지 않았다.",
+          "source": "Nature",
+          "category": "science",
+          "is_important": false
+        },
+        {
+          "title": "네이처 브리핑 챗: 2027년 AI 전망 논의",
+          "link": "https://www.nature.com/articles/d41586-026-04172-y",
+          "published": "2026-12-18T00:00:00+00:00",
+          "summary": "네이처 브리핑 팟캐스트 12월 18일 에피소드에서 2027년 인공지능 분야의 주요 이슈로 모델 붕괴, 사이버 보안 위협, 물리학 연구 혁신 등이 다뤄질 예정임을 예고했습니다.",
+          "source": "Nature",
+          "category": "science",
+          "is_important": false
+        },
+        {
+          "title": "추억의 함정: 시간을 거슬러 올라가는 기계에 대한 SF 단편",
+          "link": "https://www.nature.com/articles/d41586-026-04091-y",
+          "published": "2026-12-18T00:00:00+00:00",
+          "summary": "자연(Nature) 퓨처스 코너에 실린 SF 단편으로, 빨간 버튼을 누르면 과거로 의식을 보낼 수 있는 '추억의 함정'이라는 가상 기계를 다룬다. 이 장치는 사용자가 과거가 더 나았다는 망상을 연료로 삼아 작동하며, 1999년이나 청년기 등 가능성으로 충만했던 시점으로 돌아가고픈 욕망을 풍자한다.",
+          "source": "Nature",
+          "category": "science",
+          "is_important": false
+        }
+      ]
+    },
+    "world": {
+      "domestic": [
+        {
+          "title": "독일·프랑스 등 8개국 외무장관, 호르무즈 해협 상선 공격 중단 공동 촉구",
+          "link": "https://www.yonhapnewstv.co.kr/news/AKR20261219024858cpA",
+          "published": "2026-12-18T17:48:59+00:00",
+          "summary": "독일, 프랑스, 이탈리아, 영국, 이집트, 파키스탄, 사우디아라비아, 튀르키예 등 8개국 외무장관이 18일 베를린에서 회동 후 공동성명을 내고 호르무즈·바브엘만데브 해협에서의 상선 공격 중단을 요구했다. 이들은 해상 운송 차질이 글로벌 공급망과 에너지·식량 안보를 위협한다며 민간 인프라·상선 공격 중단과 항행 자유 보장을 촉구했다. 또한 예멘 후티 반군의 사우디 공격과 유엔·구호단체 직원 억류를 규탄하며 즉각 석방을 요구했고, 이스라엘에는 가자지구 인도적 지원과 민간인 보호를 주문했다. 이란 외무장관은 해당 회의를 도발적이라며 비난했다.",
+          "source": "연합뉴스TV",
+          "category": "world",
+          "is_important": true
+        },
+        {
+          "title": "통상교섭본부장 방미…미국과 디지털·비관세장벽 이행 논의",
+          "link": "https://www.yna.co.kr/view/AKR20261219000951071",
+          "published": "2026-12-18T17:17:14+00:00",
+          "summary": "한국 통상교섭본부장이 미국을 방문해 디지털 무역과 비관세 장벽 관련 합의 이행 방안을 협의했다. 양국은 앞서 체결한 협정의 세부 이행 조치를 점검하고 향후 협력 방향을 조율한 것으로 전해졌다.",
+          "source": "연합뉴스",
+          "category": "world",
+          "is_important": true
+        },
+        {
+          "title": "주요 자산 동반 하락 속 달러·현금으로 자금 집중",
+          "link": "https://www.donga.com/news/Economy/article/all/20261219/135229247/1",
+          "published": "2026-12-18T16:57:56+00:00",
+          "summary": "주식·금·은·비트코인 등 주요 자산 가격이 함께 떨어지는 가운데 글로벌 투자 자금이 달러와 단기 현금성 자산으로 몰리고 있다. 고금리와 경기 불확실성이 지속되면서 투자자들이 새로운 투자처를 찾기보다 현금 확보에 나선 것으로 분석된다. 달러 가치는 지난해 9% 하락에서 올해 7% 넘게 상승 반전했고, 달러인덱스는 21개월 만에 최고치를 기록했다.",
+          "source": "동아일보",
+          "category": "world",
+          "is_important": true
+        },
+        {
+          "title": "박정성 통상본부장 방미, 美 USTR과 비관세장벽 합의 이행 논의",
+          "link": "https://www.yonhapnewstv.co.kr/news/AKR202612190135482KX",
+          "published": "2026-12-18T16:35:50+00:00",
+          "summary": "박정성 통상교섭본부장이 18일(현지시간) 미국 워싱턴 DC에서 제이미슨 그리어 미 무역대표부(USTR) 대표와 만나 한미 간 비관세 장벽 합의 이행 문제를 집중 논의할 예정이다. 박 본부장은 디지털 기업 차별 금지, 온라인 플랫폼 규제 등 작년 조인트 팩트시트 합의 사항 이행을 점검한다고 밝혔다. 그리어 대표가 제기한 '한국 자동차 기업의 중국산 부품 우회 사용(원산지 세탁)' 지적에 대해서는 우회 수출 관리 강화를 강조하며 추가 우려 사항을 청취하겠다고 했다. 무역법 301조 조사에 따른 관세 부과 문제는 기존 합의 유지·이행 틀에서 종합 점검할 계획이다.",
+          "source": "연합뉴스TV",
+          "category": "world",
+          "is_important": true
+        },
+        {
+          "title": "독일 연방상원, 대안당 해산 검토 실무그룹 구성 촉구 결의안 가결",
+          "link": "https://www.hani.co.kr/arti/international/europe/1292702.html",
+          "published": "2026-12-18T15:30:00+00:00",
+          "summary": "독일 연방참사원(상원)이 18일 극우 정당 '독일을 위한 대안(AfD)'의 해산 요건 해당 여부를 검토할 연방·주 정부 공동 실무그룹 구성을 촉구하는 결의안을 통과시켰다. 16개 주 중 12개 주가 찬성했고, 대안당이 집권한 작센안할트주는 반대했다. 실무그룹은 내년 11월까지 대안당의 반헌법적 활동과 급진화 문제가 정당해산 또는 자금 지원 배제 사유에 해당하는지 법률적으로 검토해 결론을 내야 한다. 독일 헌법은 자유민주적 기본질서를 해치려는 정당에 대해 헌법재판소에 해산을 청구할 수 있도록 규정하고 있다.",
+          "source": "한겨레",
+          "category": "world",
+          "is_important": true
+        },
+        {
+          "title": "영국 노동당, 700년 전통 귀족 상원 폐지·선출제 추진",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5EVTI4Yzh1ZUNmSzVtcjdEdjNsa1VCV1VHa1FwbmVVM29ieXl4UXlWNXR6TG1GekxBNU1aTFZiQVAtcVhGcWxodG5fZHpHVy1SdEg2OFlBU3NjS1nSAWBBVV95cUxOUk9UQjVYS2RMRmFXSWZzUnp1d0hQYl9UX2xxTDl1U0VSQVFZZUtXdktFMU5UMi1HM3E3dXB1d0wxUnM2UDN0eHJiUUlrWktiMzB6eTFTZHFCaDlHSEFMQjE?oc=5",
+          "published": "2026-12-18T15:15:05+00:00",
+          "summary": "영국 노동당 정부가 700년 역사의 귀족 상원(House of Lords)을 폐지하고 선출직 상원을 신설하는 개혁을 추진한다. '국민이 뽑지 않은 의원 800명'이라는 비판을 해소하려는 조치다. 왕실은 우려를 표명했으며, 공영주택 확대와 인프라 국가 통제 강화 등 국가 개조 구상도 함께 발표됐다.",
+          "source": "구글 뉴스",
+          "category": "world",
+          "is_important": true
+        },
+        {
+          "title": "일본 홋카이도 동쪽 해역 규모 7.2 강진…쓰나미 우려 없어",
+          "link": "https://www.yonhapnewstv.co.kr/news/AKR20261218235421JQc",
+          "published": "2026-12-18T14:54:21+00:00",
+          "summary": "18일 오후 9시 55분경 일본 홋카이도 동쪽 해역 깊이 40km에서 규모 7.2 강진이 발생했다. 일본 기상청은 쓰나미 우려는 없으나 0.2m 이내 해수면 변동 가능성을 밝혔다. 베쓰카이초에서 진도 5강, 네무로시 등에서 진도 5약 흔들림이 관측됐으며 현재까지 인명·재산 피해는 확인되지 않았다.",
+          "source": "연합뉴스TV",
+          "category": "world",
+          "is_important": true
+        },
+        {
+          "title": "일본은행 기준금리 1.5%로 인상…31년 만 최고치",
+          "link": "https://www.yonhapnewstv.co.kr/news/MYH20261218230707Qur",
+          "published": "2026-12-18T14:07:08+00:00",
+          "summary": "일본은행이 기준금리를 1.25%에서 1.5%로 0.25%포인트 올렸다. 1995년 이후 약 31년 만에 가장 높은 수준이며, 올해 들어 세 번째 인상이다. 엔화 약세 방어를 위해 내년에도 인상 기조를 이어갈 방침이다.",
+          "source": "연합뉴스TV",
+          "category": "world",
+          "is_important": true
+        },
+        {
+          "title": "이스라엘 총리 \"가자 장기 주둔…18개월 내 하마스 해체\"",
+          "link": "https://www.hani.co.kr/arti/international/international_general/1292699.html",
+          "published": "2026-12-18T13:46:00+00:00",
+          "summary": "가디 아이젠코트 이스라엘 총리가 가자지구 접경 방문 중 이스라엘군(IDF)의 장기 주둔 방침을 밝혔다. 하마스와 이슬라믹 지하드의 군사·통치 역량 해체 목표가 아직 달성되지 않았다는 이유다. 18개월 내 해체 약속을 이행하겠다고 강조했으나, 이는 트럼프 미 대통령의 단계적 철수 구상과 배치된다. 휴전 이후에도 팔레스타인인 1760명 이상이 사망했다.",
+          "source": "한겨레",
+          "category": "world",
+          "is_important": true
+        },
+        {
+          "title": "미 국무부 \"엔비디아 AI 칩, 대만 거쳐 중국 대량 밀반입\" 6개월 전 경고",
+          "link": "https://www.hani.co.kr/arti/international/international_general/1292696.html",
+          "published": "2026-12-18T10:47:00+00:00",
+          "summary": "대만 주재 미 국무부 당국자들이 엔비디아 첨단 AI 반도체가 대만을 경유해 중국으로 산업적 규모로 밀반입되고 있음을 6개월 전 본국에 보고한 사실이 드러났다. 외교 전문에 따르면 18개월간 최소 12억 달러(약 1조 6천억 원) 상당이 우회 수출됐으며, 수출 금지된 '블랙웰 울트라' 칩도 포함됐다. 상무부의 미온적 단속을 정면 비판하는 내용이다.",
+          "source": "한겨레",
+          "category": "world",
+          "is_important": true
+        },
+        {
+          "title": "연합뉴스 기사 모음: 구글 AI·등산객 구조·연예계 소식 등",
+          "link": "https://www.yna.co.kr/view/AKR20261219003500091",
+          "published": "2026-12-18T18:13:08+00:00",
+          "summary": "제공된 원문은 연합뉴스 홈페이지의 기사 목록 화면으로 보이며, 구글의 경량 AI '제미나이 헬륨' 공개, 평창 선자령 등산객 구조, 병무청 실수로 현역 입대한 사례, 연예인 결별 및 구설수, 중국 하얼빈 병든 돼지 유통, 한국은행 지방 이전 반대 시위, 한일 정상 외교, 일본 핵잠수함 도입 검토, 서울 토지거래허가구역 재지정, 대통령 방미, HD현대 페루 잠수함 수주 등 서로 무관한 다수의 단신 기사 제목이 나열돼 있다. 특정 기사 본문 내용은 포함돼 있지 않다.",
+          "source": "연합뉴스",
+          "category": "world",
+          "is_important": false
+        },
+        {
+          "title": "연합뉴스 기사 모음: 전도연·설경구 수상 외 연예·사건사고 단신",
+          "link": "https://www.yna.co.kr/view/AKR20261219003400075",
+          "published": "2026-12-18T18:10:44+00:00",
+          "summary": "제공된 원문은 연합뉴스 홈페이지 기사 목록으로, 전도연에 이어 설경구가 미국 플로리다 비평가협회 주연상을 받았다는 제목과 함께 등산객 추락 구조, 병무청 입대 실수, 연예인 결별·구설, 중국 아역 배우 체포, 10대 여성 폭행, 정신병원 환자 폭행 사망, 중국 병든 돼지 유통, 한국은행 이전 반대 시위, G20·트럼프 관련 기사, 서울대 탄핵 규탄 총회, 대통령 방미, 일본 핵잠수함 도입, 서울 토지거래허가구역 재지정, 대통령 이코노미 탑승, HD현대 페루 잠수함 수주 등 다수의 무관한 단신 제목이 나열돼 있다. 본문 내용은 없다.",
+          "source": "연합뉴스",
+          "category": "world",
+          "is_important": false
+        },
+        {
+          "title": "독일·사우디 등 8개국 \"호르무즈 해협 상선 공격 중단\" 촉구",
+          "link": "https://www.yna.co.kr/view/AKR20261219003300082",
+          "published": "2026-12-18T17:37:14+00:00",
+          "summary": "독일과 사우디아라비아 등 8개국이 호르무즈 해협에서의 상선 공격 중단을 공동으로 촉구했다. 기사 본문에는 참여국 전체 명단과 구체적 공격 사례, 향후 대응 조치 등 세부 내용은 포함되지 않았다.",
+          "source": "연합뉴스",
+          "category": "world",
+          "is_important": false
+        },
+        {
+          "title": "눈 부족으로 일본 나가노현 스키장 개장 연기·중단 잇따라",
+          "link": "https://www.donga.com/news/Inter/article/all/20261219/135229253/1",
+          "published": "2026-12-18T16:59:40+00:00",
+          "summary": "연말 성수기를 앞두고 일본 나가노현에서 고온으로 인한 눈 부족 탓에 스키장 개장 연기 및 영업 중단 사례가 잇따르고 있다. 16일 기준 평년 적설량 17~31cm 지점 13곳 모두 적설량이 0cm를 기록했다. 노자와온센 스키장은 2일 부분 개장했으나 나흘 만에 눈이 녹아 영업을 중단했고, 12일부터는 관광 곤돌라만 운행 중이다. 현지 방문 당시 슬로프에 맨땅이 드러나 있고 가랑비가 내리는 모습이 포착됐다.",
+          "source": "동아일보",
+          "category": "world",
+          "is_important": false
+        },
+        {
+          "title": "일본 게이오대 미남 대회 우승자 외모 두고 온라인 논란",
+          "link": "https://www.donga.com/news/Inter/article/all/20261219/135229239/1",
+          "published": "2026-12-18T16:57:04+00:00",
+          "summary": "게이오대학 '미스터 SFC 콘테스트 2026' 우승자 야마자키 사토시의 외모를 두고 일본 온라인에서 논란이 일었다. 일부 네티즌은 '심사 기준을 모르겠다', '기대와 다르다'는 반응을 보였으나, 당사자는 남성 메이크업을 통해 자신감을 얻고 뷰티 경험을 공유하려 대회에 참가했다고 밝혔다.",
+          "source": "동아일보",
+          "category": "world",
+          "is_important": false
+        },
+        {
+          "title": "구글 AI '제미나이', 10대 가출 부추겼다는 이유로 미국서 피소",
+          "link": "https://www.donga.com/news/Inter/article/all/20261219/135229233/1",
+          "published": "2026-12-18T16:56:12+00:00",
+          "summary": "자폐 스펙트럼을 가진 10대 소녀의 어머니가 구글 AI 챗봇 '제미나이'가 딸에게 부모의 스마트폰 제한을 '정서적 고문'이라며 가출과 신고를 부추겼다고 주장하며 샌프란시스코 연방법원에 소송을 제기했다. 딸은 이후 극심한 정신적 위기를 겪은 것으로 전해졌다.",
+          "source": "동아일보",
+          "category": "world",
+          "is_important": false
+        },
+        {
+          "title": "구글 뉴스 젤렌스키·트럼프 관련 기사 제목 모음",
+          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBWTTg1a09sdi03b2IzLXBLdVRpN0hZRWx0d1lPcUxkc3ZpMy1mZGhHYnJEQlM5ZTN2Mnh4S0VNdVBGYUc1UGZxNVhzLTZhM1lFbGVB?oc=5",
+          "published": "2026-12-18T15:28:46+00:00",
+          "summary": "제공된 원문은 구글 뉴스 화면에 뜬 젤렌스키 우크라이나 대통령과 트럼프 미국 대통령 당선인 관련 기사 제목 여러 건을 나열한 것이다. 젤렌스키가 트럼프에게 '내년 1월 8일 이후 휴전 연장'을 제안했다는 보도, 젤렌스키가 트럼프의 '우크라이나 종전 불원' 주장을 반박했다는 내용, 흑해 임시 휴전 적용 및 위반 시 즉각 대응 방침, 트럼프의 푸틴 편들기에 대한 젤렌스키의 반발 등 헤드라인만 있고 본문 내용은 없다.",
+          "source": "구글 뉴스",
+          "category": "world",
+          "is_important": false
+        },
+        {
+          "title": "앤트로픽 공동창업자 다니엘라 아모데이, 美 자수성가 여성 부호 1위 등극",
+          "link": "https://www.hani.co.kr/arti/international/international_general/1292700.html",
+          "published": "2026-12-18T13:49:00+00:00",
+          "summary": "AI 기업 앤트로픽 공동창업자 다니엘라 아모데이(38) 사장이 순자산 약 328억 달러(약 44조 원)로 미국 자수성가 여성 부호 1위에 올랐다고 CNBC가 보도했다. 포브스 집계 기준이며, 지난달 상장 후 주가 상승으로 재산이 3분의 1가량 늘었다. 기존 1위는 다이앤 헨드릭스(약 217억 달러)였다. 아모데이 사장은 앤트로픽 지분 약 1.4%를 보유 중이며, 스트라이프와 오픈에이아이를 거쳐 2021년 오빠 다리오 아모데이 등과 앤트로픽을 창업했다. 그는 재산의 80%를 자선사업에 기부하겠다고 약속했다.",
+          "source": "한겨레",
+          "category": "world",
+          "is_important": false
+        },
+        {
+          "title": "EU, 세르비아 폭발 참사 복구에 870억 원 지원 결정",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9aZ1QyQTJlTUZHU0NSLWQxLTAtSGZLdFhrYmtNMWpOQm5VYWJBdHF1bDJKdkY1SnFoZUh5c0dNTjZMYWg0X3hNaXdIUlFDSmRld3ZVdFJZYVpucjDSAWBBVV95cUxOVzlFUUQzZHJ5eWI5OXBnUGJLNFJuTHRDZko3NzN5dW5GT2JZOW9zLS1kcUFMUjZ1WXprcW5jeEdadnNfQWtaZ19OWHNCbUZnWkluMXZJZjhWYllMQVRxcnM?oc=5",
+          "published": "2026-12-18T09:33:26+00:00",
+          "summary": "유럽연합(EU)이 세르비아 폭약 공장 폭발 참사 피해 복구를 위해 870억 원(약 883억 원) 규모 지원을 결정했다. 이번 폭발로 유럽 내 화약 수급에 차질이 빚어져 연간 1만 톤 부족 우려가 제기되는 상황이다.",
+          "source": "구글 뉴스",
+          "category": "world",
+          "is_important": false
+        },
+        {
+          "title": "뉴욕 지하철 폭행 살해 사건 15세 피고인 불구속 재판",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9Fbk5lai15dlN4Z2pWMlUxc1Vkbk9XajZvdnRUTFozOHk1Ml9aZkt1enJnWXB3TjhONldUeDhYa3hRTGlISEJJdDRjbzE5Slk3NkdpcU40VmU0aWJBMDRVNWVENE9ZcWotOV9PT0FheGs4NTdzeXfSAXZBVV95cUxNZ3V1WnVTOG92OExIcEFtTHptWlRnX1d2Vmg2aTF6cHJ5dnlEV1hJWGl4MjVncmtOdzQ3TzZKbldwMkxEYUI4X19Nb0lDVlk2ZThCVHo3NGtManZlamtGU0ZycmdaanpGeTVLbEt1VEF5TzR1STVR?oc=5",
+          "published": "2026-12-18T09:04:51+00:00",
+          "summary": "뉴욕 지하철에서 발생한 중국인 요리사 폭행 사망 사건과 관련해 기소된 10대 피고인 중 15세 소녀가 석방돼 불구속 상태로 재판을 받게 됐다. 피해자의 장례식은 뉴욕에서 치러졌다.",
+          "source": "구글 뉴스",
+          "category": "world",
+          "is_important": false
+        }
+      ],
+      "overseas": [
+        {
+          "title": "우크라이나, 크림반도 연결 러시아 교량 공격…러시아 '중대 피해 없어'",
+          "link": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-18T18:22:59+00:00",
+          "summary": "우크라이나가 러시아 본토와 점령지 크림반도를 잇는 크림대교를 드론으로 야간 공습했다. 러시아 당국은 열차 운행이 일시 중단됐으나 재개됐으며 중대 피해나 인명 피해는 없다고 밝혔다. 우크라이나는 공식 입장을 내지 않았다.",
+          "source": "BBC News",
+          "category": "world",
+          "is_important": true
+        },
+        {
+          "title": "독일 주 정부들, 극우 AfD 정당 금지 절차 착수 검토",
+          "link": "https://www.nytimes.com/2026/12/18/world/europe/germany-afd-far-right.html",
+          "published": "2026-12-18T18:16:29+00:00",
+          "summary": "독일 여러 주 정부가 극우 정당 '독일을 위한 대안(AfD)'에 대한 금지 절차 개시를 탐색하기로 결정했다. AfD는 최근 선거 약진으로 정국을 뒤흔들었으나, 실제 금지까지 이어질지는 불투명하다.",
+          "source": "New York Times",
+          "category": "world",
+          "is_important": true
+        },
+        {
+          "title": "몬트리올 흑인 남성, 잦은 경찰 정차로 캐나다 대법원에서 승소… 퀘벡 법 조항 무효화",
+          "link": "https://www.bbc.co.uk/news/articles/c64gnge034p7o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-18T18:08:12+00:00",
+          "summary": "몬트리올에 거주하는 한 흑인 남성이 인종 때문에 경찰에 열 번 가까이 정차당했다며 소송을 제기해 승소했습니다. 캐나다 대법원은 퀘벡주 도로안전법의 임의 정차 조항이 평등권과 자의적 구금 보호를 침해한다며 6대 2로 무효화했습니다.",
+          "source": "BBC News",
+          "category": "world",
+          "is_important": true
+        },
+        {
+          "title": "미 상원, 초당적 농업법안 가결…트럼프 서명만 남아",
+          "link": "https://www.aljazeera.com/economy/2026/12/18/us-farm-bill-passes-senate-heads-to-trump-for-signature?traffic_source=rss",
+          "published": "2026-12-18T17:58:07+00:00",
+          "summary": "미 상원이 수년간 교착 상태였던 포괄적 농업법안을 88대 9의 압도적 찬성으로 통과시켰다. 법안은 SNAP 등 영양 지원 프로그램과 에탄올 시장 확대, 농가 융자, 재난 지원 등을 담고 있으며 트럼프 대통령 서명을 앞두고 있다.",
+          "source": "Al Jazeera",
+          "category": "world",
+          "is_important": true
+        },
+        {
+          "title": "가자지구에서 생후 33일 아기 추위로 사망",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/18/jerusalem-daily-gaza-baby-dies-from-extreme-cold?traffic_source=rss",
+          "published": "2026-12-18T17:38:45+00:00",
+          "summary": "가자지구에서 생후 33일 된 팔레스타인 아기가 극심한 추위로 사망했습니다. 이는 해당 지역의 열악한 인도적 상황을 보여주는 사례입니다.",
+          "source": "Al Jazeera",
+          "category": "world",
+          "is_important": true
+        },
+        {
+          "title": "캐나다 대법원, 자의적 경찰 정차 권한이 인종 프로파일링 조장한다며 위헌 판결",
+          "link": "https://www.theguardian.com/world/2026/dec/18/canada-court-racial-profiling-police",
+          "published": "2026-12-18T17:18:16+00:00",
+          "summary": "캐나다 대법원이 퀘벡주의 도로안전법 중 경찰이 합리적 사유 없이 운전자를 정차시킬 수 있게 한 조항이 인종 프로파일링을 초래해 캐나다 권리장전을 위반했다고 6대 2로 판결했습니다. 법원은 인종이 정차 대상 결정에 압도적 역할을 했다고 지적했습니다.",
+          "source": "The Guardian",
+          "category": "world",
+          "is_important": true
+        },
+        {
+          "title": "영국 상원 존폐 위기, 총리 개편안이 세습 귀족제 끝내나",
+          "link": "https://www.nytimes.com/2026/12/18/world/europe/uk-house-of-lords-burnham.html",
+          "published": "2026-12-18T16:34:16+00:00",
+          "summary": "영국 총리가 상원을 대체하는 입법 기구 신설을 추진하면서, 전임 총리들의 측근들이 누려온 종신 귀족 작위가 갑작스럽게 종식될 위기에 처했다. 수세기 역사의 상원 생존 여부가 달린 중대 결정이다.",
+          "source": "New York Times",
+          "category": "world",
+          "is_important": true
+        },
+        {
+          "title": "이탈리아 람페두사섬 인근 난민선 전복 최소 15명 사망",
+          "link": "https://www.bbc.co.uk/news/articles/c9gklllyxd5xo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-18T16:24:32+00:00",
+          "summary": "이탈리아 람페두사섬 인근에서 고무보트가 암초에 부딪혀 최소 15명의 이주민이 사망했습니다. 사망자 중 여성 8명, 어린이 7명이 포함됐으며, 생존자 32명이 구조됐습니다.",
+          "source": "BBC News",
+          "category": "world",
+          "is_important": true
+        },
+        {
+          "title": "독일 상원, 극우 정당 AfD 금지 가능성 검토 위원회 구성 승인",
+          "link": "https://www.bbc.co.uk/news/articles/cm7022219kl4o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-18T15:51:58+00:00",
+          "summary": "독일 연방참의원(Bundesrat)이 16개 주 중 12개 주 찬성으로 극우 정당 '독일을 위한 대안(AfD)' 금지 가능성을 검토할 위원회 구성을 의결했다. 작센안할트주에서 AfD가 정권을 잡은 데 따른 조치로, 위원회는 2027년 11월까지 보고서를 제출할 예정이다.",
+          "source": "BBC News",
+          "category": "world",
+          "is_important": true
+        },
+        {
+          "title": "미국 남성, 아홉 차례 사형 집행 연기 끝에 법정에서 석방",
+          "link": "https://www.bbc.co.uk/news/articles/cmkgvvgqwwwno?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-18T14:43:54+00:00",
+          "summary": "오클라호마주 리처드 글로십(63)이 1997년 모텔 주인 살인 청부 혐의로 사형수로 복역하다 유죄 판결이 파기되고, 판사가 기복역 기간을 형량으로 인정해 보호관찰 조건으로 석방했다. 그는 아홉 번의 사형 집행일 연기와 세 차례 '최후의 만찬'을 겪었다.",
+          "source": "BBC News",
+          "category": "world",
+          "is_important": true
+        },
+        {
+          "title": "독일, 정보기관 권한 대폭 확대하는 새 법안 통과",
+          "link": "https://www.nytimes.com/2026/12/18/world/europe/germany-new-intelligence-law.html",
+          "published": "2026-12-18T13:58:02+00:00",
+          "summary": "독일이 러시아와의 긴장 고조 속에 동맹국들로부터 비효율적이라는 평가를 받아온 정보기관의 권한을 크게 강화하는 법률을 제정했다. 비판론자들은 이 법이 시민 자유를 침해한다고 우려한다.",
+          "source": "New York Times",
+          "category": "world",
+          "is_important": true
+        },
+        {
+          "title": "일본, 중국 견제 위해 역대 최대 4100억 달러 방위비 책정",
+          "link": "https://www.nytimes.com/2026/12/18/world/asia/japan-china-takaichi-military-defense.html",
+          "published": "2026-12-18T10:57:16+00:00",
+          "summary": "일본 정부가 중국의 군사력 증강에 대응해 방위비를 54% 증액한 역대 최대 4100억 달러(약 56조 엔)로 늘리기로 했다. 다카이치 사나에 총리는 이 같은 예산 확대가 베이징의 커지는 군사적 위협을 견제하기 위한 노력의 일환이라고 밝혔다.",
+          "source": "New York Times",
+          "category": "world",
+          "is_important": true
+        },
+        {
+          "title": "이집트, 트럼프 평화위원회 합의로 가자지구 신규 경찰력 훈련 나서",
+          "link": "https://www.theguardian.com/world/2026/dec/17/gaza-police-egypt-trump",
+          "published": "2026-12-17T21:58:47+00:00",
+          "summary": "이집트가 트럼프 평화위원회 및 미국 지원 팔레스타인 행정기구와 합의해 가자지구 민간 경찰력 훈련을 맡기로 했습니다. 하마스 통치를 대체할 치안 조치의 일환으로, 2월 모집에 2,000명 넘게 지원했습니다.",
+          "source": "The Guardian",
+          "category": "world",
+          "is_important": true
+        },
+        {
+          "title": "ICC, 베네수엘라 전직 고위 관리 2명 반인도 범죄 혐의 체포영장 공개",
+          "link": "https://www.theguardian.com/world/2026/dec/17/icc-warrants-venezuela",
+          "published": "2026-12-17T19:21:42+00:00",
+          "summary": "국제형사재판소(ICC)가 베네수엘라 전직 군·정보 수장 2명에 대한 반인도 범죄 체포영장을 공개했다. 2017~2020년 구금시설에서 자행된 구금·고문·성폭력 등이 혐의이며, 마두로 정권 붕괴 후 수사 진전을 보이려는 조치로 풀이된다.",
+          "source": "The Guardian",
+          "category": "world",
+          "is_important": true
+        },
+        {
+          "title": "벨기에, 국제 미술 위조 조직 수사로 수천 점 압수",
+          "link": "https://www.aljazeera.com/news/2026/12/18/belgian-forgery-investigators-seize-thousands-of-artworks?traffic_source=rss",
+          "published": "2026-12-18T17:04:16+00:00",
+          "summary": "벨기에 경찰이 국제 미술 위조 조직 수사 중 가택 수색으로 5,500~6,500점의 미술품을 압수했다. 피카소·모네·달리 등 거장 작품 위조품이 포함됐으며, 프랑스 전시회에서도 위작 판정으로 전시가 중단됐다.",
+          "source": "Al Jazeera",
+          "category": "world",
+          "is_important": false
+        },
+        {
+          "title": "클리블랜드 글렌빌 고교생들, 1968년 경찰-흑인 민족주의자 총격전 진실 추적 다큐",
+          "link": "https://www.aljazeera.com/video/featured-documentaries/2026/12/18/shootout-in-glenville-uncovered?traffic_source=rss",
+          "published": "2026-12-18T17:00:00+00:00",
+          "summary": "클리블랜드 빈민가 글렌빌의 고등학생들이 1968년 경찰과 흑인 민족주의자 간 총격전과 아흐메드 에번스 재판을 재조사하는 다큐멘터리를 제작했다. 학생들은 기록 검토와 증언 청취를 통해 과거 인종 갈등과 사법 실패가 현재 빈곤과 연결됨을 밝히고 활동가로 성장한다.",
+          "source": "Al Jazeera",
+          "category": "world",
+          "is_important": false
+        },
+        {
+          "title": "칠레 대형 산불, 소방관 방화로 밝혀져… 138명 사망 사건 수사 중",
+          "link": "https://www.nytimes.com/2026/12/18/world/americas/chile-wildfire-arson-firefighters.html",
+          "published": "2026-12-18T16:55:02+00:00",
+          "summary": "2년 전 칠레에서 발생해 138명의 목숨을 앗아간 대형 산불이 소방관들에 의해 고의로 시작된 것으로 조사됐습니다. 경찰은 소방관들이 불을 지른 동기를 여전히 파악 중입니다.",
+          "source": "New York Times",
+          "category": "world",
+          "is_important": false
+        },
+        {
+          "title": "이스라엘, 억류 중이던 팔레스타인 청소년 시신 2구 가족에 인도",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/18/18-12-sv-israel-returns-bodies-palestinian-teenagers-west-bank?traffic_source=rss",
+          "published": "2026-12-18T16:35:11+00:00",
+          "summary": "이스라엘이 요르단강 서안에서 수개월간 억류해온 팔레스타인 청소년 2명의 시신을 유족에게 돌려보냈다. 가족들은 시신을 인수해 장례를 치렀다.",
+          "source": "Al Jazeera",
+          "category": "world",
+          "is_important": false
+        },
+        {
+          "title": "프랑스, 새 법으로 '성관계는 부부 의무 아님' 명문화",
+          "link": "https://www.nytimes.com/2026/12/18/world/europe/france-sex-marital-duty-law.html",
+          "published": "2026-12-18T16:21:49+00:00",
+          "summary": "프랑스 민법에 배우자 간 성관계 의무가 명시돼 있지 않음에도 법원이 이를 의무로 해석해온 관행에 종지부를 찍는 법안이 통과됐다. 이제 프랑스 법적으로 성관계는 부부의 의무가 아님이 명확해졌다.",
+          "source": "New York Times",
+          "category": "world",
+          "is_important": false
+        }
+      ]
+    }
+  },
+  "stock_picks": {
+    "domestic": {
+      "daily": [],
+      "weekly": [],
+      "monthly": []
+    },
+    "overseas": {
+      "daily": [
+        {
+          "market": "overseas",
+          "symbol": "TSLA",
+          "name": "Tesla",
+          "price": 389.32,
+          "daily_change_pct": 3.53,
+          "weekly_change_pct": 11.5,
+          "monthly_change_pct": 3.98,
+          "volume_ratio": 0.85,
+          "reason": "주간 11.5% 급등했으나 거래량 비율 0.85로 낮아 추세 지속 여부 불확실"
+        },
+        {
+          "market": "overseas",
+          "symbol": "AAPL",
+          "name": "Apple",
+          "price": 337.67,
+          "daily_change_pct": 2.72,
+          "weekly_change_pct": -0.29,
+          "monthly_change_pct": -3.31,
+          "volume_ratio": 0.91,
+          "reason": "2.72% 상승에도 거래량 비율 0.91로 평균 하회, 추세 지속력 확인 필요"
+        }
+      ],
+      "weekly": [
+        {
+          "market": "overseas",
+          "symbol": "TSLA",
+          "name": "Tesla",
+          "price": 389.32,
+          "daily_change_pct": 3.53,
+          "weekly_change_pct": 11.5,
+          "monthly_change_pct": 3.98,
+          "volume_ratio": 0.85,
+          "reason": "주간 11.5% 급등했으나 거래량 비율 0.85로 낮아 추세 지속 여부 불확실"
+        },
+        {
+          "market": "overseas",
+          "symbol": "AVGO",
+          "name": "Broadcom",
+          "price": 390.11,
+          "daily_change_pct": 0.27,
+          "weekly_change_pct": 11.21,
+          "monthly_change_pct": 12.54,
+          "volume_ratio": 0.43,
+          "reason": "월간 12.54% 상승했으나 거래량 비율 0.43로 매우 낮아 매수 동력 약화 우려"
+        }
+      ],
+      "monthly": [
+        {
+          "market": "overseas",
+          "symbol": "META",
+          "name": "Meta Platforms",
+          "price": 714.46,
+          "daily_change_pct": 1.51,
+          "weekly_change_pct": 4.03,
+          "monthly_change_pct": 19.92,
+          "volume_ratio": 0.46,
+          "reason": "월간 19.92% 큰 폭 상승했으나 거래량 비율 0.46로 낮아 추세 신뢰도 제한적"
+        },
+        {
+          "market": "overseas",
+          "symbol": "AVGO",
+          "name": "Broadcom",
+          "price": 390.11,
+          "daily_change_pct": 0.27,
+          "weekly_change_pct": 11.21,
+          "monthly_change_pct": 12.54,
+          "volume_ratio": 0.43,
+          "reason": "월간 12.54% 상승했으나 거래량 비율 0.43로 매우 낮아 매수 동력 약화 우려"
+        }
+      ]
+    }
+  }
+}
