@@ -1,0 +1,99 @@
+{
+  "date": "2026-12-20",
+  "terms": [
+    {
+      "term": "암호화폐",
+      "reading": "",
+      "meaning": "암호 기술을 이용해 발행과 거래를 관리하는 디지털 자산을 말한다.",
+      "category": "economy",
+      "categoryName": "경제",
+      "wikiTitle": "암호화폐",
+      "url": "https://ko.wikipedia.org/wiki/암호화폐",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "date": "2026-12-20",
+      "via": "news_terms"
+    },
+    {
+      "term": "시가총액",
+      "reading": "",
+      "meaning": "주식의 현재 주가에 발행 주식 수를 곱한 회사의 전체 가치를 말한다.",
+      "category": "economy",
+      "categoryName": "경제",
+      "wikiTitle": "시가총액",
+      "url": "https://ko.wikipedia.org/wiki/시가총액",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "date": "2026-12-20",
+      "via": "raw"
+    },
+    {
+      "term": "이상기후",
+      "reading": "",
+      "meaning": "평년과 크게 다른 기후 현상이 나타나는 현상을 말한다.",
+      "category": "life",
+      "categoryName": "생활",
+      "wikiTitle": "기상이변",
+      "url": "https://ko.wikipedia.org/wiki/기상이변",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "date": "2026-12-20",
+      "via": "raw"
+    },
+    {
+      "term": "연구용 원자로",
+      "reading": "",
+      "meaning": "연구와 실험, 동위원소 생산 등을 목적으로 사용하는 원자로를 말한다.",
+      "category": "science",
+      "categoryName": "과학",
+      "wikiTitle": "연구용 원자로",
+      "url": "https://ko.wikipedia.org/wiki/연구용_원자로",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "date": "2026-12-20",
+      "via": "raw"
+    },
+    {
+      "term": "우라늄 농축",
+      "reading": "",
+      "meaning": "천연 우라늄에서 핵분열이 잘 일어나는 우라늄-235의 비율을 높이는 과정을 말한다.",
+      "category": "politics",
+      "categoryName": "정치",
+      "wikiTitle": "농축 우라늄",
+      "url": "https://ko.wikipedia.org/wiki/농축_우라늄",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "date": "2026-12-20",
+      "via": "raw"
+    },
+    {
+      "term": "성폭력",
+      "reading": "",
+      "meaning": "상대방의 동의 없이 성적 행위를 가하거나 성적으로 학대하는 행위를 말한다.",
+      "category": "culture",
+      "categoryName": "문화",
+      "wikiTitle": "성폭력",
+      "url": "https://ko.wikipedia.org/wiki/성폭력",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "date": "2026-12-20",
+      "via": "raw"
+    },
+    {
+      "term": "슈퍼문",
+      "reading": "",
+      "meaning": "달이 지구에 가장 가깝게 접근해 평소보다 크고 밝게 보이는 보름달을 말한다.",
+      "category": "science",
+      "categoryName": "과학",
+      "wikiTitle": "슈퍼문",
+      "url": "https://ko.wikipedia.org/wiki/슈퍼문",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "date": "2026-12-20",
+      "via": "raw"
+    }
+  ],
+  "runs": [
+    {
+      "at": "2026-12-20T03:37:54+09:00",
+      "added": 7,
+      "via": [
+        "news_terms",
+        "raw"
+      ]
+    }
+  ]
+}
