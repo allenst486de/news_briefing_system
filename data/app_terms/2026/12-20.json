@@ -84,12 +84,44 @@
       "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "date": "2026-12-20",
       "via": "raw"
+    },
+    {
+      "term": "민법",
+      "reading": "",
+      "meaning": "개인 사이의 재산 및 신분 관계에 관하여 적용되는 기본적인 사법의 한 분야를 말한다.",
+      "category": "world",
+      "categoryName": "국제",
+      "wikiTitle": "민법",
+      "url": "https://ko.wikipedia.org/wiki/민법",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "date": "2026-12-20",
+      "via": "news_terms"
+    },
+    {
+      "term": "6G",
+      "reading": "",
+      "meaning": "5세대 이동 통신보다 더 빠른 속도와 더 낮은 지연 시간을 제공하는 차세대 무선 통신 기술을 말한다.",
+      "category": "it",
+      "categoryName": "IT",
+      "wikiTitle": "6세대 이동 통신",
+      "url": "https://ko.wikipedia.org/wiki/6세대_이동_통신",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "date": "2026-12-20",
+      "via": "raw"
     }
   ],
   "runs": [
     {
       "at": "2026-12-20T03:37:54+09:00",
       "added": 7,
+      "via": [
+        "news_terms",
+        "raw"
+      ]
+    },
+    {
+      "at": "2026-12-20T05:45:08+09:00",
+      "added": 2,
       "via": [
         "news_terms",
         "raw"
