@@ -108,6 +108,18 @@
       "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "date": "2026-12-20",
       "via": "raw"
+    },
+    {
+      "term": "성희롱",
+      "reading": "",
+      "meaning": "상대방의 의사에 반하여 성적 굴욕감이나 혐오감을 느끼게 하는 언행이나 행위를 말한다.",
+      "category": "society",
+      "categoryName": "사회",
+      "wikiTitle": "성희롱",
+      "url": "https://ko.wikipedia.org/wiki/성희롱",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "date": "2026-12-20",
+      "via": "raw"
     }
   ],
   "runs": [
@@ -124,6 +136,13 @@
       "added": 2,
       "via": [
         "news_terms",
+        "raw"
+      ]
+    },
+    {
+      "at": "2026-12-20T07:30:10+09:00",
+      "added": 1,
+      "via": [
         "raw"
       ]
     }
