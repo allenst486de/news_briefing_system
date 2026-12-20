@@ -1,0 +1,111 @@
+{
+  "date": "2026-12-21",
+  "terms": [
+    {
+      "term": "Neuromorphic Semiconductor",
+      "reading": "뉴로모픽 반도체",
+      "meaning": "인간의 뇌 신경망 구조와 동작 방식을 모방해 정보를 처리하는 반도체를 말한다.",
+      "category": "it",
+      "categoryName": "IT",
+      "wikiTitle": "인지 컴퓨터",
+      "url": "https://ko.wikipedia.org/wiki/인지_컴퓨터",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "date": "2026-12-21",
+      "via": "news_terms"
+    },
+    {
+      "term": "SNAP",
+      "reading": "푸드 스탬프",
+      "meaning": "미국에서 저소득층의 식료품 구매를 지원하는 정부 보조 프로그램을 말한다.",
+      "category": "economy",
+      "categoryName": "경제",
+      "wikiTitle": "영양 보충 지원 프로그램",
+      "url": "https://ko.wikipedia.org/wiki/영양_보충_지원_프로그램",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "date": "2026-12-21",
+      "via": "news_terms"
+    },
+    {
+      "term": "대통령 선거",
+      "reading": "",
+      "meaning": "국가의 대통령을 국민이 직접 또는 간접으로 선출하는 선거를 말한다.",
+      "category": "politics",
+      "categoryName": "정치",
+      "wikiTitle": "대통령 선거",
+      "url": "https://ko.wikipedia.org/wiki/대통령_선거",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "date": "2026-12-21",
+      "via": "news_terms"
+    },
+    {
+      "term": "Cyber Resilience",
+      "reading": "사이버 회복력",
+      "meaning": "사이버 공격이나 시스템 장애 등 위협 상황에서도 핵심 기능을 유지하고 빠르게 복구하는 능력을 말한다.",
+      "category": "it",
+      "categoryName": "IT",
+      "wikiTitle": "사이버 회복탄력성",
+      "url": "https://ko.wikipedia.org/wiki/사이버_회복탄력성",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "date": "2026-12-21",
+      "via": "news_terms"
+    },
+    {
+      "term": "Guardrail",
+      "reading": "가드레일",
+      "meaning": "인공지능 모델이 부적절하거나 유해한 결과를 내지 않도록 제한하는 안전 장치를 말한다.",
+      "category": "it",
+      "categoryName": "IT",
+      "wikiTitle": "보호 난간",
+      "url": "https://ko.wikipedia.org/wiki/보호_난간",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "date": "2026-12-21",
+      "via": "news_terms"
+    },
+    {
+      "term": "국립암연구소",
+      "reading": "",
+      "meaning": "미국에서 암의 원인·예방·진단·치료를 연구하는 국립보건원 산하 연구소를 말한다.",
+      "category": "science",
+      "categoryName": "과학",
+      "wikiTitle": "미국 국립암연구소",
+      "url": "https://ko.wikipedia.org/wiki/미국_국립암연구소",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "date": "2026-12-21",
+      "via": "news_terms"
+    },
+    {
+      "term": "데이터 거버넌스",
+      "reading": "",
+      "meaning": "데이터의 수집, 저장, 처리, 공유 등 전 과정에서 데이터의 품질과 보안, 활용을 관리하는 체계와 규칙을 말한다.",
+      "category": "it",
+      "categoryName": "IT",
+      "wikiTitle": "데이터 거버넌스",
+      "url": "https://ko.wikipedia.org/wiki/데이터_거버넌스",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "date": "2026-12-21",
+      "via": "raw"
+    },
+    {
+      "term": "버그 바운티",
+      "reading": "",
+      "meaning": "소프트웨어나 시스템의 취약점을 발견한 사람에게 포상금을 지급하는 프로그램을 말한다.",
+      "category": "it",
+      "categoryName": "IT",
+      "wikiTitle": "버그 바운티 프로그램",
+      "url": "https://ko.wikipedia.org/wiki/버그_바운티_프로그램",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "date": "2026-12-21",
+      "via": "raw"
+    }
+  ],
+  "runs": [
+    {
+      "at": "2026-12-21T03:38:19+09:00",
+      "added": 8,
+      "via": [
+        "news_terms",
+        "raw"
+      ]
+    }
+  ]
+}
