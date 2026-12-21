@@ -1,0 +1,51 @@
+{
+  "date": "2026-12-22",
+  "terms": [
+    {
+      "term": "ITS",
+      "reading": "지능형교통체계",
+      "meaning": "정보통신 기술을 도로와 차량에 적용해 교통의 안전과 효율성을 높이는 체계를 말한다.",
+      "category": "it",
+      "categoryName": "IT",
+      "wikiTitle": "지능형 교통 체계",
+      "url": "https://ko.wikipedia.org/wiki/지능형_교통_체계",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "date": "2026-12-22",
+      "via": "news_terms"
+    },
+    {
+      "term": "위장전입",
+      "reading": "",
+      "meaning": "실제 거주하지 않는 주소로 주민등록을 옮기는 행위를 말한다.",
+      "category": "society",
+      "categoryName": "사회",
+      "wikiTitle": "위장전입",
+      "url": "https://ko.wikipedia.org/wiki/위장전입",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "date": "2026-12-22",
+      "via": "news_terms"
+    },
+    {
+      "term": "사회안전망",
+      "reading": "",
+      "meaning": "실업, 질병, 빈곤 등 위기 상황에서 국민의 기본 생활을 보장하기 위해 국가와 사회가 제공하는 제도와 장치를 말한다.",
+      "category": "society",
+      "categoryName": "사회",
+      "wikiTitle": "사회안전망",
+      "url": "https://ko.wikipedia.org/wiki/사회안전망",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "date": "2026-12-22",
+      "via": "raw"
+    }
+  ],
+  "runs": [
+    {
+      "at": "2026-12-22T04:55:38+09:00",
+      "added": 3,
+      "via": [
+        "news_terms",
+        "raw"
+      ]
+    }
+  ]
+}
