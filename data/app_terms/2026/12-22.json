@@ -84,6 +84,18 @@
       "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "date": "2026-12-22",
       "via": "raw"
+    },
+    {
+      "term": "센서",
+      "reading": "",
+      "meaning": "온도나 압력, 빛, 움직임 같은 물리적 변화를 감지해 전기 신호로 바꾸는 장치를 말한다.",
+      "category": "it",
+      "categoryName": "IT",
+      "wikiTitle": "센서",
+      "url": "https://ko.wikipedia.org/wiki/센서",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "date": "2026-12-22",
+      "via": "raw"
     }
   ],
   "runs": [
@@ -100,6 +112,13 @@
       "added": 4,
       "via": [
         "news_terms",
+        "raw"
+      ]
+    },
+    {
+      "at": "2026-12-22T07:30:08+09:00",
+      "added": 1,
+      "via": [
         "raw"
       ]
     }
