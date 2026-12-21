@@ -36,12 +36,68 @@
       "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "date": "2026-12-22",
       "via": "raw"
+    },
+    {
+      "term": "Heliosphere",
+      "reading": "태양권",
+      "meaning": "태양에서 방출되는 태양풍이 항성간 매질과 만나 형성하는 태양 주위의 영역을 말한다.",
+      "category": "science",
+      "categoryName": "과학",
+      "wikiTitle": "태양권",
+      "url": "https://ko.wikipedia.org/wiki/태양권",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "date": "2026-12-22",
+      "via": "news_terms"
+    },
+    {
+      "term": "EMA",
+      "reading": "유럽의약품청",
+      "meaning": "유럽연합 회원국의 의약품 안전성과 효능을 평가하고 허가하는 유럽연합 산하 기관을 말한다.",
+      "category": "life",
+      "categoryName": "생활",
+      "wikiTitle": "유럽 의약품청",
+      "url": "https://ko.wikipedia.org/wiki/유럽_의약품청",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "date": "2026-12-22",
+      "via": "raw"
+    },
+    {
+      "term": "암흑물질",
+      "reading": "",
+      "meaning": "빛을 내지 않아 직접 관측하기 어렵지만 중력 효과로 존재가 추론되는 우주 물질을 말한다.",
+      "category": "science",
+      "categoryName": "과학",
+      "wikiTitle": "암흑물질",
+      "url": "https://ko.wikipedia.org/wiki/암흑물질",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "date": "2026-12-22",
+      "via": "raw"
+    },
+    {
+      "term": "오존층",
+      "reading": "",
+      "meaning": "지구 성층권에 오존이 농축되어 자외선을 흡수하는 대기층을 말한다.",
+      "category": "science",
+      "categoryName": "과학",
+      "wikiTitle": "오존층",
+      "url": "https://ko.wikipedia.org/wiki/오존층",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "date": "2026-12-22",
+      "via": "raw"
     }
   ],
   "runs": [
     {
       "at": "2026-12-22T04:55:38+09:00",
       "added": 3,
+      "via": [
+        "news_terms",
+        "raw"
+      ]
+    },
+    {
+      "at": "2026-12-22T05:45:09+09:00",
+      "added": 4,
       "via": [
         "news_terms",
         "raw"
