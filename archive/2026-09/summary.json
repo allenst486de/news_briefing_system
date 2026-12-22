@@ -18,11 +18,12 @@
     "2026-09-19",
     "2026-09-20",
     "2026-09-21",
-    "2026-09-22"
+    "2026-09-22",
+    "2026-09-23"
   ],
   "categories": {
     "politics": {
-      "article_count": 701,
+      "article_count": 739,
       "headlines": [
         {
           "date": "2026-09-05",
@@ -4930,11 +4931,277 @@
           "gist": "캐나다 재무장관 프랑수아 필립 샹파인이 BBC 인터뷰에서 영국이 캐나다와 유럽 간 경제 동맹에 동참해야 한다고 밝혔다. 그는 미국 변화에 대응해",
           "source": "BBC News",
           "link": "https://www.bbc.co.uk/news/articles/cmed7p06epxjo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "date": "2026-09-23",
+          "title": "유엔총회 계기 한-호주 정상회담서 에너지 공급망 협력 강조",
+          "gist": "이재명 대통령이 유엔총회 참석을 계기로 호주 총리 앤서니 앨버니지와 만나 호르무즈 사태로 인한 에너지 공급망 혼란 대응과 역내 안정적 공급망 구",
+          "source": "한겨레",
+          "link": "https://www.hani.co.kr/arti/politics/bluehouse/1279160.html"
+        },
+        {
+          "date": "2026-09-23",
+          "title": "한-호주 정상, 뉴욕서 에너지와 방산 협력 방안 협의",
+          "gist": "이재명 대통령과 앤서니 앨버니지 호주 총리가 뉴욕 주유엔대표부에서 회담하고 에너지 공급망, 방산협력 등 공동 관심사를 논의했다. 중동발 에너지 ",
+          "source": "연합뉴스TV",
+          "link": "https://www.yonhapnewstv.co.kr/news/AKR20260923025330YIs"
+        },
+        {
+          "date": "2026-09-23",
+          "title": "대통령, 중기부 장관과 대검 차장 임명안 재가",
+          "gist": "이재명 대통령이 이소영 중소벤처기업부 장관 후보자와 이정현 대검찰청 차장에 대한 임명안을 재가했다. 국회 인사청문경과보고서 채택 이후 이뤄진 인",
+          "source": "구글 뉴스",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBqREE3TEkxa0RFN0pkQi1xbWk1UnFfekUyXzBqVkJxSTBCNUh0WHpNWm9mS0sxYm1JU08zS1FyckdfcmE1TkIzWnJsSkZMOF9rdl9lWHZmZWd2d2kwR09tdVc2NEJPWlU5dl80?oc=5"
+        },
+        {
+          "date": "2026-09-23",
+          "title": "뉴욕서 중기부 장관과 대검 차장 임명안 재가, 추가 인사도 진행",
+          "gist": "이재명 대통령이 미국 뉴욕에서 이소영 중소벤처기업부 장관과 이정현 대검찰청 차장 임명안을 재가했다. 이날 오전 부총리 겸 재정경제부 장관, 국방",
+          "source": "동아일보",
+          "link": "https://www.donga.com/news/Politics/article/all/20260922/134724145/2"
+        },
+        {
+          "date": "2026-09-23",
+          "title": "외교부 장관, 유엔총회 계기 UAE 외교장관과 중동 정세 논의",
+          "gist": "조현 외교부 장관이 유엔총회 고위급회기 계기 미국 뉴욕에서 UAE 외교장관 압둘라 빈 자이드 알나흐얀과 회담하고 중동 정세와 양국 협력 관계를 ",
+          "source": "연합뉴스",
+          "link": "https://www.yna.co.kr/view/AKR20260922198200504"
+        },
+        {
+          "date": "2026-09-23",
+          "title": "정부, 대미투자 1호 사업으로 텍사스 가스발전소 건설 추진",
+          "gist": "정부가 대미투자 1호 사업으로 텍사스 엔시날 가스복합화력발전소 건설을 추진하기로 하고 국회에 보고했다. 원전 8기 건설과 알래스카 LNG 개발은",
+          "source": "경향신문",
+          "link": "https://www.khan.co.kr/article/202609222117005/?utm_source=khan_rss&utm_medium=rss&utm_campaign=politic_news"
+        },
+        {
+          "date": "2026-09-23",
+          "title": "대법원장과 청와대, 대법관 제청권과 임명권 충돌로 공백 장기화 우려",
+          "gist": "대법원장이 대법관 후보 재제청을 거부하면서 청와대와 정면 충돌했다. 청와대는 헌법 위반이라며 반발했고, 대법관 공백이 200일 넘게 이어져 장기",
+          "source": "동아일보",
+          "link": "https://www.donga.com/news/Politics/article/all/20260922/134719347/1"
+        },
+        {
+          "date": "2026-09-23",
+          "title": "청와대, 대법원장 재제청 거부 발표에 유감 표명하고 절차 왜곡 주장 반박",
+          "gist": "대법원장이 대법관 후보 재제청을 거부하자 청와대는 헌법 위배 인식이라며 유감을 밝혔다. 재제청 문서에 총리 부서 누락 주장을 반박하고, 여당은 ",
+          "source": "경향신문",
+          "link": "https://www.khan.co.kr/article/202609222110005/?utm_source=khan_rss&utm_medium=rss&utm_campaign=politic_news"
+        },
+        {
+          "date": "2026-09-23",
+          "title": "한중 해양협력대화서 서해 구조물과 불법조업 문제 논의",
+          "gist": "한국과 중국이 제4차 한중 해양협력대화를 열어 서해 구조물 문제에 대한 우려를 전달하고 불법조업 근절 공조를 논의했다. 양측은 상호존중 하에 협",
+          "source": "한겨레",
+          "link": "https://www.hani.co.kr/arti/politics/politics_general/1279145.html"
+        },
+        {
+          "date": "2026-09-23",
+          "title": "청와대, 대법원장 재제청 거부에 말장난 지적하며 강하게 비판",
+          "gist": "청와대는 대법원장의 재제청 거부 발표에 강한 불쾌감을 표시했다. 문서주의 시비에 말장난이라고 비판했고, 더불어민주당은 사퇴 촉구 규탄대회를 열었",
+          "source": "한겨레",
+          "link": "https://www.hani.co.kr/arti/politics/bluehouse/1279137.html"
+        },
+        {
+          "date": "2026-09-23",
+          "title": "서해 피격 항소 포기 종용 의혹 관련 대통령 고발, 경찰이 무혐의 결론",
+          "gist": "서해 공무원 피격 사건 항소 포기 종용 의혹과 관련해 이재명 대통령을 고발한 사건에 대해 경찰이 무혐의로 종결했다. 여러 매체가 경찰의 무혐의 ",
+          "source": "구글 뉴스",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9ySUhRZW9GZFE3dGt2MkRaM2FUcHRUTmlOMWFHOXNpQng4WDdBeXQ3S0ZGYmQwYnk5NVVVVndlN2oyMWo3eE80RjZqYWlqYWFrS3FUQVl1Vm1lSE1UMG1UVWVHS090UmlENTBfQ1JxSUc5Zw?oc=5"
+        },
+        {
+          "date": "2026-09-23",
+          "title": "대통령과 대법원장 간 대법관 제청 갈등으로 공석 장기화",
+          "gist": "대법관 제청을 두고 대통령실과 대법원장이 공개적으로 충돌하며 203일째 자리가 비어 있다. 청와대는 조희대 대법원장 거부에 40분 만에 반박하며",
+          "source": "구글 뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5YUUdJMmRUMzhIb2NpUkxab3NYUlF4cDR2WlRDRjlHMTRGeUMwNkV1Mjd3LVEtUFZCdlZNV3l5WkJDcHVEV1Zwclh1UVpWRm1MYkJ1MFBQYzQ2dw?oc=5"
+        },
+        {
+          "date": "2026-09-23",
+          "title": "유엔 총회 방문 중인 대통령, 중소벤처기업부 장관과 대검 차장 임명 승인",
+          "gist": "미국 방문 중인 대통령이 중소벤처기업부 장관과 대검찰청 차장 임명안을 재가했다. 청와대 수석대변인이 22일 공지했다. 앞서 순방 전 부총리 겸 ",
+          "source": "연합뉴스TV",
+          "link": "https://www.yonhapnewstv.co.kr/news/MYH20260923000436IBC"
+        },
+        {
+          "date": "2026-09-23",
+          "title": "대통령, 성착취물 사이트 근절 의지 밝히고 국제 공조 강화 언급",
+          "gist": "유엔 총회 방문 중인 대통령이 SNS를 통해 성착취물 사이트 근절 의지를 밝혔다. 해외 불법 사이트 운영 중단과 운영자 검거 사실을 공유하며 형",
+          "source": "연합뉴스TV",
+          "link": "https://www.yonhapnewstv.co.kr/news/AKR202609222342098Fh"
+        },
+        {
+          "date": "2026-09-23",
+          "title": "대통령, 중기 장관과 대검 차장 임명안 재가 소식 속보",
+          "gist": "이재명 대통령이 이소영 중소벤처기업부 장관과 이정현 대검찰청 차장 임명안을 재가했다는 속보가 전해졌다. 기사에는 추석 전 노무현 평전 선물과 여",
+          "source": "한국경제",
+          "link": "https://www.hankyung.com/article/2026092221337"
+        },
+        {
+          "date": "2026-09-23",
+          "title": "대통령, 추석 전 노무현 평전으로 여권 통합 메시지 전달",
+          "gist": "청와대 직원들이 추석을 앞두고 민주당 의원실에 노무현 평전을 전달했다. 책은 전 청와대 대변인이 엮었다. 정치권은 이를 여권 통합 메시지 연장선",
+          "source": "한국경제",
+          "link": "https://www.hankyung.com/article/2026092220467"
+        },
+        {
+          "date": "2026-09-23",
+          "title": "추미애 경기도지사, 이재명·김동연 관련 의혹 해명과 재정 위기 언급",
+          "gist": "추미애 경기도지사가 광명 철산자이 더 헤리티지 무순위 청약과 관련해 이재명·김동연 까발리기가 아니라고 밝혔다. 경기도 재정을 크게 다친 환자에 ",
+          "source": "한국경제",
+          "link": "https://www.hankyung.com/article/2026092220037"
+        },
+        {
+          "date": "2026-09-23",
+          "title": "한덕수 총리, 데이터 정책이 국민의 생명 보호로 이어져야 한다고 강조",
+          "gist": "한덕수 총리가 데이터가 국민의 생명을 지키는 정책으로 연결돼야 한다고 말했다. 기사에는 아시안게임, 연예인 출산, 밀수 도마뱀 공개 등 정치와 ",
+          "source": "연합뉴스",
+          "link": "https://www.yna.co.kr/view/AKR20260922189400001"
+        },
+        {
+          "date": "2026-09-23",
+          "title": "트럼프, 버넘과 사업 가능 시사하며 차고스 협정 강하게 비판",
+          "gist": "트럼프 대통령이 앤디 버넘과 첫 대면 후 사업 파트너로 평가하면서도 영국의 차고스 제도 이양 협정을 ‘끔찍하다’고 비판했다. 유엔 총회 계기 만",
+          "source": "BBC News",
+          "link": "https://www.bbc.co.uk/news/articles/cq2dwye3r7k4o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "date": "2026-09-23",
+          "title": "유엔 연설한 트럼프 발언 사실 확인 결과 허위와 과장 지적",
+          "gist": "뉴욕타임스가 트럼프 대통령의 유엔 연설을 검증했다. 석유 비축, 마약 거래, 평화 노력 관련 발언에 허위와 과장이 포함됐다고 지적했다.",
+          "source": "New York Times",
+          "link": "https://www.nytimes.com/2026/09/22/us/politics/fact-check-trump-united-nations.html"
+        },
+        {
+          "date": "2026-09-23",
+          "title": "트럼프 행정부, 사기 주장하며 오바마케어 시장 75만 명 퇴출",
+          "gist": "트럼프 당국자들이 오바마케어 시장에서 약 75만 명을 퇴출했다고 뉴욕타임스가 전했다. 부통령 JD 밴스는 이 조치가 정부에 22억 달러를 절감할",
+          "source": "New York Times",
+          "link": "https://www.nytimes.com/2026/09/22/health/aca-obamacare-vance-fraud.html"
+        },
+        {
+          "date": "2026-09-23",
+          "title": "트럼프 유엔 연설 생중계되며 잠깐 TV 화면에 등장",
+          "gist": "유엔 내 자체 방송국이 제공한 신호로 트럼프 대통령의 유엔 연설이 여러 방송사에서 생중계됐다. 풀 취재 중단은 이어지고 있다.",
+          "source": "New York Times",
+          "link": "https://www.nytimes.com/2026/09/22/business/media/trump-tv-un-speech.html"
+        },
+        {
+          "date": "2026-09-23",
+          "title": "유료 크리에이터 대군이 정치 콘텐츠로 웹을 뒤덮고 있다",
+          "gist": "유명 인플루언서와 달리 소규모 팔로워를 가진 유료 크리에이터들이 저비용으로 대량의 영상을 생산해 온라인 정치 담론을 바꾸고 있다.",
+          "source": "New York Times",
+          "link": "https://www.nytimes.com/2026/09/22/us/politics/influencers-midterms-echo-chamber.html"
+        },
+        {
+          "date": "2026-09-23",
+          "title": "버넘, EU 산업 규제안 영국 피해 우려 제기",
+          "gist": "앤디 버넘이 EU 제조업 지원 규칙이 영국에 타격을 줄 수 있다고 경고했다. EU는 중국 경쟁자를 견제하기 위해 공공 계약과 보조금에서 역내 기",
+          "source": "BBC News",
+          "link": "https://www.bbc.co.uk/news/articles/cv2dwylkl7weo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "date": "2026-09-23",
+          "title": "영국, 후티 공격 대응 사우디 전투기 공중급유 지원 나서",
+          "gist": "영국이 사우디아라비아의 요청을 받아 후티 반군 대응 작전에 투입되는 사우디 전투기의 공중급유를 지원한다. RAF 보이저기가 키프로스 기지에서 운",
+          "source": "BBC News",
+          "link": "https://www.bbc.co.uk/news/articles/cqlykpe4dk0yo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "date": "2026-09-23",
+          "title": "영국 8월 차입 급증으로 10월 예산안 부담 커져",
+          "gist": "영국 정부가 8월 한 달 동안 183억 파운드를 차입하며 전년 대비 크게 늘었다. 인플레이션 상승과 이자 비용 증가가 원인으로, 10월 말 첫 ",
+          "source": "BBC News",
+          "link": "https://www.bbc.co.uk/news/articles/c68049m18435o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "date": "2026-09-23",
+          "title": "트럼프를 외면하는 히스패닉 유권자, 중간선거 지도 변화 예고",
+          "gist": "히스패닉 유권자들이 트럼프를 등지면서 중간선거 판도가 바뀌고 있다. 여론조사 추세가 이어질 경우 11월 선거에서 텍사스와 플로리다가 핵심 관전 ",
+          "source": "New York Times",
+          "link": "https://www.nytimes.com/2026/09/22/upshot/hispanic-voters-midterm-elections.html"
+        },
+        {
+          "date": "2026-09-23",
+          "title": "접전 지역 공화당 의원들, 이란 전쟁 종료 요구하며 트럼프와 거리두기",
+          "gist": "아이오와 출신 애슐리 힌슨 하원의원과 미시간 출신 마이크 로저스가 이란 전쟁 종료를 촉구하며 트럼프 대통령과 거리를 뒀다. 11월 선거를 앞두고",
+          "source": "New York Times",
+          "link": "https://www.nytimes.com/2026/09/22/us/politics/republican-candidates-senate-iran-war.html"
+        },
+        {
+          "date": "2026-09-23",
+          "title": "트럼프, 버넘과 관계 개선 언급하며 차고스 결정 비난",
+          "gist": "가디언 라이브는 트럼프가 버넘을 자연스러운 사업가로 칭하며 스타머 총리 시절보다 관계가 더 좋아졌다고 말했다고 전했다. 동시에 차고스 제도 포기",
+          "source": "The Guardian",
+          "link": "https://www.theguardian.com/politics/live/2026/sep/22/andy-burnham-donald-trump-un-general-assembly-uk-politics-latest-news"
+        },
+        {
+          "date": "2026-09-23",
+          "title": "트럼프, 맨체스터 대도시권 전 시장 앤디 버넘을 자연스러운 사업가로 칭찬",
+          "gist": "도널드 트럼프 대통령이 유엔총회에서 앤디 버넘과 첫 대면 회담 후 그를 자연스러운 사업가라고 평가하며 영국이 키어 스타머 총리 시절보다 더 나아",
+          "source": "The Guardian",
+          "link": "https://www.theguardian.com/politics/2026/sep/22/donald-trump-praises-natual-businessman-andy-burnham-after-first-meeting"
+        },
+        {
+          "date": "2026-09-23",
+          "title": "가디언 논평, 데이비의 자유민주당 전략은 보수층 흡수와 좌파 이탈 방지",
+          "gist": "가디언 사설은 에드 데이비 자유민주당 대표가 보수 유권자를 겨냥하면서도 좌파 지지를 유지하려는 계산된 연설을 했다고 평가했다. 리포름 UK를 영",
+          "source": "The Guardian",
+          "link": "https://www.theguardian.com/commentisfree/2026/sep/22/the-guardian-view-on-the-lib-dems-ed-davey-wants-tory-voters-without-losing-the-left"
+        },
+        {
+          "date": "2026-09-23",
+          "title": "가디언 사설, 웨스트엔드 공연 키네스 연극이 던지는 현재적 시사점",
+          "gist": "가디언 사설은 제임스 그레이엄의 신작 연극이 경제학자 존 메이너드 케인스를 조명하며 현 정부의 재정 기조와 맞닿는다고 평가했다.",
+          "source": "The Guardian",
+          "link": "https://www.theguardian.com/commentisfree/2026/sep/22/the-guardian-view-on-keynes-in-the-west-end-james-grahams-latest-play-captures-the-zeitgeist"
+        },
+        {
+          "date": "2026-09-23",
+          "title": "리폼UK 주도 선덜랜드 시의회, 반차별 교육 단체 지원 중단",
+          "gist": "리폼UK가 이끄는 선덜랜드 시의회가 30년간 지원해온 반차별 교육 단체 Show Racism the Red Card에 대한 지원을 끝냈다. 정치",
+          "source": "The Guardian",
+          "link": "https://www.theguardian.com/politics/2026/sep/22/reform-uk-sunderland-council-show-racism-the-red-card"
+        },
+        {
+          "date": "2026-09-23",
+          "title": "영국 자유민주당 대표, EU 단일시장 복귀 시 근로자 감세 공약 발표",
+          "gist": "자유민주당 에드 데이비 대표가 차기 총선에서 EU 단일시장과 관세동맹 복귀를 통해 얻는 경제 효과를 재원으로 근로자 감세를 약속했다. 연소득 비",
+          "source": "BBC News",
+          "link": "https://www.bbc.co.uk/news/articles/cj62e1wrpx73o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "date": "2026-09-23",
+          "title": "중간선거 전 처리 기대됐던 참전용사 지원 법안, 비용 논란으로 표류",
+          "gist": "공화당이 중간선거 전 통과를 노렸던 참전용사 혜택 법안이 비용을 둘러싼 갈등으로 무산 위기에 처했다. 하원이 급히 회기를 떠나면서 추진 동력이 ",
+          "source": "New York Times",
+          "link": "https://www.nytimes.com/2026/09/22/us/politics/veterans-benefits-bill-congress-elections.html"
+        },
+        {
+          "date": "2026-09-23",
+          "title": "전 부총리 닉 클레그, 데이터센터 스타트업 상장 수혜 전망",
+          "gist": "전 영국 부총리 닉 클레그가 데이터센터 기업 Nscale의 미국 상장 시 약 3000만 파운드의 차익을 얻을 수 있다는 전망이 나왔다. 그는 이",
+          "source": "The Guardian",
+          "link": "https://www.theguardian.com/business/2026/sep/22/nick-clegg-30m-windfall-datacentre-flotation-nscale"
+        },
+        {
+          "date": "2026-09-23",
+          "title": "리포름 웨일스 부대표에 로라 앤 존스 선출",
+          "gist": "리포름 UK가 웨일스 부대표로 로라 앤 존스를 선출했다고 밝혔다. 전임 부대표 헬렌 제너가 지난 화요일 세네드 대표로 선출되면서 공석이 됐다.",
+          "source": "BBC News",
+          "link": "https://www.bbc.co.uk/news/articles/cqx2z6n2zv5no?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "date": "2026-09-23",
+          "title": "영국 정부가 상실 휴가 대상을 확대해 이복·양자·대리양육 관계까지 포함",
+          "gist": "영국 정부는 내년 4월부터 배우자·부모·자녀·형제 상실 시 최대 2주 무급 휴가를 보장하고, 대상에 계모부·이복·입양·대리양육 관계를 포함한다고",
+          "source": "BBC News",
+          "link": "https://www.bbc.co.uk/news/articles/ckrerp1e7vdqo?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
     "economy": {
-      "article_count": 652,
+      "article_count": 687,
       "headlines": [
         {
           "date": "2026-09-05",
@@ -9499,6 +9766,251 @@
           "gist": "영국 내 항공 교통 관제 문제로 항공편 차질이 빚어지는 가운데, 승객의 권리에 대한 안내가 나왔습니다. 항공사는 사유와 관계없이 식사, 숙박 제",
           "source": "BBC News",
           "link": "https://www.bbc.co.uk/news/articles/c9qxnyengdjo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "date": "2026-09-23",
+          "title": "보스턴 연은 총재, 금리 인상이 물가 안정에 도움된다고 주장",
+          "gist": "보스턴 연은 총재 수전 콜린스가 기준금리 인상이 인플레이션을 연 2% 목표 수준으로 되돌리는 데 기여한다고 밝혔다. 노동시장이 견고해 물가 안정",
+          "source": "연합인포맥스",
+          "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4436195"
+        },
+        {
+          "date": "2026-09-23",
+          "title": "뉴욕 연은 총재, 금리 통제 수단 효과적이라 평가",
+          "gist": "존 윌리엄스 뉴욕 연은 총재가 금리 통제 수단이 잘 작동하고 시장 변화에 맞춰 미세 조정 가능하다고 밝혔다. 2019년 채택한 충분한 준비금 체",
+          "source": "연합인포맥스",
+          "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4436194"
+        },
+        {
+          "date": "2026-09-23",
+          "title": "고금리 여파로 한계기업 비중 역대 최대, 연체율 상승 우려",
+          "gist": "기준금리 인상의 영향이 내년 봄 연체율 상승으로 나타날 수 있다는 전망이 나왔다. 한은 보고서에 따르면 이자 부담이 커지면서 이자도 감당하지 못",
+          "source": "동아일보",
+          "link": "https://www.donga.com/news/Economy/article/all/20260922/134722269/2"
+        },
+        {
+          "date": "2026-09-23",
+          "title": "우버, 배민 운영사 지주사 인수 관련 공정위 사전심사 신청",
+          "gist": "우버테크놀로지스가 독일 딜리버리히어로 인수를 위한 기업결합 사전심사를 공정위에 신청했다. 딜리버리히어로는 배달의민족 운영사 우아한형제들 지분 9",
+          "source": "동아일보",
+          "link": "https://www.donga.com/news/Economy/article/all/20260922/134722252/2"
+        },
+        {
+          "date": "2026-09-23",
+          "title": "글로벌 은행들, AI 쇼핑 비서 사용 시 사기 위험 경고",
+          "gist": "뱅크오브아메리카 등 글로벌 은행들이 AI 에이전트를 이용한 온라인 쇼핑이 늘면서 사기, 부정행위, 개인정보 유출 위험이 커졌다고 경고했다. 투명",
+          "source": "한국경제",
+          "link": "https://www.hankyung.com/article/202609222136i"
+        },
+        {
+          "date": "2026-09-23",
+          "title": "유가 하락에 뉴욕 증시 상승, 나스닥 개장 초 사상 최고",
+          "gist": "이란의 호르무즈 해협 재개방 제안과 사우디 가스관 재가동 소식에 유가가 하락하면서 뉴욕 증시는 상승 출발했다. S&P500은 0.1%, 나스닥은",
+          "source": "한국경제",
+          "link": "https://www.hankyung.com/article/202609222117i"
+        },
+        {
+          "date": "2026-09-23",
+          "title": "정부, 메가 프로젝트 전력 수요 대응 위해 원전 활용 공론화 추진",
+          "gist": "정부가 반도체 팹과 AI 데이터센터 등 메가 프로젝트로 늘어날 전력 수요에 대응하기 위해 원전 활용 방안을 국민 공론화하기로 했다. 안전성과 경",
+          "source": "연합뉴스TV",
+          "link": "https://www.yonhapnewstv.co.kr/news/MYH20260922210658e8G"
+        },
+        {
+          "date": "2026-09-23",
+          "title": "5대 은행 가계대출 총량 한 달 만에 바닥",
+          "gist": "5대 은행의 가계대출 총량 여력이 한 달 만에 소진됐다는 보도가 나왔다. 주담대 문턱이 높아지면서 집단대출은 늘고 일반 주담대는 줄어드는 양상이",
+          "source": "구글 뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBzZUF3cDJDbEJOY0Y1LW1mS3NEUkhONm9NLVhCOWQwdUFNLU05VzNsOTdHWlk3Z2x1SHlJck9LZmM0N0M5YlRndWttQVJmQnBOS3VQWlFQdHRPRHZ6elc2U3JvSFZmdnc?oc=5"
+        },
+        {
+          "date": "2026-09-23",
+          "title": "대미 전략투자 1호로 텍사스 가스복합화력 사업 선정",
+          "gist": "2천억달러 규모 대미 전략투자의 첫 사업으로 텍사스주 엔시날 가스복합화력발전이 결정됐다. 약 6.5GW 규모에 사업비 223억달러다. 올해 미국",
+          "source": "한겨레",
+          "link": "https://www.hani.co.kr/arti/economy/economy_general/1279138.html"
+        },
+        {
+          "date": "2026-09-23",
+          "title": "여당도 가상자산 과세 유예론에 동조",
+          "gist": "가상자산 과세는 기반을 먼저 마련해야 한다는 취지의 유예론을 여당도 제기했다는 제목만 전해졌다. 구체적인 내용은 제공되지 않았다.",
+          "source": "비즈워치",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE82SEkzSlNiNm52Sk9FM00wejEzV1FLTWVkdFczd3NoUzN0Y0NReDNlU1dDeGVLdlM2aW5ERGdUX051azhNMmFZTjB4aHV2Z1RpN3Y0M0dTWkliMmY1Mm5xXzkwajZMVEYtcVE?oc=5"
+        },
+        {
+          "date": "2026-09-23",
+          "title": "이형일 경제부총리, 첫 간부회의서 부동산·금융·외환 리스크 재점검 지시",
+          "gist": "이형일 경제부총리가 취임 후 첫 간부회의를 열고 부동산·금융·외환 리스크를 원점에서 재검토하라고 주문했다. 대통령으로부터 임명 재가를 받은 뒤 ",
+          "source": "구글 뉴스",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1nZlprMWd0UjhlMk95ZklyaGgtRi1EZVFjY2VCNHgzeURwWlQtN00zR2I1RmROLXA3WWhKb0lMWlpNSDdwT3RTVl9TLVA5dzBWX21vaHgya0gwM3A1OXF4aEdJeWo0b0VvcDFnVFhrdjB6X0VlMkg4UWMyd9IBgAFBVV95cUxPYVhFU3dNNFdxN3dZMWpkekJ0elVTU1EtZzhwWHRkc0VCQ1ZoUGFzRVFRWnZQMjlHbTlzWUxyTWdkbzI1c25iYlJHYmhYM0oxajNObUxYYU5wYVRaa2xsSlVUVEV3dWczbnJ6ZmZfUnFfWlNnMmozZkNERXRfbElCZw?oc=5"
+        },
+        {
+          "date": "2026-09-23",
+          "title": "도로공사 사장, 휴게소 직접 운영 확대와 고객 만족 경영 예고",
+          "gist": "한국도로공사 사장이 휴게소 운영에서 퇴직자 모임 참여를 제한하고 직접 계약 방식으로 전환해 임대료와 서비스 수준을 개선하겠다고 밝혔다. 추석 연",
+          "source": "한겨레",
+          "link": "https://www.hani.co.kr/arti/economy/economy_general/1279157.html"
+        },
+        {
+          "date": "2026-09-23",
+          "title": "현대차그룹, 휴머노이드 로봇 생산 라인 투입 준비 본격화",
+          "gist": "보스턴다이내믹스가 미국 조지아 메타플랜트에 로봇 학습 센터를 열고 휴머노이드 아틀라스의 제조 작업 훈련을 시작했다. 2030년 부품 조립까지 역",
+          "source": "경향신문",
+          "link": "https://www.khan.co.kr/article/202609222203025/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news"
+        },
+        {
+          "date": "2026-09-23",
+          "title": "해외 카드 결제 취소 환차손 자동 보상 체계 개선 추진",
+          "gist": "금융감독원이 해외 카드 결제 취소 시 환율 하락으로 생기는 환차손을 자동 보상하도록 시스템을 개선한다. 원거래와 취소거래 매칭 고도화와 담당자 ",
+          "source": "경향신문",
+          "link": "https://www.khan.co.kr/article/202609222203015/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news"
+        },
+        {
+          "date": "2026-09-23",
+          "title": "메가특구 사회적 대화 본격화…주 1∼2회 실무협의체 개최",
+          "gist": "(서울=연합뉴스) 옥성구 기자 = 노사정이 메가특구특별법 내 노동 특례 논의를 위한 '원 포인트 사회적 대화' 첫 실무협의체를 열어 운영 일정 ",
+          "source": "연합뉴스",
+          "link": "https://www.yna.co.kr/view/AKR20260922191700530"
+        },
+        {
+          "date": "2026-09-23",
+          "title": "회생 절차 중인 제이알글로벌리츠, 감사 의견 거절로 상장폐지 요건 발생",
+          "gist": "회생절차를 진행 중인 제이알글로벌리츠에 대해 감사의견 거절이 나오면서 상장폐지 사유가 발생했다.",
+          "source": "연합뉴스",
+          "link": "https://www.yna.co.kr/view/AKR20260922188400008"
+        },
+        {
+          "date": "2026-09-23",
+          "title": "코스닥 셀리드, 제3자 배정 유상증자로 운영자금 확보 결정",
+          "gist": "셀리드가 운영자금 마련을 위해 약 30억원 규모 제3자배정 유상증자를 결정했다고 22일 공시했다. 신주 133만3332주를 주당 2250원에 발",
+          "source": "아시아경제",
+          "link": "https://view.asiae.co.kr/article/2026092218522728954"
+        },
+        {
+          "date": "2026-09-23",
+          "title": "SKC, 유리기판 자회사 앱솔릭스 유상증자에 921억 추가 출자",
+          "gist": "SKC가 차세대 반도체 패키징용 글라스 기판 사업 추진을 위해 자회사 앱솔릭스 유상증자에 약 921억원을 추가 청약한다. 총 출자 규모는 약 3",
+          "source": "아시아경제",
+          "link": "https://view.asiae.co.kr/article/2026092217304636507"
+        },
+        {
+          "date": "2026-09-23",
+          "title": "CJ 증류주 자리, 뉴욕 시장 진출",
+          "gist": "CJ가 만든 증류주 자리 브랜드가 뉴욕에 진출하며 현지 시장에 안착했다.",
+          "source": "비즈워치",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5WNWhKRGdNTS1XMTN0R2RjY0NJUWF0R2RiX1BGVjVhb1JWRi0xRTlJNlJreDQxa1IySGFIX0hIS3gxaldXdnk2UjF2WFphX21SSV9zN0NDaUNKcVd5TjlBanRiRTlGUlZNYW53VQ?oc=5"
+        },
+        {
+          "date": "2026-09-23",
+          "title": "파라마운트, 워너브라더스 인수 승인에 이르는 협상 전말",
+          "gist": "미디어 기업가 데이비드 엘리슨이 추진한 1천110억 달러 규모의 인수합병을 막으려던 주 정부 연합과의 합의 과정이 조명됐다.",
+          "source": "New York Times",
+          "link": "https://www.nytimes.com/2026/09/22/business/paramount-warner-bros-ellison-bonta.html"
+        },
+        {
+          "date": "2026-09-23",
+          "title": "미중 정상회담에서 인공지능 리스크와 경쟁 논의 전망은 제한적",
+          "gist": "미국과 중국 정상이 이번 주 회담에서 인공지능 위험과 경쟁 문제를 다룰 예정이다. 합의점이 부족해 기대치는 낮다.",
+          "source": "New York Times",
+          "link": "https://www.nytimes.com/2026/09/22/business/economy/us-china-ai-competition.html"
+        },
+        {
+          "date": "2026-09-23",
+          "title": "트럼프 행정부, 오바마케어 시장 가입자 75만명 퇴출 발표",
+          "gist": "트럼프 행정부가 사기 주장을 이유로 오바마케어 시장에서 약 75만명을 퇴출한다고 밝혔다. JD 밴스 부통령은 이 조치가 정부에 22억 달러를 절",
+          "source": "New York Times",
+          "link": "https://www.nytimes.com/2026/09/22/health/aca-obamacare-vance-fraud.html"
+        },
+        {
+          "date": "2026-09-23",
+          "title": "EU, 러시아 올리가르히 2명 제재 해제하고 제재 연장 합의",
+          "gist": "EU가 미하일 프리드만과 알리셔 우스마노프에 대한 제재를 해제하기로 했다. 제재 유지 기간을 3년 연장하는 조건으로 명단이 조정된다.",
+          "source": "Financial Times",
+          "link": "https://www.ft.com/content/760091dd-20be-4152-aa0d-561475a99ee8?syn-25a6b1a6=1"
+        },
+        {
+          "date": "2026-09-23",
+          "title": "도어대시가 뉴욕 배달원 임금 체불 인정하고 1억3천만 달러 합의",
+          "gist": "도어대시가 뉴욕시 당국과 1억3천150만 달러 합의에 합의했다. 수천 명의 대시어가 적정하게 또는 제때 임금을 받지 못했다고 인정했다. 대기 시",
+          "source": "BBC News",
+          "link": "https://www.bbc.co.uk/news/articles/cjr4v72y6p4eo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "date": "2026-09-23",
+          "title": "이네오스 창업자, 영국 헐 화학공장 가동 중단…가스 가격 부담 호소",
+          "gist": "이네오스 소유주 짐 래트클리프가 헐 소재 화학공장 3곳을 mothball한다고 밝혔다. 영국 가스 가격이 비싸 글로벌 경쟁이 어렵다는 이유다. ",
+          "source": "The Guardian",
+          "link": "https://www.theguardian.com/business/2026/sep/22/jim-ratcliffe-halts-production-hull-chemical-plants-gas-prices-ineos-uk"
+        },
+        {
+          "date": "2026-09-23",
+          "title": "이네오스 창업자, 영국 주요 공장 가동 중단…고가 가스 탓",
+          "gist": "억만장자 짐 래트클리프가 이끄는 이네오스가 영국 헐의 3개 공장에서 생산을 일시 중단한다. 회사는 영국 가스 가격이 미국 대비 12배, 중국 석",
+          "source": "BBC News",
+          "link": "https://www.bbc.co.uk/news/articles/cw305ynd69n6o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "date": "2026-09-23",
+          "title": "유럽 제약사들 투자 유치 경쟁에서 미국·중국에 밀리고 있다며 정부에 대책 촉구",
+          "gist": "유럽 주요 제약사 9곳 의장단이 각국 지도부에 서한을 보내 신약 개발과 투자 유치에서 미국과 중국에 뒤처지고 있다며 대응을 요구했다.",
+          "source": "The Guardian",
+          "link": "https://www.theguardian.com/business/2026/sep/22/european-drugmakers-losing-ground-us-chinese-rivals"
+        },
+        {
+          "date": "2026-09-23",
+          "title": "영국 8월 차입액 급증해 예산 전 재정 긴장 고조",
+          "gist": "영국 정부가 8월에 예상보다 많은 183억 파운드를 차입하며 재정 적자가 확대됐다. 국채 시장 불안 속 10월 예산을 앞둔 헤일리 재무장관이 세",
+          "source": "The Guardian",
+          "link": "https://www.theguardian.com/business/2026/sep/22/uk-government-borrowing-john-healey-budget-bond-markets"
+        },
+        {
+          "date": "2026-09-23",
+          "title": "EU 산업 지원안 우려 표명한 버넘, 영국 피해 주장",
+          "gist": "앤디 버넘이 EU의 제조업 보호안인 산업 가속화법이 영국에 타격을 줄 수 있다고 경고했다. 중국 경쟁 견제를 위한 공공계약·보조금 우대안이 영국",
+          "source": "BBC News",
+          "link": "https://www.bbc.co.uk/news/articles/cv2dwylkl7weo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "date": "2026-09-23",
+          "title": "웨스트엔드 케인스 연극과 영국 재정정책의 현재적 의미",
+          "gist": "제임스 그레이엄의 신작이 케인스를 조명하며, 첫 예산을 앞둔 재무장관이 직면한 성장과 개입 논쟁을 환기한다.",
+          "source": "The Guardian",
+          "link": "https://www.theguardian.com/commentisfree/2026/sep/22/the-guardian-view-on-keynes-in-the-west-end-james-grahams-latest-play-captures-the-zeitgeist"
+        },
+        {
+          "date": "2026-09-23",
+          "title": "미국, 호르무즈 우회 에너지 인프라 구축 위해 아랍 동맹과 100억 달러 기금 추진",
+          "gist": "트럼프 행정부가 아랍 동맹국과 함께 중동 전역에 새 에너지 인프라를 구축하기 위한 100억 달러 규모 기금을 논의 중이다. 호르무즈 해협 우회가",
+          "source": "Financial Times",
+          "link": "https://www.ft.com/content/99ba134a-6252-45f3-b312-07b8752a5a98?syn-25a6b1a6=1"
+        },
+        {
+          "date": "2026-09-23",
+          "title": "자유민주당 대표, EU 단일시장 복귀 시 근로자 대상 감세안 제시",
+          "gist": "자유민주당 에드 데이비 대표가 당 대회 연설에서 EU 단일시장과 관세동맹 복귀를 전제로 근로자 세 부담을 줄이겠다고 밝혔다. 개인 비과세 한도를",
+          "source": "BBC News",
+          "link": "https://www.bbc.co.uk/news/articles/cj62e1wrpx73o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "date": "2026-09-23",
+          "title": "사우디, 홍해 연결 동서 파이프라인 재개 시사",
+          "gist": "사우디아라비아가 홍해로 원유를 수송하는 동서 파이프라인 재개를 시사했다. 해당 노선은 드론 공격 이후 2주간 폐쇄돼 있었다.",
+          "source": "Financial Times",
+          "link": "https://www.ft.com/content/5b4f8738-3b93-40c8-88d6-08c8ea684e83?syn-25a6b1a6=1"
+        },
+        {
+          "date": "2026-09-23",
+          "title": "닉 클레그, 데이터센터 스타트업 Nscale 상장 시 수천만 파운드 차익 기대",
+          "gist": "전 영국 부총리 닉 클레그가 데이터센터 스타트업 Nscale의 미국 상장 시 약 3000만 파운드의 차익을 얻을 수 있다. Nscale은 최대 ",
+          "source": "The Guardian",
+          "link": "https://www.theguardian.com/business/2026/sep/22/nick-clegg-30m-windfall-datacentre-flotation-nscale"
+        },
+        {
+          "date": "2026-09-23",
+          "title": "스페인 산불 피해 농가, 기후 변화가 경제와 생계에 미치는 영향 고백",
+          "gist": "마드리드 서부 그레도스 산맥 목장에서 7월 말 대형 산불로 가축과 목초지를 잃은 농가가 기후 위기의 현실을 전했다. 스페인 경제 전반에 영향을 ",
+          "source": "BBC News",
+          "link": "https://www.bbc.co.uk/news/articles/cwg59g3vz564o?at_medium=RSS&at_campaign=rss"
         }
       ],
       "stock_picks": [
@@ -11175,11 +11687,65 @@
           "name": "Apple",
           "reason": "월간 기준 9.67% 상승하며 완만한 성장세를 보이고 있습니다. 거래량 비율은 0.48로 낮은 수준이나, 전반적인 가격 추세는 우상향하는 경향을 보입니다.",
           "price_at_pick": 339.25
+        },
+        {
+          "date": "2026-09-23",
+          "market": "overseas",
+          "horizon": "daily",
+          "symbol": "HD",
+          "name": "Home Depot",
+          "reason": "Home Depot는 일간 +2.32%로 상승했으나 거래량 비율 0.64로 평균 대비 부진해 상승의 지속력은 제한적일 수 있다.",
+          "price_at_pick": 304.11
+        },
+        {
+          "date": "2026-09-23",
+          "market": "overseas",
+          "horizon": "daily",
+          "symbol": "WMT",
+          "name": "Walmart",
+          "reason": "Walmart는 일간 +2.04% 상승했지만 거래량 비율 0.38로 매우 낮아 관망세가 이어지는 가운데 변동성이 제한될 수 있다.",
+          "price_at_pick": 109.63
+        },
+        {
+          "date": "2026-09-23",
+          "market": "overseas",
+          "horizon": "weekly",
+          "symbol": "META",
+          "name": "Meta Platforms",
+          "reason": "Meta Platforms는 월간 +32.47%로 강한 상승 추세를 보였고 거래량 비율 0.89로 평균 수준을 유지해 단기 조정 압력에도 관심이 유지될 수 있다.",
+          "price_at_pick": 739.93
+        },
+        {
+          "date": "2026-09-23",
+          "market": "overseas",
+          "horizon": "weekly",
+          "symbol": "NVDA",
+          "name": "NVIDIA",
+          "reason": "NVIDIA는 월간 +10.1% 상승했으나 거래량 비율 0.49로 낮아 상승세가 거래량 뒷받침 없이 진행된 측면이 있어 추세 확인이 필요하다.",
+          "price_at_pick": 229.27
+        },
+        {
+          "date": "2026-09-23",
+          "market": "overseas",
+          "horizon": "monthly",
+          "symbol": "META",
+          "name": "Meta Platforms",
+          "reason": "Meta Platforms는 월간 +32.47%로 강한 상승 추세를 보였고 거래량 비율 0.89로 평균 수준을 유지해 단기 조정 압력에도 관심이 유지될 수 있다.",
+          "price_at_pick": 739.93
+        },
+        {
+          "date": "2026-09-23",
+          "market": "overseas",
+          "horizon": "monthly",
+          "symbol": "NVDA",
+          "name": "NVIDIA",
+          "reason": "NVIDIA는 월간 +10.1% 상승했으나 거래량 비율 0.49로 낮아 상승세가 거래량 뒷받침 없이 진행된 측면이 있어 추세 확인이 필요하다.",
+          "price_at_pick": 229.27
         }
       ]
     },
     "society": {
-      "article_count": 402,
+      "article_count": 426,
       "headlines": [
         {
           "date": "2026-09-05",
@@ -13994,11 +14560,179 @@
           "gist": "66세 하야트는 10년 넘게 만성 체취인 브롬히드로시스를 겪으며 외식이나 대중교통 이용을 피해왔다. 위생 문제가 아닌 세균 불균형 등 건강 원인",
           "source": "The Guardian",
           "link": "https://www.theguardian.com/society/2026/sep/21/agony-of-life-with-chronic-body-odour-tried-every-deodorant"
+        },
+        {
+          "date": "2026-09-23",
+          "title": "유시민, 이재명 대통령 검찰개혁 발언에 국민 기만 비판",
+          "gist": "유시민 전 이사장이 이재명 대통령의 검찰개혁 관련 기자회견을 두고 공약과 다르다며 국민을 속였다고 비판했다. 진영 통합 메시지에 대해서도 수습이",
+          "source": "프레시안",
+          "link": "https://www.pressian.com/pages/articles/2026092217130336119&ref=rss"
+        },
+        {
+          "date": "2026-09-23",
+          "title": "자살 사망자 감소에도 OECD 1위 유지, 10대 증가",
+          "gist": "지난해 고의적 자해 사망자는 1만4144명으로 전년 대비 728명 감소해 4.9% 줄었다. 자살 사망률은 인구 10만 명당 27.8명으로 4.7",
+          "source": "동아일보",
+          "link": "https://www.donga.com/news/Economy/article/all/20260922/134722267/2"
+        },
+        {
+          "date": "2026-09-23",
+          "title": "대법원장, 대법관 후보자 재제청 요청 거부하며 대통령과 충돌",
+          "gist": "조희대 대법원장이 이재명 대통령의 대법관 후보자 재제청 요청에 헌법적 근거가 없다며 응할 수 없다고 밝혔다. 청와대는 임명권 무력화라며 반발했고",
+          "source": "한겨레",
+          "link": "https://www.hani.co.kr/arti/society/society_general/1279155.html"
+        },
+        {
+          "date": "2026-09-23",
+          "title": "대법원장, 청와대 대법관 재제청 요구 공식 거부하며 갈등 격화",
+          "gist": "조희대 대법원장이 청와대가 손봉기 부장판사 재제청을 요구한 지 25일 만에 응할 수 없다고 밝혔다. 청와대는 헌법 위반이라며 반발했고, 대법관 ",
+          "source": "경향신문",
+          "link": "https://www.khan.co.kr/article/202609222115015/?utm_source=khan_rss&utm_medium=rss&utm_campaign=society_news"
+        },
+        {
+          "date": "2026-09-23",
+          "title": "대법관 제청 갈등으로 후임 인선이 200일 넘게 지연되고 있다",
+          "gist": "이재명 대통령의 재제청 요구를 조희대 대법원장이 22일 공개 거부하면서 대법관 인선 갈등이 장기화했다. 노태악 전 대법관 후임 자리는 3월 퇴임",
+          "source": "한겨레",
+          "link": "https://www.hani.co.kr/arti/society/society_general/1279151.html"
+        },
+        {
+          "date": "2026-09-23",
+          "title": "문 전 대통령 뇌물 혐의 재판, 국민참여재판 앞두고 증인 축소",
+          "gist": "문재인 전 대통령 뇌물 혐의 사건 재판부가 국민참여재판을 위해 검찰이 신청한 증인을 대폭 줄이고 공소장 수정을 요구했다. 문 전 대통령은 출석하",
+          "source": "오마이뉴스",
+          "link": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003269701"
+        },
+        {
+          "date": "2026-09-23",
+          "title": "이소영 중소벤처기업부 장관과 이정현 대검 차장검사 임명안이 재가됐다",
+          "gist": "이재명 대통령이 이소영 중소벤처기업부 장관과 이정현 대검찰청 차장검사 임명안을 22일 재가했다. 국회 산업통상자원중소벤처기업위원회는 이날 이 장",
+          "source": "노컷뉴스",
+          "link": "https://www.nocutnews.co.kr/news/6582398"
+        },
+        {
+          "date": "2026-09-23",
+          "title": "지하철 2호선 이대역 화재 후 무정차 운행 종료하고 정상화",
+          "gist": "서울 지하철 2호선 이대역 UPS실 배터리 화재로 무정차 통과가 시작됐다가 진화 후 종료됐고, 스크린도어 오작동으로 재개됐다가 밤 10시 15분",
+          "source": "노컷뉴스",
+          "link": "https://www.nocutnews.co.kr/news/6582393"
+        },
+        {
+          "date": "2026-09-23",
+          "title": "안동농협, 고령 취약 농가 주거환경 개선과 추석 나눔 봉사",
+          "gist": "안동농협이 NH농촌현장봉사단과 함께 고령·취약 농가의 노후 주거를 개선하고 추석을 앞두고 생필품을 전달했다. 농업인행복센터 접수 대상을 실사해 ",
+          "source": "프레시안",
+          "link": "https://www.pressian.com/pages/articles/2026092217525084344&ref=rss"
+        },
+        {
+          "date": "2026-09-23",
+          "title": "고민정 의원, 여권 통합을 강조하며 대통령 외로움 언급",
+          "gist": "더불어민주당 고민정 의원이 이재명 대통령이 외롭지 않게 어깨를 내어줘야 한다고 밝혔다. 고 의원은 이 대통령과 문재인 전 대통령이 추석 안부를 ",
+          "source": "프레시안",
+          "link": "https://www.pressian.com/pages/articles/2026092221343257564&ref=rss"
+        },
+        {
+          "date": "2026-09-23",
+          "title": "ESS 실시간 원격 감시로 열폭주 예방 효과 확인",
+          "gist": "정부가 2024년부터 ESS 충전·방전 데이터를 의무 전송해 전기안전공사가 24시간 모니터링 중이다. 셀 온도 등 75가지 데이터를 분 단위로 ",
+          "source": "SBS 뉴스",
+          "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008766535"
+        },
+        {
+          "date": "2026-09-23",
+          "title": "정몽규 전 축구협회장, 홍명보 감독 선임 의혹으로 검찰에 넘겨졌다",
+          "gist": "경찰이 정몽규 전 대한축구협회장을 위계에 의한 업무방해 혐의로 검찰에 불구속 송치했다. 전력강화위원회 심의 자료에 허위 내용이 담겨 이사회를 속",
+          "source": "SBS 뉴스",
+          "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008766530"
+        },
+        {
+          "date": "2026-09-23",
+          "title": "도산대로가 강남페스티벌 기간 차 없는 거리로 바뀐다",
+          "gist": "서울 강남 도산대로가 10월 3일부터 5일까지 열리는 강남페스티벌 기간 자동차 대신 사람과 공연, 패션, 음식으로 채워진다. 올해 15회째 축제",
+          "source": "동아일보",
+          "link": "https://www.donga.com/news/Economy/article/all/20260922/134720830/2"
+        },
+        {
+          "date": "2026-09-23",
+          "title": "외국인 마약 사범 증가와 동남아 중심 유통 조직 적발",
+          "gist": "국내 체류 외국인 증가에 따라 마약 사범이 꾸준히 늘고 있으며 최근 동남아시아 외국인을 중심으로 한 마약 유통 조직이 적발돼 대책 마련 필요성이",
+          "source": "연합뉴스TV",
+          "link": "https://www.yonhapnewstv.co.kr/news/MYH20260922231445JI2"
+        },
+        {
+          "date": "2026-09-23",
+          "title": "망상 주장 70대, 집주인에게 흉기 휘두르고 방화 시도",
+          "gist": "‘나를 해치려 한다’는 망상에 사로잡힌 70대가 집주인 모자에 흉기를 휘두르고 방화를 시도한 사건이 보도됐다. 연합뉴스는 이 외에도 다양한 사건",
+          "source": "연합뉴스",
+          "link": "https://www.yna.co.kr/view/AKR20260922197600063"
+        },
+        {
+          "date": "2026-09-23",
+          "title": "지하철 2호선 이대역 화재로 무정차 운행 후 정상화",
+          "gist": "서울 지하철 2호선 이대역 기계실 화재와 스크린도어 오작동으로 22일 저녁 양방향 열차가 무정차 통과했다. 오후 8시 10분경 연기 발생 후 약",
+          "source": "경향신문",
+          "link": "https://www.khan.co.kr/article/202609222239001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=society_news"
+        },
+        {
+          "date": "2026-09-23",
+          "title": "지하철 2호선 이대역 무정차 통과가 끝나고 운행이 정상화됐다",
+          "gist": "서울 지하철 2호선 이대역에서 화재와 승강장 안전문 오작동으로 이어진 무정차 통과 조치가 약 2시간 만에 종료됐다. 서울교통공사는 22일 오후 ",
+          "source": "연합뉴스TV",
+          "link": "https://www.yonhapnewstv.co.kr/news/AKR20260922223635Ent"
+        },
+        {
+          "date": "2026-09-23",
+          "title": "이대역 기계실 화재로 인한 2호선 무정차 통과가 종료돼 정상 운행이 재개됐다",
+          "gist": "22일 저녁 서울 지하철 2호선 이대역 기계실 화재로 열차가 무정차 통과했다가 승강장 안전문 오작동까지 발생해 운행이 중단됐다. 서울교통공사는 ",
+          "source": "연합뉴스",
+          "link": "https://www.yna.co.kr/view/AKR20260922192952004"
+        },
+        {
+          "date": "2026-09-23",
+          "title": "입원 중인 정청래 전 대표에게 이재명 대통령이 전화로 쾌유를 빌었다",
+          "gist": "미국 뉴욕 순방 중인 이재명 대통령이 입원한 정청래 전 더불어민주당 대표에게 전화를 걸어 안부를 묻고 쾌유를 기원했다. 정 전 대표는 16일 오",
+          "source": "오마이뉴스",
+          "link": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003269738"
+        },
+        {
+          "date": "2026-09-23",
+          "title": "부유 지역에서 ADHD·자폐 청년의 PIP 청구 증가가 가장 빠르다",
+          "gist": "팬데믹 이후 영국에서 ADHD와 자폐로 개인 독립 지원금 PIP를 청구하는 청년이 늘고 있다. 특히 워킹엄·워릭·햄프셔·서리 등 부유 지역에서 ",
+          "source": "The Guardian",
+          "link": "https://www.theguardian.com/society/2026/sep/22/england-affluent-areas-young-people-adhd-autism-pip-claims"
+        },
+        {
+          "date": "2026-09-23",
+          "title": "마사 규칙, 잉글랜드 전역 응급실로 확대된다",
+          "gist": "환자·가족·의료진이 치료 재검토를 요청할 수 있는 마사 규칙이 잉글랜드 모든 응급실로 확대된다. 2021년 패혈증으로 사망한 13세 마사 밀스 ",
+          "source": "The Guardian",
+          "link": "https://www.theguardian.com/society/2026/sep/22/marthas-rule-expanded-nhs-england"
+        },
+        {
+          "date": "2026-09-23",
+          "title": "온라인 성상해 피해 여성에 대한 경찰과 소셜 플랫폼의 무관심 지적",
+          "gist": "사적인 메시지를 해킹당해 친밀한 사진이 유포된 제인*은 경찰 도움을 기대했으나 수사 대신 인터넷 안전 안내문을 받고 기술사에 직접 요청하라는 답",
+          "source": "The Guardian",
+          "link": "https://www.theguardian.com/society/2026/sep/22/social-platforms-and-police-are-failing-women-abused-online-report-finds"
+        },
+        {
+          "date": "2026-09-23",
+          "title": "영국 교도소 과밀화와 조직범죄 문제에 대한 교정개혁단체 대표의 진단",
+          "gist": "Prison Reform Trust 대표 피아 시나는 보수 정부가 과밀 위기를 인정한 뒤 조기 석방과 Operation Safeguard로 경찰",
+          "source": "The Guardian",
+          "link": "https://www.theguardian.com/society/2026/sep/22/prisons-uk-organised-crime-good-lads-respectful-pia-sinha"
+        },
+        {
+          "date": "2026-09-23",
+          "title": "해외 가정폭력 피해 영국 엄마의 국제 아동 납치 혐의 구제 가능성",
+          "gist": "해외에서 가정폭력으로부터 도망쳐 영국으로 돌아온 뒤 자녀를 데리고 온 엄마들이 헤이그 협약에 따라 납치 혐의로 고소되는 문제를 정부가 검토하기로",
+          "source": "The Guardian",
+          "link": "https://www.theguardian.com/society/2026/sep/22/uk-mothers-domestic-abuse-child-abduction"
         }
       ]
     },
     "life": {
-      "article_count": 449,
+      "article_count": 471,
       "headlines": [
         {
           "date": "2026-09-05",
@@ -17142,11 +17876,165 @@
           "gist": "66세 하얏은 10년 넘게 만성 체취인 브롬히드로시스와 함께 살아왔다. 외식 시 멀리 앉고 영화관이나 비행기 탑승을 피하는 등 타인과의 근접을 ",
           "source": "The Guardian",
           "link": "https://www.theguardian.com/society/2026/sep/21/agony-of-life-with-chronic-body-odour-tried-every-deodorant"
+        },
+        {
+          "date": "2026-09-23",
+          "title": "정부의 임신중지 약물 도입 계획에 산부인과계 안전 기준 마련 요구",
+          "gist": "정부가 내년 1분기 임신중지 약물 국내 도입을 공식화하자 산부인과계가 반발했다. 자궁외임신 파열, 과다출혈 등 고위험 상황을 고려해 표준 진료지",
+          "source": "청년의사",
+          "link": "http://www.docdocdoc.co.kr/news/articleView.html?idxno=3043029"
+        },
+        {
+          "date": "2026-09-23",
+          "title": "벤조피렌 초과 들기름과 농약 기준 초과 콩 식약처 회수 조치",
+          "gist": "식약처가 발암물질 벤조피렌이 기준치 5배 검출된 상주이장님농장 들기름 300mL 제품과 농약 피페로닐부톡사이드가 기준치 56배 검출된 웰팜 냉동",
+          "source": "연합뉴스",
+          "link": "https://www.yna.co.kr/view/AKR20260922175100017"
+        },
+        {
+          "date": "2026-09-23",
+          "title": "2050년 서울 청년 남성 9명 중 8명 이상이 근시 될 것으로 예측돼 소아기 관리 강조",
+          "gist": "2050년 서울 19세 남성의 근시 유병률이 90.9%에 이를 것으로 전망됐다. 라식·라섹으로 시력 교정해도 안축장은 유지돼 망막·녹내장 합병증",
+          "source": "동아일보",
+          "link": "https://www.donga.com/news/It/article/all/20260922/134719847/2"
+        },
+        {
+          "date": "2026-09-23",
+          "title": "인하대병원 뉴스위크 세계 최고 전문병원 순위 발표",
+          "gist": "인하대병원이 뉴스위크 2027 세계 최고 전문병원 평가에서 호흡기와 소아과가 국내 5위에 올랐다. 호흡기는 세계 27위, 소아과는 세계 92위다",
+          "source": "경향신문",
+          "link": "https://www.khan.co.kr/article/202609221509001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=life_news"
+        },
+        {
+          "date": "2026-09-23",
+          "title": "스마트폰 앱 기반 디지털 치료가 만성 무릎 통증 환자의 통증과 기능 개선에 효과",
+          "gist": "분당차병원 연구팀이 슬개대퇴 통증 환자 216명을 대상으로 스마트폰 앱을 활용한 디지털 치료를 평가했다. 운동치료와 인지행동치료를 결합한 8주 ",
+          "source": "경향신문",
+          "link": "https://www.khan.co.kr/article/202609221400021/?utm_source=khan_rss&utm_medium=rss&utm_campaign=life_news"
+        },
+        {
+          "date": "2026-09-23",
+          "title": "당뇨병 진단 시 중증도와 악화 속도가 빠를수록 췌장암 위험 증가",
+          "gist": "세브란스병원 연구팀이 2005~2019년 신규 제2형 당뇨병 환자 11만6064명과 대조군을 최대 15년간 추적했다. 진단 당시 인슐린 주사군이",
+          "source": "경향신문",
+          "link": "https://www.khan.co.kr/article/202609221332001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=life_news"
+        },
+        {
+          "date": "2026-09-23",
+          "title": "한림대 강남성심병원 40대 대상 건강검진 무료 강좌 개최",
+          "gist": "한림대 강남성심병원이 23일 오후 3시 본관 3동 4층 미카엘홀에서 40대 이후 건강검진과 암 검진, 만성질환 통합 관리 전략을 주제로 무료 건",
+          "source": "청년의사",
+          "link": "http://www.docdocdoc.co.kr/news/articleView.html?idxno=3043023"
+        },
+        {
+          "date": "2026-09-23",
+          "title": "의협 응급의료법 개정안 반대 입장",
+          "gist": "대한의사협회가 응급환자 미수용 문제를 막기 위한 응급의료법 개정안에 대해 현장 여건 미반영을 이유로 반대 입장을 밝혔다. 이송 전 수용 능력 확",
+          "source": "청년의사",
+          "link": "http://www.docdocdoc.co.kr/news/articleView.html?idxno=3043031"
+        },
+        {
+          "date": "2026-09-23",
+          "title": "길리어드코리아 창립 15주년 맞아 CAR-T 치료제 국내 진출 시사",
+          "gist": "길리어드사이언스코리아가 창립 15주년 기자간담회에서 내년도 CAR-T 치료 분야 진출 계획을 밝혔다. 항암제와 염증 분야 신약 출시를 통해 국내",
+          "source": "청년의사",
+          "link": "http://www.docdocdoc.co.kr/news/articleView.html?idxno=3043003"
+        },
+        {
+          "date": "2026-09-23",
+          "title": "오산시 양산동 소나무재선충병 발생으로 반출 금지구역 지정",
+          "gist": "경기도가 오산시 양산동 일대를 소나무류 반출 금지구역으로 지정하고 이동을 통제한다. 16일 잣나무에서 소나무재선충병이 처음 확인됐고 반경 2km",
+          "source": "연합뉴스",
+          "link": "https://www.yna.co.kr/view/AKR20260922174600060"
+        },
+        {
+          "date": "2026-09-23",
+          "title": "경남 8월 호우 피해 복구 재난특교세 지원",
+          "gist": "행정안전부가 8월 호우 피해 복구를 위해 경남에 재난특별교부세 181억원을 지원한다.",
+          "source": "농민신문",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8yUlFFcVpUeHhqanlSYlJiYkRaRU9qWEIwcHVNLWx5ZFJqVV9wSVlrMXFhVGdPOEk0LU1PZDBFYzl1MVZXZ1dxRkhoWmFTUW5GeVRNTWFrQjJpZw?oc=5"
+        },
+        {
+          "date": "2026-09-23",
+          "title": "일본 후생노동성 코로나19 백신 생산망 유지 위해 법 개정 검토",
+          "gist": "일본 정부가 감염병 대비를 위해 코로나19 당시 구축한 백신 국내 생산망을 유지하기로 했다. 후생노동성은 감염증법 개정을 검토하며 내년도 예산에",
+          "source": "동아일보",
+          "link": "https://www.donga.com/news/Inter/article/all/20260922/134719986/1"
+        },
+        {
+          "date": "2026-09-23",
+          "title": "대구농협 추석 전 농산물 나눔 행사로 농심천심 실천",
+          "gist": "대구농협이 추석을 앞두고 농산물 나눔 활동을 진행했다. 농심천심 실천 차원에서 이뤄진 행사다.",
+          "source": "농민신문",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE12dlk0TXNWVkZfRHM4UXdydF8xVktmUWtGTXd0ZVBsZWxpZnoxYTVLQ1M4MWh6SktYXzRpNnhTSjM5cExmTmJsdEhzTjk2ZkRTTzEyR1dmVTU3QQ?oc=5"
+        },
+        {
+          "date": "2026-09-23",
+          "title": "추석 맞아 가락·양곡시장 하역 노조원에게 격려품 전달",
+          "gist": "가락·양곡시장 하역 노조원에게 추석 격려품을 전달했다.",
+          "source": "농민신문",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1HYUxFZE9reGxSY1g5ME5YNWtIOEEzYll3a1lEaVg1LXRrY2VjTG9SLU40ZlZaTGFxdXNGWEx1Q2VNa29pNEJNMnpSLUlmMjNlYXNsc0VoRnR1UQ?oc=5"
+        },
+        {
+          "date": "2026-09-23",
+          "title": "한국인 특발성 확장성 심근병증과 연관된 유전자 변이 규명",
+          "gist": "국내 연구진이 한국인 특발성 확장성 심근병증 환자의 유전 정보와 임상 경과를 분석해 심장이식·사망, 부정맥 및 심기능 회복과 연관된 유전자 변이",
+          "source": "동아일보",
+          "link": "https://www.donga.com/news/Society/article/all/20260922/134719053/1"
+        },
+        {
+          "date": "2026-09-23",
+          "title": "가디언 소비자 옹호자가 독자 질문을 온라인에서 받는 시간 안내",
+          "gist": "가디언 소비자 칼럼니스트 안나 팀스가 독자들의 소비자 문제를 매주 다룬다. 오늘 15시 BST 온라인에서 독자 질문을 받으며, 그동안 경험한 기",
+          "source": "The Guardian",
+          "link": "https://www.theguardian.com/money/live/2026/sep/22/whats-the-worst-company-youve-ever-dealt-with-ask-our-consumer-champion-anything"
+        },
+        {
+          "date": "2026-09-23",
+          "title": "은퇴한 올림픽 다이빙 챔피언 톰 데일리의 쇼핑과 취미 습관 소개",
+          "gist": "올림픽 금메달리스트 톰 데일리가 쇼핑 루틴과 취미를 소개한다. 뜨개질 기계에 열광하며 LK150을 사용해 스웨터를 만든다. LA에서는 트레이더 ",
+          "source": "The Guardian",
+          "link": "https://www.theguardian.com/thefilter/2026/sep/22/how-i-shop-with-tom-daley-i-am-obsessed-with-my-knitting-machine"
+        },
+        {
+          "date": "2026-09-23",
+          "title": "하이브리드 피트니스 대회 중 사고로 촉발된 과도한 운동 문화 논란",
+          "gist": "호주 하이라크스 참가자 조안나 비에트르지크가 경기 중 배변 사고가 났음에도 완주해 우승했다. ‘go hard or go home’이라는 당당한 ",
+          "source": "The Guardian",
+          "link": "https://www.theguardian.com/lifeandstyle/2026/sep/22/hyrox-go-hard-or-go-home-attitude-exercise-joanna-wietrzyk"
+        },
+        {
+          "date": "2026-09-23",
+          "title": "잭프ruit 카레가 밍밍해지는 이유와 풍미를 채우는 방법",
+          "gist": "잭프ruit 카레가 맛이 없다는 독자 질문에 셰프들이 답했다. 잭프ruit은 흡수력이 강한 빈 캔버스라 향신료와 시간을 충분히 줘야 한다. 양파",
+          "source": "The Guardian",
+          "link": "https://www.theguardian.com/food/2026/sep/22/how-to-make-jackfruit-curry-taste-of-something-kitchen-aide"
+        },
+        {
+          "date": "2026-09-23",
+          "title": "밴쿠버 하숙집에서 겪은 1년간 쥐 떼와의 공존 기록",
+          "gist": "영국 출신 작가가 밴쿠버 9인 하숙집에서 겪은 쥐 침입을 회고했다. 겨울 2023년부터 천장과 쓰레기통에서 움직임이 포착됐고, 주방과 식료품이 ",
+          "source": "The Guardian",
+          "link": "https://www.theguardian.com/lifeandstyle/2026/sep/22/the-pest-ill-never-forget-awoke-sound-bedroom-bin-rustling"
+        },
+        {
+          "date": "2026-09-23",
+          "title": "대학 입학을 보낸 엄마의 복잡한 기쁨과 아쉬움",
+          "gist": "조이 윌리엄스가 아들을 대학에 데려다준 주말을 회상하며 혼란스러운 감정을 전했다. 아이가 독립을 원할 때 부모는 정리, 만남, 식사 등 더 오래",
+          "source": "The Guardian",
+          "link": "https://www.theguardian.com/commentisfree/2026/sep/22/son-has-left-home-i-feel-full-of-complicated-joy"
+        },
+        {
+          "date": "2026-09-23",
+          "title": "전동 칫솔이 거대 시장으로 성장한 과정과 다이스온의 최신 모델",
+          "gist": "1969년 Which?가 크리스마스 선물로 소개한 전동 칫솔은 60년 만에 속도 조절, 브러싱 추적 센서, 잇몸 마사지 등 기능을 갖춘 고가 기",
+          "source": "The Guardian",
+          "link": "https://www.theguardian.com/society/2026/sep/22/the-rise-of-big-toothbrush"
         }
       ]
     },
     "culture": {
-      "article_count": 457,
+      "article_count": 485,
       "headlines": [
         {
           "date": "2026-09-05",
@@ -20346,11 +21234,207 @@
           "gist": "최근 할리우드 액션 영화에서 스파이나 군인 대신 장기 운송 요원이 주인공으로 등장하는 추세입니다. 생물학적 시간 제한이라는 설정이 극의 긴장감을",
           "source": "The Guardian",
           "link": "https://www.theguardian.com/film/2026/sep/21/human-organ-couriers-action-heroes-resident-evil-runner"
+        },
+        {
+          "date": "2026-09-23",
+          "title": "조선 명품 회화와 신라 금관 유산이 영국과 중국에서 전시된다",
+          "gist": "국립박물관과 미술관이 소장한 이건희 기증 컬렉션과 신라 유산이 해외 순회 전시를 시작한다. 상하이박물관에서 신라 특별전이 열리고, 런던 영국박물",
+          "source": "한겨레",
+          "link": "https://www.hani.co.kr/arti/culture/music/1279088.html"
+        },
+        {
+          "date": "2026-09-23",
+          "title": "가을을 앞두고 경량 패딩 수요가 늘며 패션업계 경쟁이 심화된다",
+          "gist": "기온 변화로 가볍게 입고 벗을 수 있는 경량 패딩 찾는 소비가 늘었다. 업체들은 출시 시기를 앞당기고 보온 기능을 강화한 제품을 내놓으며 수요 ",
+          "source": "동아일보",
+          "link": "https://www.donga.com/news/Economy/article/all/20260922/134721244/2"
+        },
+        {
+          "date": "2026-09-23",
+          "title": "배우 한다감이 아들을 출산하고 건강을 전했다",
+          "gist": "배우 한다감이 결혼 6년 만에 아들을 출산했다. 소속사는 산모와 아이 모두 건강하다고 밝혔다. 그는 예능을 통해 출산 과정을 공개할 예정이다.",
+          "source": "연합뉴스",
+          "link": "https://www.yna.co.kr/view/AKR20260922197500005"
+        },
+        {
+          "date": "2026-09-23",
+          "title": "조선 당쟁 시작을 둘러싼 외척 정치와 관직 갈등을 되짚는다",
+          "gist": "회암사명 약사여래삼존도를 계기로 문정왕후와 윤원형의 외척 정치 청산을 둘러싼 조정 논쟁이 동인과 서인 분당으로 이어졌다는 해석을 다룬다.",
+          "source": "경향신문",
+          "link": "https://www.khan.co.kr/article/202609222040015/?utm_source=khan_rss&utm_medium=rss&utm_campaign=culture_news"
+        },
+        {
+          "date": "2026-09-23",
+          "title": "뮤지컬 콩쿠르 대상 받은 선후배의 호흡과 수상 소감",
+          "gist": "서경대 뮤지컬학과 선후배 김예진과 유기웅이 제9회 경향뮤지컬콩쿠르 단체 부문 대상을 받았다. 두 사람은 뮤지컬 스위니 토드의 어 리틀 프리스트를",
+          "source": "경향신문",
+          "link": "https://www.khan.co.kr/article/202609222040005/?utm_source=khan_rss&utm_medium=rss&utm_campaign=culture_news"
+        },
+        {
+          "date": "2026-09-23",
+          "title": "국립중앙박물관 추사 김정희 행서 대련의 형식과 의미",
+          "gist": "국립중앙박물관 서화실 전시 추사 김정희와 그의 동반자에서 산호가 비취병 행서대련이 소개된다. 금박 종이 위 대칭과 조화, 행서 필획의 대비 등 ",
+          "source": "경향신문",
+          "link": "https://www.khan.co.kr/article/202609222039005/?utm_source=khan_rss&utm_medium=rss&utm_campaign=culture_news"
+        },
+        {
+          "date": "2026-09-23",
+          "title": "국립정동극장 서승만 대표, 재미 중심의 공연 운영 방향 발표",
+          "gist": "취임 5개월 만에 첫 기자간담회를 연 서승만 국립정동극장 신임 대표가 향후 3년 운영 방향을 공개했다. 전문성 논란에 대해 40여 년 현장 경험",
+          "source": "경향신문",
+          "link": "https://www.khan.co.kr/article/202609222010005/?utm_source=khan_rss&utm_medium=rss&utm_campaign=culture_news"
+        },
+        {
+          "date": "2026-09-23",
+          "title": "영화 프레셔의 상세 정보가 소개된다",
+          "gist": "영화 프레셔에 대한 상세 정보가 제공된다.",
+          "source": "씨네21",
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5IVS1KOExPcHY5RENMSkRZcHlIVlNqZWxtZDNmYzVJV0tlbG13dDQ0Znc5bDFDNHhHemZDVEsyMlM2QXpNMFNhLUNiRkhIM2JnMUN0WDhKVVc?oc=5"
+        },
+        {
+          "date": "2026-09-23",
+          "title": "울산 울주 세계산악영화제 관객 11만6천 명으로 3년 연속 성장",
+          "gist": "울산울주세계산악영화제가 최다 관객 11만6천 명을 기록하며 3년 연속 성장세를 보였다.",
+          "source": "연합뉴스",
+          "link": "https://www.yna.co.kr/view/AKR20260922139200057"
+        },
+        {
+          "date": "2026-09-23",
+          "title": "배우 김정난이 50대 중반 연기에 대한 어려움을 털어놓는다",
+          "gist": "배우 김정난이 50대 중반에 접어든 뒤 연기에 대한 스트레스가 커졌다고 밝혔다. 안석환과 안길강이 내려놓음과 재시도의 중요성을 조언했다.",
+          "source": "동아일보",
+          "link": "https://www.donga.com/news/Culture/article/all/20260922/134720042/2"
+        },
+        {
+          "date": "2026-09-23",
+          "title": "가을 분위기에 맞는 로맨스 드라마 세 편이 주목받는다",
+          "gist": "ENA 유작 연애박사, KBS 너 말고 다른 연애, 채널A·디즈니플러스 너에게 다이브 등 가을철 로맨스 드라마가 소개된다. 각 작품의 줄거리와 ",
+          "source": "한겨레",
+          "link": "https://www.hani.co.kr/arti/culture/culture_general/1279080.html"
+        },
+        {
+          "date": "2026-09-23",
+          "title": "린의 김다현 응원 댓글과 심수봉 발언 논란",
+          "gist": "가수 린이 심수봉의 발언으로 논란이 된 김다현을 소셜미디어에서 응원했다. 심수봉은 페스티벌 무대에서 김다현을 언급하며 비판적인 발언을 한 뒤 실",
+          "source": "동아일보",
+          "link": "https://www.donga.com/news/Culture/article/all/20260922/134719799/1"
+        },
+        {
+          "date": "2026-09-23",
+          "title": "영국 틱톡샵에서 K뷰티 판매자 급증과 판매 확대",
+          "gist": "영국 틱톡샵에서 K뷰티 활성 셀러가 1년 새 875% 늘며 제품 판매가 확대됐다. 틱톡은 런던에서 K뷰티 단독 행사와 크리에이터 캠페인을 진행했",
+          "source": "동아일보",
+          "link": "https://www.donga.com/news/Economy/article/all/20260922/134719568/2"
+        },
+        {
+          "date": "2026-09-23",
+          "title": "베니스에서 만난 이창동 감독과 배우들의 이야기",
+          "gist": "씨네21 커버 기사로, 베니스에서 만난 이창동 감독과 설경구, 전도연, 조인성, 조여정에 대한 내용을 다룬다.",
+          "source": "씨네21",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1SRzdVLUxLLWVoWE9NZnhObTE3MDlZWW9KdURGZEJXVE9QRm1DUnR3LXR6LWFmRVl1d0FvamM0ZGEtWUs2d2dOOWJnOTJGLTZuUjkyZ01B?oc=5"
+        },
+        {
+          "date": "2026-09-23",
+          "title": "이창동 감독 인터뷰에서 밝힌 작업의 순간",
+          "gist": "씨네21 인터뷰 기사로, 이창동 감독이 어떤 날은 밤새 달만 바라봤다며 작업에 대한 이야기를 전한다.",
+          "source": "씨네21",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9ZZXFNQ1E1RXVHWnlRZktXcmlXRDdTbktMYW9naFZ3Rm9ObUhYSkpCUnNMeWxRYlIzbHNkZVJ1N1R6Q194bkJpMjBLajU2bUFIQ2RHTENB?oc=5"
+        },
+        {
+          "date": "2026-09-23",
+          "title": "씨네21 안내",
+          "gist": "제공된 원문에 구체적인 기사 제목이나 내용 설명이 없어 요약을 작성할 수 없다.",
+          "source": "씨네21",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5rV0NrVVM1Y1BIRDgxTEtVQVkzcGxqeDJpRFRWZ1g1VWo5dVl4bG1QQWotaW1pamNmY0x3VFMzMFZyLVRSblFtbW9qbWlZN0VUSE1EcmJ0ZzFZX3VpX3ItRWhsVDM?oc=5"
+        },
+        {
+          "date": "2026-09-23",
+          "title": "국립세계문자박물관에서 열리는 번역 관련 대담 안내",
+          "gist": "국립세계문자박물관이 소설가 황석영과 번역가 데보라 스미스 등이 참여하는 번역 연쇄 대담 번역, 이주하는 텍스트를 새달 8일 개최한다. 1부에서는",
+          "source": "한겨레",
+          "link": "https://www.hani.co.kr/arti/culture/book/1279020.html"
+        },
+        {
+          "date": "2026-09-23",
+          "title": "에디 고메스의 서울 공연과 빌 에번스 추모",
+          "gist": "82세 베이스 연주자 에디 고메스가 서울 성수아트홀에서 빌 에번스 트리오 시절 곡들을 연주했다. 형을 기린 위 윌 미트 어게인 등을 선보이며 관",
+          "source": "한겨레",
+          "link": "https://www.hani.co.kr/arti/culture/music/1278814.html"
+        },
+        {
+          "date": "2026-09-23",
+          "title": "뉴 파운드 글로리 창립 기타리스트 채드 길버트 45세로 별세",
+          "gist": "미국 록 밴드 뉴 파운드 글로리의 창립 멤버이자 기타리스트 채드 길버트가 45세로 사망했다. 가족은 일요일 발표에서 그가 잠든 사이 평화롭게 숨",
+          "source": "The Guardian",
+          "link": "https://www.theguardian.com/us-news/2026/sep/21/chad-gilbert-new-found-glory-dead"
+        },
+        {
+          "date": "2026-09-23",
+          "title": "마그리트의 수수께끼를 풀어보는 전시 리뷰, 서정적 구름 그림과 역설적 제목",
+          "gist": "가디언 리뷰는 마그리트를 체스네즈나 피카소보다 파악하기 어려운 화가로 소개한다. 이번 전시는 그의 마법 같은 작품을 현대미술과 함께 배치해 의외",
+          "source": "The Guardian",
+          "link": "https://www.theguardian.com/artanddesign/2026/sep/22/rene-magritte-this-is-still-not-a-pipe-review-gagosian-gallery-london"
+        },
+        {
+          "date": "2026-09-23",
+          "title": "반려동물 사이에서 화제인 넷플릭스 물개 애니메이션 Sealook, 제작진은 동물용 콘텐츠 의도 없었다",
+          "gist": "넷플릭스 어린이 애니메이션 Sealook는 대사 없이 물개들의 slapstick을 보여준다. 제작진은 반려동물용 콘텐츠를 목표로 하지 않았다고 ",
+          "source": "The Guardian",
+          "link": "https://www.theguardian.com/tv-and-radio/2026/sep/22/sealook-netflix-seal-cartoon-pet-dogs-cats-transfixed"
+        },
+        {
+          "date": "2026-09-23",
+          "title": "로열 발레 주역 나탈리아 오시포바, 첫 연극 무대에선 눈물과 욕설로 시작",
+          "gist": "로열 발레의 나탈리아 오시포바가 제임스 그레이엄 연극 The Standard of Living에서 발레리나 리디아 로포코바 역으로 연기 데뷔한다",
+          "source": "The Guardian",
+          "link": "https://www.theguardian.com/stage/2026/sep/22/natalia-osipova-ballerina-interview-royal-ballet-keynes"
+        },
+        {
+          "date": "2026-09-23",
+          "title": "파시스트 살해 미학 연극, 유럽에서는 분노 영국에서는 웃음과 기침",
+          "gist": "티아고 로드리게스 연극 카타리나와 파시스트를 죽이는 아름다움의 영국 초연을 지켜본 관객은 유럽 투어 때와 달리 조용히 듣고 신경질적인 웃음과 기",
+          "source": "The Guardian",
+          "link": "https://www.theguardian.com/stage/2026/sep/22/catarina-and-the-beauty-of-killing-fascists-review-fury-europe"
+        },
+        {
+          "date": "2026-09-23",
+          "title": "101세 예술 활동가 세 로저, 여성 예술가 운동의 증언과 유럽 첫 개인전",
+          "gist": "101세의 세 로저는 1971년 린다 노클린 에세이 이후 여성 예술가 지위 개선을 위해 거리로 나선 운동의 핵심 인물이다. 뉴욕 자택에서 시작된",
+          "source": "The Guardian",
+          "link": "https://www.theguardian.com/artanddesign/2026/sep/22/ce-roser-painter-101-uk-women-in-the-arts-foundation"
+        },
+        {
+          "date": "2026-09-23",
+          "title": "미란다 리처슨 경력 회고와 팬 질문 모집",
+          "gist": "배우 미란다 리처슨은 댄스 위드 어 스트레인저, 해리 포터, 블랙애더 등 다채로운 작품으로 수상 경력을 쌓았다. 브리스톨 올드 빅 출신으로 19",
+          "source": "The Guardian",
+          "link": "https://www.theguardian.com/film/2026/sep/22/post-your-questions-for-miranda-richardson"
+        },
+        {
+          "date": "2026-09-23",
+          "title": "브래드 피트 주연 생존 드라마 ‘하트 오브 더 비스트’ 리뷰, 야생과 감성의 조화",
+          "gist": "브래드 피트와 반려견 오딘이 알래스카 원시지에서 생존을 건 여정을 그린 영화 리뷰다. 특수부대 출신 베몬트 역의 피트는 은퇴 후 비행기로 알래스",
+          "source": "The Guardian",
+          "link": "https://www.theguardian.com/film/2026/sep/22/heart-of-the-beast-review-brad-pitt-survivalist-dogmance-serves-up-wilderness-with-side-of-cheese"
+        },
+        {
+          "date": "2026-09-23",
+          "title": "다이애나 공주의 오빠 찰스 스펜서 회고록 ‘스완 송’ 리뷰, 가족사와 반격의 기록",
+          "gist": "다이애나 공주의 동생 찰스 스펜서 얼이 쓴 회고록 ‘스완 송’ 리뷰다. 자매에 대한 진한 추모와 함께 저자 자신의 불만과 정산이 중심을 차지한다",
+          "source": "The Guardian",
+          "link": "https://www.theguardian.com/books/2026/sep/22/swan-song-charles-spencer-review-diana-princess-of-wales-brother-earl"
+        },
+        {
+          "date": "2026-09-23",
+          "title": "호주 일러스트레이터 테리 덴턴 별세, 트리하우스 시리즈로 사랑받다",
+          "gist": "호주 일러스트레이터이자 작가 테리 덴턴이 76세로 별세했다. 출판사 커티스 브라운에 따르면 지난 월요일 가족 곁에서 숨을 거뒀다. 트리하우스 시",
+          "source": "The Guardian",
+          "link": "https://www.theguardian.com/books/2026/sep/22/terry-denton-beloved-australian-illustrator-best-known-for-treehouse-series-dies-aged-76"
         }
       ]
     },
     "it": {
-      "article_count": 615,
+      "article_count": 647,
       "headlines": [
         {
           "date": "2026-09-05",
@@ -24656,11 +25740,235 @@
           "gist": "와이어드는 M6 맥 미니를 가정용 AI 작업 입문기로 추천했다. 32GB 모델이 1,299달러로 메모리 대비 합리적이며, 동일 메모리의 맥북 에",
           "source": "WIRED",
           "link": "https://www.wired.com/review/apple-mac-mini-m6/"
+        },
+        {
+          "date": "2026-09-23",
+          "title": "샤오미, 오픈소스 AI 모델 미모-V2.6 시리즈 공개",
+          "gist": "샤오미가 차세대 오픈소스 AI 모델 미모-V2.6 시리즈를 공개했다. 대규모 강화학습으로 추론과 코딩 능력을 높이고 3D 공간 추론, 멀티모달 ",
+          "source": "AI타임스",
+          "link": "https://www.aitimes.com/news/articleView.html?idxno=215552"
+        },
+        {
+          "date": "2026-09-23",
+          "title": "메타 AI 에이전트 뮤즈, 출시 초반 챗GPT 기록 경신",
+          "gist": "메타의 개인형 AI 에이전트 앱 뮤즈가 출시 13일 만에 미국과 캐나다에서 챗GPT 모바일 출시 초기 기록을 넘어섰다. 앱토피아 분석에 따르면 ",
+          "source": "AI타임스",
+          "link": "https://www.aitimes.com/news/articleView.html?idxno=215566"
+        },
+        {
+          "date": "2026-09-23",
+          "title": "SKC, 자회사 앱솔릭스 유상증자에 921억 추가 출자",
+          "gist": "SKC가 차세대 유리기판 사업 추진을 위해 자회사 앱솔릭스 유상증자에 921억원을 추가 청약했다. 전체 청약 규모는 3731억원으로 늘었다. 재",
+          "source": "ZDNet Korea",
+          "link": "https://zdnet.co.kr/view/?no=20260922170144"
+        },
+        {
+          "date": "2026-09-23",
+          "title": "웨이모 공동 CEO, CES 2027 기조연설자로 발표돼",
+          "gist": "미국소비자기술협회가 웨이모 공동 CEO 테케드라 마와카나를 CES 2027 기조연설자로 선정했다고 밝혔다. 웨이모는 자율주행 차량 호출 서비스를",
+          "source": "ZDNet Korea",
+          "link": "https://zdnet.co.kr/view/?no=20260922211034"
+        },
+        {
+          "date": "2026-09-23",
+          "title": "엘라스틱 CISO, AI 기반 공격 속도에 대응하는 방어 전략 제시",
+          "gist": "엘라스틱 최고정보보호책임자는 AI가 초 단위 공격을 가능하게 해 기존 방어 방식이 무력해졌다고 지적했다. 맥락 제공, 판단 투명성 확보, 최소 ",
+          "source": "바이라인네트워크",
+          "link": "https://byline.network/2026/09/elastic/"
+        },
+        {
+          "date": "2026-09-23",
+          "title": "대교CNS, IT 인프라와 네트워크 보안 사업 통합 추진",
+          "gist": "대교CNS가 서버 인프라 사업과 한드림넷의 네트워크 보안 역량을 결합해 교차 판매와 통합 SI를 확대한다. 설계부터 운영관리까지 범위를 넓히고 ",
+          "source": "AI타임스",
+          "link": "https://www.aitimes.com/news/articleView.html?idxno=215568"
+        },
+        {
+          "date": "2026-09-23",
+          "title": "싱가포르·홍콩 교육 관계자, 한국 에듀테크 기업 방문",
+          "gist": "싱가포르와 홍콩 교육계 인사들이 에듀테크 코리아 페어 2026 이후 아이스크림미디어와 비상교육을 찾았다. 아이스크림미디어 판교 본사에서는 AI ",
+          "source": "전자신문",
+          "link": "https://www.etnews.com/20260922000536"
+        },
+        {
+          "date": "2026-09-23",
+          "title": "도로공사 사장, 고객 중심 B2C 전환과 AI 기반 교통관리 추진",
+          "gist": "한국도로공사 사장이 취임 100일을 맞아 B2G·B2B에서 B2C로 전환을 강조하고 휴게소 서비스 개선을 언급했다. 자율주행 화물 시범 확대, ",
+          "source": "ZDNet Korea",
+          "link": "https://zdnet.co.kr/view/?no=20260922222708"
+        },
+        {
+          "date": "2026-09-23",
+          "title": "대교CNS, IT 인프라와 네트워크 보안 결합해 통합 사업 추진",
+          "gist": "대교CNS가 서버·IT 인프라 사업에 네트워크 보안을 접목해 통합 사업을 확대한다. 한드림넷 고객 기반을 활용해 교차판매를 시작하고 SI·설계·",
+          "source": "전자신문",
+          "link": "https://www.etnews.com/20260922000506"
+        },
+        {
+          "date": "2026-09-23",
+          "title": "20대 취준생 사이에서 바이브코딩 스펙 인기도 상승",
+          "gist": "취업 경쟁력으로 바이브코딩 활용 능력을 꼽는 20대 비중이 높다. 공대생뿐 아니라 문과생도 해당 능력을 스펙으로 인식하고 있다. 기사에는 바이브",
+          "source": "한국경제",
+          "link": "https://www.hankyung.com/article/202609221079H"
+        },
+        {
+          "date": "2026-09-23",
+          "title": "포스코DX와 LG그룹의 AI 협력 동향과 추석 금융 유의사항",
+          "gist": "포스코DX가 업무 컨설팅용 AI 에이전트 개발을 추진한다. LG그룹은 MS와 AI 데이터센터와 AX, 피지컬 AI 협력을 강화한다. 추석 연휴 ",
+          "source": "한국경제",
+          "link": "https://www.hankyung.com/article/2026092217331"
+        },
+        {
+          "date": "2026-09-23",
+          "title": "AI 덕분에 게임 개발 꿈을 이룬 개발자 이야기와 게임 업계 소식",
+          "gist": "게임 개발자가 된 이용자가 AI 혁명으로 꿈을 이뤘다고 전했다. 크래프톤 배틀그라운드 대회가 후원사 이탈 논란으로 중단됐다. 중국 게임사 킹넷이",
+          "source": "한국경제",
+          "link": "https://www.hankyung.com/article/2026092218381"
+        },
+        {
+          "date": "2026-09-23",
+          "title": "금융권 IT 자산 관리가 여전히 엑셀 의존",
+          "gist": "AI 시대에도 금융권이 IT 자산 관리를 엑셀에 의존한다는 지적이 나왔다. 서버와 PC를 넘어 클라우드, 컨테이너, SaaS, AI 서비스와 로",
+          "source": "바이라인네트워크",
+          "link": "https://byline.network/2026/09/hcl/"
+        },
+        {
+          "date": "2026-09-23",
+          "title": "AI가 이해하는 게임 엔진 개발을 추진하는 아폴로스튜디오",
+          "gist": "2024년 게임사로 출발한 아폴로스튜디오가 AI 활용 게임 개발 엔진 개발로 방향을 틀었다. LLM의 기억력 한계로 파일 간 컨텍스트 스위칭 문",
+          "source": "바이라인네트워크",
+          "link": "https://byline.network/2026/09/389482043/"
+        },
+        {
+          "date": "2026-09-23",
+          "title": "애플 Siri 집단소송 합의금 청구 방법 안내",
+          "gist": "애플이 Siri AI 기능 과대 홍보 논란으로 2억5천만 달러 합의에 합의했다. 2024년 6월 10일부터 2025년 3월 29일 사이에 특정 ",
+          "source": "WIRED",
+          "link": "https://www.wired.com/story/how-to-claim-your-cut-of-apple-250-million-siri-settlement/"
+        },
+        {
+          "date": "2026-09-23",
+          "title": "웨이모, 내슈빌에서 13세 청소년 대상 로보택시 계정 서비스 확대",
+          "gist": "알파벳 계열 웨이모가 내슈빌에서 만 13세 청소년이 이용할 수 있는 로보택시 계정을 허용했다. 피닉스에 이어 두 번째 도시이며, 회사는 성숙한 ",
+          "source": "TechCrunch",
+          "link": "https://techcrunch.com/2026/09/22/waymos-latest-expansion-strategy-teenagers/"
+        },
+        {
+          "date": "2026-09-23",
+          "title": "앤트로픽, 코딩 성능 강화한 클로드 Opus 5.5 공개",
+          "gist": "앤트로픽이 클로드 라인업 최상위 모델 Opus 5.5를 화요일에 공개했다. 회사는 코딩과 지식 작업 성능이 최신 수준이라고 밝혔다. 출력 토큰 ",
+          "source": "TechCrunch",
+          "link": "https://techcrunch.com/2026/09/22/anthropic-releases-opus-5-5-with-lower-prices-and-fable-level-performance/"
+        },
+        {
+          "date": "2026-09-23",
+          "title": "가짜 트럼프 키스 AI 이미지, 사실 확인이 어려워 확산",
+          "gist": "AI로 만든 트럼프가 여성과 키스하는 가짜 이미지가 온라인에서 퍼졌다. 인공지능 기술 발전과 콘텐츠 공유 방식이 다양해지면서 소셜미디어 이용자가",
+          "source": "New York Times",
+          "link": "https://www.nytimes.com/2026/09/22/business/trump-natalie-harp-photo-ai.html"
+        },
+        {
+          "date": "2026-09-23",
+          "title": "메타 AI 에이전트 뮤즈가 일상을 대신하니 놀랐다",
+          "gist": "메타의 AI 에이전트 뮤즈가 치과 보험 처리, 식당 예약, 팟캐스트 제작을 도왔다는 체험기다. 편리함 뒤에는 개인 정보 제공과 신뢰가 요구됐다.",
+          "source": "New York Times",
+          "link": "https://www.nytimes.com/2026/09/22/technology/meta-muse-ai-agent.html"
+        },
+        {
+          "date": "2026-09-23",
+          "title": "비밀번호 탈취 악성코드로 미국 수자원 업체 해킹 위험",
+          "gist": "사이버 보안 업체 스파이클라우드가 조사한 결과, 미국 수·하수 처리 업체 1,787곳이 비밀번호 탈취 악성코드에 노출됐다. 운영망 접근이 가능한",
+          "source": "TechCrunch",
+          "link": "https://techcrunch.com/2026/09/22/stolen-passwords-are-exposing-americas-water-providers-to-hackers/"
+        },
+        {
+          "date": "2026-09-23",
+          "title": "Nscale 상장 추진으로 닉 클레그 수천만 파운드 차익 전망",
+          "gist": "영국 데이터센터 스타트업 Nscale이 미국 증시 상장을 준비하면서 전 영국 부총리 닉 클레그가 최대 3000만 파운드(약 4000만 달러) 차",
+          "source": "The Guardian",
+          "link": "https://www.theguardian.com/business/2026/sep/22/nick-clegg-30m-windfall-datacentre-flotation-nscale"
+        },
+        {
+          "date": "2026-09-23",
+          "title": "OpenAI의 조지 오스본, 데이터센터 반대 움직임이 영국 AI 주권을 위협한다고 지적",
+          "gist": "OpenAI 국가 담당 수장으로 있는 전 영국 재무장관 조지 오스본은 영국 내 데이터센터 건설 반대가 AI 기술 주권 상실을 부른다고 주장했다.",
+          "source": "The Guardian",
+          "link": "https://www.theguardian.com/politics/2026/sep/22/george-osborne-ai-datacentre-nimbys-holding-back-britain"
+        },
+        {
+          "date": "2026-09-23",
+          "title": "앤드리슨 호로위츠, 고교 졸업생 대상 창업 교육 아카데미 설립 추진",
+          "gist": "벤처캐피탈 앤드리슨 호로위츠가 고교 졸업 후 대학 진학 전 창업자를 키우기 위한 아카데미를 만든다. 샌프란시스코에 위치한 1년 과정은 수업료가 ",
+          "source": "TechCrunch",
+          "link": "https://techcrunch.com/2026/09/22/a16z-is-challenging-silicon-valleys-love-for-drop-outs-by-launching-a-school/"
+        },
+        {
+          "date": "2026-09-23",
+          "title": "안전성 논쟁 속에서 앤트로픽이 오퍼스 5.5 모델을 공개",
+          "gist": "앤트로픽이 새로운 AI 모델 오퍼스 5.5를 발표했다. 회사는 이 모델이 가격과 속도 면에서 개선됐으며, 자체적으로 진행한 가장 엄격한 내부 안",
+          "source": "New York Times",
+          "link": "https://www.nytimes.com/2026/09/22/technology/anthropic-ai-model-safety.html"
+        },
+        {
+          "date": "2026-09-23",
+          "title": "오픈AI, GPT-6 계열 소형 모델 솔과 루나 업데이트 발표",
+          "gist": "오픈AI가 GPT-6 세대 모델의 소형 라인업인 솔과 루나의 업데이트 버전을 공개했다. 회사는 복잡한 작업용 솔과 문서 요약 등 clerical",
+          "source": "TechCrunch",
+          "link": "https://techcrunch.com/2026/09/22/openai-launches-gpt-6-sol-and-luna/"
+        },
+        {
+          "date": "2026-09-23",
+          "title": "기후 위기에 이어 AI가 새로운 위협으로 부상",
+          "gist": "뉴욕타임스는 기후 변화가 큰 위협이었지만 이제 AI가 그 자리를 이어받았다고 지적했다. 두 문제 모두 인간이 야기했으며 공포를 불러일으킨다고 전",
+          "source": "New York Times",
+          "link": "https://www.nytimes.com/2026/09/22/climate/climate-change-artificial-intelligence-global-threat.html"
+        },
+        {
+          "date": "2026-09-23",
+          "title": "토끼가 AI 에이전트 앱 형태로 재등장",
+          "gist": "WIRED 기고자가 토끼가 AI 에이전트 앱으로 돌아온다고 전한다. 기사는 기어 담당 수석 편집자 줄리안 초카투가 작성했으며, 모바일 기기 전문",
+          "source": "WIRED",
+          "link": "https://www.wired.com/story/rabbit-r1-os3-jesse-lyu/"
+        },
+        {
+          "date": "2026-09-23",
+          "title": "엑스박스 대규모 구조조정 속 해일로 개발권 액티비전으로 이관",
+          "gist": "엑스박스가 추가 인력 감축을 단행하고 해일로 프랜차이즈 제작 체계를 전면 바꾸기로 했다. 향후 해일로 신작 개발은 콜 오브 듀티 퍼블리셔인 액티",
+          "source": "BBC News",
+          "link": "https://www.bbc.co.uk/news/articles/cvj64gz74ky4o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "date": "2026-09-23",
+          "title": "어도비 프리미어 프로, 안드로이드에서도 이용할 수 있게 됐다",
+          "gist": "아이폰에서 인기 있었던 영상 편집 앱 어도비 프리미어가 안드로이드로 확장됐다. 와이어드 기어 선임 편집자가 전한 소식이다.",
+          "source": "WIRED",
+          "link": "https://www.wired.com/story/adobe-premiere-now-on-android/"
+        },
+        {
+          "date": "2026-09-23",
+          "title": "비투어 폰더 글래스, 개인 기억을 지도처럼 기록",
+          "gist": "비투어의 폰더 글래스는 사용자의 경험을 에피소드 기억 형태로 수집해 마음 지도를 만든다. 개발자는 AI가 강력한 신체적 지식(somatic kn",
+          "source": "WIRED",
+          "link": "https://www.wired.com/story/viture-vonder-glasses-are-meant-to-map-your-mind/"
+        },
+        {
+          "date": "2026-09-23",
+          "title": "쥐 뇌에서 만든 AI 모델이 현실화 단계에 근접했다는 소식",
+          "gist": "WIRED 기사는 쥐 뇌를 기반으로 한 AI 모델 개발이 현실에 가까워졌다고 전한다. 제공된 요약에는 구체적인 연구 내용이나 결과가 담겨 있지 ",
+          "source": "WIRED",
+          "link": "https://www.wired.com/story/ai-models-built-from-rat-brains-are-about-to-become-a-reality/"
+        },
+        {
+          "date": "2026-09-23",
+          "title": "동물과 대화하는 AI, 동물에게 무슨 이득이 있는가",
+          "gist": "호주 샤크베이에서 돌고래 연구를 하는 과학자가 AI 활용에 대해 말한다. 데이터 분석에는 도움이 되지만 ‘돌고래 말하기’에만 집중하면 동물에게 ",
+          "source": "The Guardian",
+          "link": "https://www.theguardian.com/technology/ng-interactive/2026/sep/22/animal-language-recordings-ai"
         }
       ]
     },
     "science": {
-      "article_count": 608,
+      "article_count": 640,
       "headlines": [
         {
           "date": "2026-09-05",
@@ -28917,11 +30225,235 @@
           "gist": "쌀종이와 유사한 물질로 만든 식용 배터리가 삼켜지는 의료기기를 구동한다. 소에서 테스트됐으며, 체내에서 분해돼 흡수된다. Nature Chemi",
           "source": "Nature",
           "link": "https://www.nature.com/articles/d41586-026-02987-3"
+        },
+        {
+          "date": "2026-09-23",
+          "title": "과기정통부 차관, 소버린 AI는 선택이 아닌 생존 문제라고 강조",
+          "gist": "류제명 과기정통부 제2차관이 소버린 AI는 할 수 있느냐의 문제가 아니라 하지 않으면 위기에 처한다는 점을 강조했다. 미국 기술 제한과 중국 저",
+          "source": "동아일보",
+          "link": "https://www.donga.com/news/Economy/article/all/20260922/134722520/2"
+        },
+        {
+          "date": "2026-09-23",
+          "title": "표준연이 스트론튬 원자 핵심 주파수를 88년 만에 재측정해 불확도를 크게 낮춤",
+          "gist": "한국표준과학연구원이 스트론튬 원자 전이 주파수를 새로 확립하고 불확도를 약 50분의 1 수준으로 개선했다고 밝혔다. 국가 시간·주파수 표준과 포",
+          "source": "전자신문",
+          "link": "https://www.etnews.com/20260922000501"
+        },
+        {
+          "date": "2026-09-23",
+          "title": "생명공학연구원, 난치성 뇌암 교모세포종 성장 스위치 규명",
+          "gist": "한국생명공학연구원이 교모세포종 증식을 유도하는 단백질 NMUR2를 찾아 신호 차단 전략을 규명했다고 밝혔다. 특정 물질이 신호를 차단해 암 성장",
+          "source": "전자신문",
+          "link": "https://www.etnews.com/20260922000500"
+        },
+        {
+          "date": "2026-09-23",
+          "title": "ETRI, ECCV AI 시티 챌린지 교통영상 분석 부문 1·2위 달성",
+          "gist": "ETRI와 워싱턴대 공동연구팀이 스웨덴 말뫼에서 열린 ECCV 2026 제10회 AI 시티 챌린지에서 교통 이상상황 이해 PSI-VQA 부문 1",
+          "source": "전자신문",
+          "link": "https://www.etnews.com/20260922000499"
+        },
+        {
+          "date": "2026-09-23",
+          "title": "기상청, 전 지구 날씨를 한 화면에서 볼 수 있는 지도 서비스 개편",
+          "gist": "기상청이 한국형 수치예보모델과 최신 처리 기술을 결합해 전지구 날씨를 입체적으로 보여주는 날씨지도 서비스를 시작했다. 3차원 구형 지도로 대기 ",
+          "source": "한겨레",
+          "link": "https://www.hani.co.kr/arti/science/science_general/1279015.html"
+        },
+        {
+          "date": "2026-09-23",
+          "title": "암흑물질 간 중력 상호작용이 은하 회전의 기원이라는 연구 결과",
+          "gist": "국제 연구진이 우주 초기 암흑물질 헤일로 간 조석력으로 인한 중력 밀당이 은하 회전력의 원천임을 밝혔다. 슬론 디지털 스카이 서베이 자료와 시뮬",
+          "source": "한겨레",
+          "link": "https://www.hani.co.kr/arti/science/science_general/1278983.html"
+        },
+        {
+          "date": "2026-09-23",
+          "title": "AI 활용의 첫 사례로 철도 분야를 제시하는 기고",
+          "gist": "정부의 독자 AI 파운데이션 모델 성과 이후 활용 단계가 중요하다는 지적과 함께 철도가 대표적 활용 분야로 언급됐다. 철도는 AI 오류가 곧바로",
+          "source": "헬로디디",
+          "link": "http://www.hellodd.com/news/articleView.html?idxno=113277"
+        },
+        {
+          "date": "2026-09-23",
+          "title": "기초과학지원연구원 신임 원장 취임과 기관 운영 방향 제시",
+          "gist": "박성균 한국기초과학지원연구원 신임 원장이 취임해 지켜야 할 부분은 단단히 지키고 바꿀 부분은 과감히 바꾸겠다고 밝혔다. 한국새빛가속기를 중심으로",
+          "source": "헬로디디",
+          "link": "http://www.hellodd.com/news/articleView.html?idxno=113273"
+        },
+        {
+          "date": "2026-09-23",
+          "title": "보스턴다이내믹스 휴머노이드 아틀라스가 현대차 메타플랜트에서 학습",
+          "gist": "보스턴다이내믹스가 조지아주 현대차 메타플랜트에 로봇 학습용 센터를 운영한다고 밝혔다. 아틀라스가 실제 공장 환경에서 물류 준비와 부품 배치 등을",
+          "source": "동아일보",
+          "link": "https://www.donga.com/news/Economy/article/all/20260922/134722327/2"
+        },
+        {
+          "date": "2026-09-23",
+          "title": "DGIST가 늘려도 선명한 QLED 개발 성과를 공개",
+          "gist": "DGIST가 잡아 늘려도 화질이 유지되는 QLED 개발 등 연구 성과를 소개했다. 과기원NOW 코너를 통해 관련 내용이 보도됐다.",
+          "source": "동아사이언스",
+          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE4yR2VxaUJvVzBIMjI1YlRWeWNoWWxpckRQZm1qaGg4b21pbUNZWUROS2VOMDhZVUszT1hHQ3hHYjBVWHNvNEtfakJ3YmVYQUFxd25jWg?oc=5"
+        },
+        {
+          "date": "2026-09-23",
+          "title": "실리콘 소재 한계를 넘은 단파장 적외선 센서 개발 소식",
+          "gist": "소재 한계를 극복한 실리콘 단파장 적외선 센서 관련 기사가 실렸다. 자율주행, 정찰드론, 양자컴퓨팅 분야에 기대가 언급된다.",
+          "source": "동아사이언스",
+          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE55emJ2TWI4dG1FbWhkZUZCMXVaVnhBdkhsV3pfR29xM3JmdHJ4Z1hZYnVRODNBNXZELXB0RE1uVDhRczNGY28zMlRSbHRBSjhTOVlJOA?oc=5"
+        },
+        {
+          "date": "2026-09-23",
+          "title": "필즈상 수상자 허준이, AI를 도구로 활용하되 사용 이유를 잊지 말아야 한다고 언급",
+          "gist": "필즈상 수상자 허준이가 AI는 훌륭한 도구이지만 도구 사용의 이유를 잊지 말아야 한다고 말했다.",
+          "source": "동아사이언스",
+          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5BcEVSaDdIRkhqTEQ0c1VseWlWZE8zM2lmOTNETVFfYVE0eTBFZUJ2LXFNMFNIaTFJR3FISFRZRnF4NmVsWmdxTnNPaFdPdHdKcmx6RQ?oc=5"
+        },
+        {
+          "date": "2026-09-23",
+          "title": "RNA 치료제로 비만 치료 보완하고 근육 유지하며 체중 감량 시도",
+          "gist": "비만 치료제를 보완할 수 있는 RNA 치료제에 대해 다룬 기사다.",
+          "source": "동아사이언스",
+          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBtUDhuLVdkMkMxck5VMEY0OFNGbzRhdHpOQ2tiSTVBRGx4ek5JUnZvX2ozUUxOOGRSZVBPMjdnamIzYlJyOVl6X1NvRXNMbDB4aXpNVw?oc=5"
+        },
+        {
+          "date": "2026-09-23",
+          "title": "예상 정점 전 El Niño가 관측 사상 최강으로 기록 경신",
+          "gist": "태평양 중동부 해수면 온도가 9월 19일 기준 평년 대비 3.05도 상승해 2015년 기록을 넘어섰다. 정점은 연말 이후로 예상되지만 이미 많은",
+          "source": "BBC News",
+          "link": "https://www.bbc.co.uk/weather/articles/cmvgy4nv9d62o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "date": "2026-09-23",
+          "title": "스페인, 산불 피해 속 기후 변화 대응에 총력",
+          "gist": "마드리드 서쪽 그레도스 산맥에서 200년 농사를 지어온 가족이 7월 말 대형 산불로 목장과 가축을 잃었다. 8만 헥타르가 넘는 불은 스페인 역사",
+          "source": "BBC News",
+          "link": "https://www.bbc.co.uk/news/articles/cwg59g3vz564o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "date": "2026-09-23",
+          "title": "국경을 넘나드는 기후 위험에 대비한 글로벌 안전망 필요",
+          "gist": "네팔-중국 국경에서 8월 발생한 빙하 붕괴와 급류는 기후 적응의 취약점을 드러냈다. 국가 모니터링이 부족하거나 위험이 국경을 넘을 때 공동 대응",
+          "source": "Nature",
+          "link": "https://www.nature.com/articles/d41586-026-02995-3"
+        },
+        {
+          "date": "2026-09-23",
+          "title": "트럼프 행정부, NIH 연구비 심사 외부 위원회 설치 추진",
+          "gist": "트럼프 대통령이 NIH 연구비 승인 권한을 관리하는 외부 기구를 만들려는 행정명령을 검토 중이다. 예산관리국장 러셀 보우트 등이 참여한 회의에서",
+          "source": "The Guardian",
+          "link": "https://www.theguardian.com/us-news/2026/sep/20/trump-order-nih-health-research-funding-board"
+        },
+        {
+          "date": "2026-09-23",
+          "title": "살아있는 사람에서는 진단이 불가능한 CTE, 뇌 영상과 혈액 검사로 생체 진단 기대",
+          "gist": "기존에는 사후 부검으로만 확인되던 만성 외상성 뇌병증 CTE를 살아있는 환자에서 찾아낼 가능성을 높이는 연구가 진행 중이다. 과학자들은 영상 기",
+          "source": "New York Times",
+          "link": "https://www.nytimes.com/2026/09/22/science/cte-diagnosis-brain-injury.html"
+        },
+        {
+          "date": "2026-09-23",
+          "title": "수학의 진보는 정답보다 시행착오 과정에 있다는 주장",
+          "gist": "응용수학 분야에서는 해답 자체보다 오랜 시행착오를 거치는 인간적 과정이 진보를 이끈다는 지적이 나온다. 인공지능이 문제를 푸는 게임이 아니라 역",
+          "source": "New York Times",
+          "link": "https://www.nytimes.com/2026/09/22/science/math-ai-history-understanding.html"
+        },
+        {
+          "date": "2026-09-23",
+          "title": "캘리포니아 화산 지류에서 발견된 아메바, 지구상 복잡 생명체 중 최고 내열성 보여",
+          "gist": "캘리포니아 화산 지류에서 발견된 신종 생물이 섭씨 145도 환경에서도 생존한다. 해당 유기체는 지구상 복잡 생명체 중 가장 높은 내열성을 가진 ",
+          "source": "New York Times",
+          "link": "https://www.nytimes.com/2026/09/22/science/worlds-hottest-amoeba.html"
+        },
+        {
+          "date": "2026-09-23",
+          "title": "잠들기에는 문제 없지만 회복을 방해하는 카페인, 깊은 잠 관련 뇌파 감소 확인",
+          "gist": "카페인은 수면 시작을 막지 않더라도 수면의 질을 떨어뜨릴 수 있다. EEG 기록에서 느린 뇌파가 줄어들어 깊은 잠이 감소했고, 개인별 민감도 차",
+          "source": "ScienceDaily",
+          "link": "https://www.sciencedaily.com/releases/2026/09/260922005719.htm"
+        },
+        {
+          "date": "2026-09-23",
+          "title": "무릎 인공관절 수술을 대체할 수 있는 최소 침습 치료법 가능성",
+          "gist": "관절염 환자에게 보존적 치료와 인공관절 수술 사이의 중간 옵션이 될 수 있는 관절 동맥 색전술에 대한 소개다. 염증과 관련된 미세 혈관을 막아 ",
+          "source": "ScienceDaily",
+          "link": "https://www.sciencedaily.com/releases/2026/09/260922052030.htm"
+        },
+        {
+          "date": "2026-09-23",
+          "title": "스탠퍼드 연구팀, 음향의 양자 상태 간 실시간 점프 처음 관측",
+          "gist": "스탠퍼드 연구진이 음향의 양자 점프를 실시간으로 기록했다고 밝혔다. 단일 포논이 한 에너지 상태에서 다른 상태로 갑자기 사라지는 현상을 관찰했다",
+          "source": "ScienceDaily",
+          "link": "https://www.sciencedaily.com/releases/2026/09/260921081054.htm"
+        },
+        {
+          "date": "2026-09-23",
+          "title": "호주 골드코스트에서 며칠간 죽은 새끼 곁을 지킨 혹등고래 어미 목격",
+          "gist": "호주 골드코스트 해역에서 혹등고래 어미가 사산된 것으로 추정되는 새끼 곁을 수시간에서 며칠간 지킨 모습이 관찰됐다. 연구진은 애정과 슬픔에 가까",
+          "source": "ScienceDaily",
+          "link": "https://www.sciencedaily.com/releases/2026/09/260921081050.htm"
+        },
+        {
+          "date": "2026-09-23",
+          "title": "스코틀랜드 야생고양이 복원 프로그램의 사육 및 방사 현황",
+          "gist": "Saving Wildcats 파트너십이 Cairngorms 지역에 방사하기 위해 사육 중인 야생고양이를 관리하고 있다. 야생 개체 수 회복을 위",
+          "source": "BBC News",
+          "link": "https://www.bbc.co.uk/news/videos/ckq6312dq0qjo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "date": "2026-09-23",
+          "title": "감염이 잦아들면 사라졌다가 다시 나타나는 바이러스의 은신처 수수께끼",
+          "gist": "일부 바이러스는 유행이 끝나면 잠적했다가 다시 나타난다. 과학자들은 어떤 동물이 숙주가 되는지, 재유입을 막는 방법을 명확히 모르고 있다.",
+          "source": "New York Times",
+          "link": "https://www.nytimes.com/2026/09/22/science/virus-disappear.html"
+        },
+        {
+          "date": "2026-09-23",
+          "title": "다이어트 유행 속 과학적 근거를 가려낸 하버드 교수의 실험 기록",
+          "gist": "소셜미디어에서 팰로·케토·단식 등 다이어트 트렌드가 확산되는 가운데, 하버드대 생물학 교수 다니엘 라이벌먼이 진화 인류학 관점에서 근거를 점검한",
+          "source": "The Guardian",
+          "link": "https://www.theguardian.com/lifeandstyle/audio/2026/sep/22/do-any-diets-actually-work-podcast"
+        },
+        {
+          "date": "2026-09-23",
+          "title": "카이언무어 야생고양이 방사 전 사육 모니터링, 72대 카메라로 24시간 관찰",
+          "gist": "스코틀랜드 세이빙 와일드캣스 팀은 카이언무어 방사를 앞두고 사육 중인 야생고양이를 72대 카메라로 감시한다. 올해 처음으로 출산 장면이 포착됐고",
+          "source": "BBC News",
+          "link": "https://www.bbc.co.uk/news/articles/c3vgyzkyr0r8o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "date": "2026-09-23",
+          "title": "생물안보 논의에 기능적 회복력 보호 필요성 제기",
+          "gist": "네이처 기고는 인공지능 기반 생물학적 위협 대응을 넘어 기능적 역량 보전을 생물안보의 핵심으로 보아야 한다고 주장한다. 중증 만성피로증후군과 코",
+          "source": "Nature",
+          "link": "https://www.nature.com/articles/d41586-026-02996-2"
+        },
+        {
+          "date": "2026-09-23",
+          "title": "아마존 한 구역에 수만 종 곤충 추정되며 곤충 전용 보호 전략 필요성 제기",
+          "gist": "아마존 숲 한 작은 지역에서 약 4만 종의 곤충이 서식한다는 기록이 곤충 다양성의 규모를 보여준다. 아직 정식 명명도 전에 사라질 수 있다는 우",
+          "source": "Nature",
+          "link": "https://www.nature.com/articles/d41586-026-02997-1"
+        },
+        {
+          "date": "2026-09-23",
+          "title": "스페이스X에 야생동물 보호구역 토지 이전을 막지 않은 미국 법원 결정",
+          "gist": "텍사스 하류 리오그란데 밸리 국립 야생동물 보호구역 토지를 스페이스X에 넘기는 거래에 대해 연방 판사가 가처분 신청을 기각했다. 환경단체는 소송",
+          "source": "The Guardian",
+          "link": "https://www.theguardian.com/us-news/2026/sep/21/judge-spacex-wildlife-refuge-musk"
+        },
+        {
+          "date": "2026-09-23",
+          "title": "오랜 오인 끝에 밝혀진 호주 대형 지네벌레 두 종",
+          "gist": "호주 북부 퀸즐랜드에서 Anchiale robusta와 Anchiale mabiensis 두 종의 대형 지네벌레가 새로 확인됐다. 오랫동안 한 ",
+          "source": "The Guardian",
+          "link": "https://www.theguardian.com/australia-news/2026/sep/22/two-new-australian-stick-insect-species-found-queensland"
         }
       ]
     },
     "world": {
-      "article_count": 697,
+      "article_count": 734,
       "headlines": [
         {
           "date": "2026-09-05",
@@ -33801,9 +35333,268 @@
           "gist": "캐나다 온타리오주 벨빌의 손스 오브 자코브 시나고그 인근에서 유대교 최대 명절 욤 키푸르를 맞아 모인 주민들 사이에서 총격이 발생해 경찰관과 남",
           "source": "The Guardian",
           "link": "https://www.theguardian.com/world/2026/sep/21/gunfire-belleville-ontario-synagogue-yom-kippur"
+        },
+        {
+          "date": "2026-09-23",
+          "title": "유엔본부서 미 이란 접촉 추정 트럼프 3시간 회담 언급",
+          "gist": "속보에 따르면 유엔본부에서 미국과 이란이 접촉한 것으로 보이며 트럼프 대통령이 3시간 회담이 있었다고 밝혔다.",
+          "source": "연합뉴스TV",
+          "link": "https://www.yonhapnewstv.co.kr/news/AKR20260923030946rPG"
+        },
+        {
+          "date": "2026-09-23",
+          "title": "미·덴마크·그린란드, 그린란드 내 미군 기지 확대 3자 안보협정 체결",
+          "gist": "미국과 덴마크, 그린란드가 유엔본부에서 안보 협정에 서명해 그린란드에 대규모 군사기지 2곳 건설과 병력 증강을 합의했다. 트럼프 대통령은 영구적",
+          "source": "연합뉴스TV",
+          "link": "https://www.yonhapnewstv.co.kr/news/AKR20260923024010IpF"
+        },
+        {
+          "date": "2026-09-23",
+          "title": "미국·덴마크·그린란드, 미군 주둔 강화 합의 서명",
+          "gist": "연합뉴스TV 속보에 따르면 미국, 덴마크, 그린란드가 미군 주둔 강화를 위한 3자 협정에 서명했다. 추가 내용은 제공되지 않았다.",
+          "source": "연합뉴스TV",
+          "link": "https://www.yonhapnewstv.co.kr/news/AKR20260923004933VG4"
+        },
+        {
+          "date": "2026-09-23",
+          "title": "트럼프 유엔 연설서 이란에 합의 또는 전멸 선택 압박",
+          "gist": "트럼프 대통령이 유엔총회에서 이란에 미국과 합의해 재건하거나 전멸할지 결정하라고 경고했다. 중간선거 이후 합의 가능성에 기대를 표하면서 미사일·",
+          "source": "한겨레",
+          "link": "https://www.hani.co.kr/arti/international/america/1279159.html"
+        },
+        {
+          "date": "2026-09-23",
+          "title": "트럼프 뉴욕서 이란과 조건부 회담 의사 밝혀",
+          "gist": "미 당국자에 따르면 트럼프 대통령이 유엔총회 기간 뉴욕에 머무는 이란 대표단과 조건이 맞으면 회동하고 싶다고 참모에 전했다. 루비오 장관은 대화",
+          "source": "한겨레",
+          "link": "https://www.hani.co.kr/arti/international/international_general/1279156.html"
+        },
+        {
+          "date": "2026-09-23",
+          "title": "북한, 극초음속 미사일 시험 발사 성공 주장",
+          "gist": "북한이 극초음속 미사일 발사 시험을 성공했다고 발표했으며, 한일 측 추적에 대한 의문이 제기되는 보도들이 나왔다.",
+          "source": "구글 뉴스",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE15WXY3X09HQXdmRDV2WG5wNGo0WHkya01PbkJ1bGdRRUhJTzhtM0NOa0tKcmlhc3pMWWJDWk1FQU1VY0lRNkI4WEJvSXEyYXMxSV9PdERENDhMelRXcWxhNmxaTlJzdEpsaEtFUjgyZGppSGNH?oc=5"
+        },
+        {
+          "date": "2026-09-23",
+          "title": "한미일, 북한 완전 비핵화 재확인하고 대화 복귀 촉구",
+          "gist": "한미일 3국이 북한 비핵화 목표를 재확인하고 북한의 대화 복귀를 촉구했다. 한미일 외교장관회의 결과와 관련한 보도다.",
+          "source": "구글 뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1RTnd2bzZzcUFiT1dpNmdPVVZSbk9ET0ZKeWtvSnE1d3I1OWhPakVVV0dfdVBNWUVKUmNFd0xrREhqSVZmZWRVZHZpVFlNTFZrU2tsT3R6Z1V0QdIBX0FVX3lxTE1SRXl4cmpBQkdhbHBfMUJma0UyalRjLTJQbjdOWW5maVFseXZJUWo1MFFyZjNNR1ZDNms2NW9CWXp0MjlpQ2trdnEwWkVjbS1JeExfWG9oWHRvenRmSTNn?oc=5"
+        },
+        {
+          "date": "2026-09-23",
+          "title": "이란, 미군 압박 완화 시 7일 내 호르무즈해협 개방 제안",
+          "gist": "이란 고위 당국자가 교도통신을 통해 미국이 군사 압박을 줄이면 일주일 안에 호르무즈해협을 열겠다고 밝혔다. 중재국을 통한 전달과 대화 재개 요구",
+          "source": "한겨레",
+          "link": "https://www.hani.co.kr/arti/international/arabafrica/1279142.html"
+        },
+        {
+          "date": "2026-09-23",
+          "title": "한국 223억 달러 전액 투자 텍사스 발전소, 미국 지분 절반 요구",
+          "gist": "정부가 대미투자 1호로 텍사스 엔시날 가스복합화력발전소 사업을 확정했다. 총 사업비 223억 달러 규모로 한국이 전액 투자하는 조건에서 미국이 ",
+          "source": "동아일보",
+          "link": "https://www.donga.com/news/Politics/article/all/20260922/134721961/1"
+        },
+        {
+          "date": "2026-09-23",
+          "title": "주의회 선거 참패에도 메르츠 독일 총리 사퇴 부인",
+          "gist": "연속된 주의회 선거 패배에도 프리드리히 메르츠 총리는 사퇴 가능성을 일축하고 책임을 개인에게만 돌릴 수 없다고 말했다. 좌파당과 극우 AfD를 ",
+          "source": "한겨레",
+          "link": "https://www.hani.co.kr/arti/international/international_general/1279126.html"
+        },
+        {
+          "date": "2026-09-23",
+          "title": "미국 압박에 이란, 공무원 근무시간 단축 등 자원 절약에 나서",
+          "gist": "이란이 미국의 경제 고립에 맞서 공무원 근무시간을 단축하고 원격근무를 확대하는 등 자원 절약 조처를 시작했다. 23일부터 내년 3월까지 사무실 ",
+          "source": "한겨레",
+          "link": "https://www.hani.co.kr/arti/international/arabafrica/1279121.html"
+        },
+        {
+          "date": "2026-09-23",
+          "title": "런던 초등학교 잇단 폐교 저출산과 주거비 상승 영향",
+          "gist": "런던에서 저출산과 높은 집값으로 인구 유입이 줄면서 2019년 이후 90개 넘는 학교가 문을 닫았다. 해크니구는 2년간 초등학교 8곳이 폐교됐고",
+          "source": "연합뉴스TV",
+          "link": "https://www.yonhapnewstv.co.kr/news/AKR20260923031554SGl"
+        },
+        {
+          "date": "2026-09-23",
+          "title": "트럼프 이란에 합의 또는 소멸 요구 보도 종합",
+          "gist": "여러 매체가 트럼프 대통령의 유엔 연설을 전하며 이란에 합의냐 전멸이냐를 결정하라는 발언과 중간선거 이후 합의 기대를 보도했다. 루비오 국무장관",
+          "source": "구글 뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9yU2xKV2lQcTkweFY3eDJ0aGFyQU5FWXNvRU5IVE81ZldEbVFQdXlaVUpocmlVd0dPN25Za2hSVmhsRmg5LTlxZDVsa3ZTeWptc0dQRFVsRHZpYUXSAWBBVV95cUxOZmU5bURQejdOZGRFenB6Q010anMtbmNQZUpoUDhvdEJ6bEc1Nl82RXVXUmxaTk14QnBHZ2VGU0Z3Y2RsTW5Zb3g4NjdjdmYyTWhtMGFLRG9DWkowdFRiWVo?oc=5"
+        },
+        {
+          "date": "2026-09-23",
+          "title": "트럼프, 유엔 연설에서 AI 명칭을 슈퍼지능으로 바꾸겠다고 밝혀",
+          "gist": "도널드 트럼프 대통령이 유엔총회에서 AI 국제 통제 시도를 거부하고 미국 공식 문서에서 AI 대신 슈퍼지능이라는 용어를 쓰겠다고 말했다. 미국이",
+          "source": "연합뉴스TV",
+          "link": "https://www.yonhapnewstv.co.kr/news/AKR20260923010816kvs"
+        },
+        {
+          "date": "2026-09-23",
+          "title": "트럼프 유엔 연설서 이란 궤멸 경고와 전쟁 정당화",
+          "gist": "트럼프 대통령이 유엔총회에서 이란과 합의할지 궤멸시킬지 중대 결정이 필요하다고 말했다. 이란 대표단이 퇴장한 가운데 51년간 유혈 통치와 핵 개",
+          "source": "동아일보",
+          "link": "https://www.donga.com/news/Inter/article/all/20260923/134724258/1"
+        },
+        {
+          "date": "2026-09-23",
+          "title": "러시아 점령 우크라이나 지역에서 총선 진행",
+          "gist": "러시아가 우크라이나 점령지에서도 총선을 실시했으며 군인들이 투표함을 들고 마을을 순회하는 모습이 보도됐다.",
+          "source": "구글 뉴스",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOeWgyNE1KcFQzYTktMFFBVDF3TUVZeWgtSUttRTd0MEx0cERKYy14Z1Y4S1JlV3RkSkJZTEh1bld3RnpqUjRFSE5mdmJ2d1k5RlJVb2Y4Ri1SSUJaaVl5cHg0ZXROX0Zrc2V3X1VGNWNucnhqVk5mYl93eDBoVTVVQ1V5ZlVQOVVpYlk4VEM1NmJ2dklveG41ZGx3NWFUZw?oc=5"
+        },
+        {
+          "date": "2026-09-23",
+          "title": "백악관 트럼프 행보 24시간 스트리밍 채널 개설",
+          "gist": "백악관이 트럼프 대통령의 연설과 행보를 24시간 송출하는 유튜브 스트리밍 채널 트럼프 TV를 시작했다. 언론 출입 제한 갈등에 따른 자체 창구 ",
+          "source": "동아일보",
+          "link": "https://www.donga.com/news/Inter/article/all/20260922/134724025/2"
+        },
+        {
+          "date": "2026-09-23",
+          "title": "독일 극우당 대표, 좌파당 선전과 관련해 히틀러 좌파 주장",
+          "gist": "독일 극우 정당 대표가 좌파당의 선전과 관련해 히틀러도 좌파였다는 취지의 발언을 했다는 헤드라인이 전해졌다.",
+          "source": "구글 뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9QRFR3M3VrcG9tRGtub0JYYzJjRnNXSzFOaDM2WmdNak1WcUZNQzhFellaLWxEM1E4TGJtdVZYX0JhUlExQ3J6TkdPbTl6VFF4OWFnUFVYWmpDOEHSAWBBVV95cUxNdENDREY1ZUpCWVJwNndjcTZSN0JhNklxUDlHT0JSQms1Zi10S0ZIZW9kRnFxc3ctTG92dmtWVlJ1UjlKeXhwVXNST1pzUUR5NWgzV2d3amhPNnBNVmZ5d2o?oc=5"
+        },
+        {
+          "date": "2026-09-23",
+          "title": "정부, 대미 전략투자 연간 200억 달러·누적 2000억 달러 상한 재확인",
+          "gist": "정부가 대미 전략투자 집행을 연간 200억 달러, 전체 2000억 달러 이내로 제한하는 기존 합의를 국회에 보고해 재확인했다. 엔시날 발전소와 ",
+          "source": "동아일보",
+          "link": "https://www.donga.com/news/Economy/article/all/20260922/134719985/1"
+        },
+        {
+          "date": "2026-09-23",
+          "title": "마크롱 유엔 연설 속 트럼프의 이란 압박 발언",
+          "gist": "유엔 총회에서 마크롱 대통령이 연설을 이어가는 동안 트럼프 대통령이 이란에 협상을 강요하며 거부 시 파멸을 경고했다. 트럼프는 이란을 생존 가능",
+          "source": "New York Times",
+          "link": "https://www.nytimes.com/live/2026/09/22/world/un-general-assembly-trump-speech-news"
+        },
+        {
+          "date": "2026-09-23",
+          "title": "트럼프, 유엔 측면에서 이란 대표단과 3시간 회동 언급",
+          "gist": "트럼프 대통령이 유엔에서 기자들에게 미국 관리들이 이란 대표단과 약 3시간 동안 매우 생산적인 회동을 가졌다고 밝혔다. 회동은 유엔 총회 계기 ",
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/news/2026/9/22/trump-says-us-officials-met-with-iranian-delegation-for-three-hours-2?traffic_source=rss"
+        },
+        {
+          "date": "2026-09-23",
+          "title": "루라 대통령, UN 연설에서 브라질 선거 개입 시도에 경고하고 주권 강조",
+          "gist": "루라 대통령이 UN 총회에서 브라질 선거 개입 시도를 경고하며 주권 수호를 강조했다. 10월 4일 4번째 비연속 임기 도전 전, 미국과의 긴장 ",
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/news/2026/9/22/lula-warns-against-foreign-interference-defends-brazils-sovereignty-at-un?traffic_source=rss"
+        },
+        {
+          "date": "2026-09-23",
+          "title": "전쟁이 부른 수단 기근, 역사적 굶주림의 기억과 겹쳐",
+          "gist": "수단 내전으로 식량 위기가 심화되며 과거 기근의 참혹함이 되풀이될 우려가 커졌다. 2023년 4월 시작된 군과 준군사조직 간 전쟁은 2024년부",
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/news/2026/9/22/sudans-historical-famine-echoes-through-latest-hunger-crisis?traffic_source=rss"
+        },
+        {
+          "date": "2026-09-23",
+          "title": "크림 병합 이후 실종된 우크라이나 아동 10명 사건 유럽인권법원에서 심리",
+          "gist": "유럽인권법원이 러시아가 2014년 크림을 병합한 뒤 강제 이송된 우크라이나 아동 10명의 강제 실종 의혹을 심리했다. 우크라이나 헬싱키 인권연합",
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/news/2026/9/22/echr-hears-how-10-children-went-missing-after-russia-annexed-crimea?traffic_source=rss"
+        },
+        {
+          "date": "2026-09-23",
+          "title": "터키 서부 마니사 학교 인근 총격으로 중학생 11명 부상",
+          "gist": "터키 서부 마니사 중학교 인근에서 학생이 총을 쏴 11명의 학생이 다쳤다.",
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/9/22/turkiye-school-shooting-leaves-11-pupils-wounded?traffic_source=rss"
+        },
+        {
+          "date": "2026-09-23",
+          "title": "남아공 고위 경찰 간부 성범죄 혐의 체포돼 재판 출석",
+          "gist": "남아공 부경찰위원장을 지낸 샤드락 시비야 소장이 성범죄 혐의로 요하네스버그 인근 법원에 출석했다. 16세 소녀 성착취와 18세 여성 강간, 인신",
+          "source": "BBC News",
+          "link": "https://www.bbc.co.uk/news/articles/cwjdvgx77n0zo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "date": "2026-09-23",
+          "title": "영국 총리 앤디 버넘, 유엔 총회에서 트럼프 대통령과 첫 회동 예정",
+          "gist": "앤디 버넘 영국 총리가 취임 후 가장 중요한 외교 일정으로 유엔 총회에서 도널드 트럼프 대통령과 첫 회담을 갖는다. 양국 관계 구축을 위한 신뢰",
+          "source": "New York Times",
+          "link": "https://www.nytimes.com/2026/09/22/world/europe/trump-burnham-meeting-un-us-uk.html"
+        },
+        {
+          "date": "2026-09-23",
+          "title": "독일 정부, 극우 AfD에 비밀 군사 계획 접근 제한 검토",
+          "gist": "독일 연방 당국이 극우 정당 독일을 위한 대안 AfD가 주 정부에서 영향력을 키우는 가운데 기밀 정보 접근을 제한하는 방안을 준비 중이다. 비밀",
+          "source": "New York Times",
+          "link": "https://www.nytimes.com/2026/09/22/world/europe/germany-afd-secrets-restriction.html"
+        },
+        {
+          "date": "2026-09-23",
+          "title": "중동 전쟁 확대 속 트럼프, 걸프 동맹국과 회동 예고",
+          "gist": "이란 전쟁과 예멘에서 후티와 사우디 간 충돌이 이어지면서 걸프 아랍 국가들이 안보 환경 변화를 체감하고 있다. 이에 따라 미국 안보 보장에 대한",
+          "source": "New York Times",
+          "link": "https://www.nytimes.com/2026/09/22/world/middleeast/trump-persian-gulf-leaders-meeting.html"
+        },
+        {
+          "date": "2026-09-23",
+          "title": "터키 고등학교 인근 총격으로 11명 부상",
+          "gist": "터키에서 고등학교 인근에서 총격 사건이 발생해 11명이 다쳤다. 이 사건은 최근 잇따른 학교 총격 이후 교육계가 폭력 증가를 경고한 가운데 발생",
+          "source": "New York Times",
+          "link": "https://www.nytimes.com/2026/09/22/world/europe/turkey-school-shooting-injured.html"
+        },
+        {
+          "date": "2026-09-23",
+          "title": "스리랑카 부활절 폭탄 테러 음모 혐의 15명 유죄 판결",
+          "gist": "스리랑카 고등법원이 2019년 부활절 일요일 연쇄 폭탄 테러 음모 혐의로 기소된 15명을 유죄로 판단했다. 270명 사망, 500명 이상 부상 ",
+          "source": "BBC News",
+          "link": "https://www.bbc.co.uk/news/articles/cqy7z275yx65o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "date": "2026-09-23",
+          "title": "브리티시컬럼비아가 오픈AI와 샘 올트먼을 상대로 집단 총격 피해 배상 소송 제기",
+          "gist": "캐나다 브리티시컬럼비아주가 오픈AI와 CEO 샘 올트먼을 미국 샌프란시스코 연방법원에 제소했다. 2월 텀블러리지 학교 총격 사건을 ChatGPT",
+          "source": "The Guardian",
+          "link": "https://www.theguardian.com/technology/2026/sep/22/british-columbia-sues-openai-sam-altman-tumbler-ridge-school-shooting"
+        },
+        {
+          "date": "2026-09-23",
+          "title": "미국 원조 철수 후 아프리카 보건체계 압박 심화된다는 보고서",
+          "gist": "아크라 리셋이 낸 보고서가 미국 원조 축소로 아프리카와 글로벌 사우스 보건이 큰 부담을 받고 있다고 경고했다. 트럼프 행정부의 USAID 축소와",
+          "source": "The Guardian",
+          "link": "https://www.theguardian.com/us-news/2026/sep/21/africa-healthcare-aid-program-withdrawl"
+        },
+        {
+          "date": "2026-09-23",
+          "title": "아시안게임 MMA 경기 결과에 항의하며 인도 선수가 악수 거부",
+          "gist": "아시안게임 MMA 경기에서 패배를 인정하지 못한 인도 선수가 상대와 악수를 거부해 논란이 됐다. 인도 최초의 MMA 메달이 이 같은 분쟁으로 가",
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/9/22/indian-mma-fighter-refuses-handshake-after-asian-games?traffic_source=rss"
+        },
+        {
+          "date": "2026-09-23",
+          "title": "탈레반 회피 위해 남장 훈련하던 아프간 여성 사이클 선수, 아시안게임 은메달",
+          "gist": "탈레반 집권 후 아프가니스탄을 떠난 여성 사이클 선수 파리바 하시미가 일본 나고야 인근에서 열린 아시안게임 여자 도로 레이스에서 은메달을 땄다.",
+          "source": "BBC News",
+          "link": "https://www.bbc.co.uk/sport/cycling/articles/c63eqyvdndwdo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "date": "2026-09-23",
+          "title": "스펜서 백작, 회고록에서 다이애나 왕세자비 대우에 영국 왕실 비판",
+          "gist": "얼 스펜서 백작이 새 책에서 윈저 가문의 다이애나 전 왕세자비 대우에 대한 분노를 드러냈다. 특히 찰스 국왕에 대한 비판이 거세다고 뉴욕타임스가",
+          "source": "New York Times",
+          "link": "https://www.nytimes.com/2026/09/22/world/europe/diana-earl-spencer-book.html"
+        },
+        {
+          "date": "2026-09-23",
+          "title": "아프리카 전문 BBC 기자 마크 도일 67세로 별세",
+          "gist": "1990~2000년대 아프리카 분쟁을 주로 취재한 영국 BBC 기자 마크 도일이 67세로 사망했다. 1986년 BBC 입사 후 1993년 동아프",
+          "source": "BBC News",
+          "link": "https://www.bbc.co.uk/news/articles/cq986214den3o?at_medium=RSS&at_campaign=rss"
         }
       ]
     }
   },
-  "compacted_at": "2026-12-22T04:55:17.767771"
+  "compacted_at": "2026-12-23T03:34:33.617965"
 }
