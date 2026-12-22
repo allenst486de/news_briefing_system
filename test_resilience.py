@@ -368,7 +368,8 @@ def test_names_use_one_spelling_and_broken_hangul_is_rejected():
     from src.utils.text_guard import foreign_leak
     fixed = clean_llm_text("안트로픽과 앤스로픽, 오픈AI 허깑페이스 사건, 허깅 페이스, 샘 알트만은")
     assert fixed == "앤트로픽과 앤트로픽, 오픈AI 허깅페이스 사건, 허깅페이스, 샘 올트먼은", fixed
-    for ok in ("허위 페이스북 계정", "나이절 패라지", "문자로 알렸다", "최전선 부대"):
+    assert clean_llm_text("앤디 번햄 총리와 배데녹, 번햄은") == "앤디 버넘 총리와 베이드녹, 버넘은"
+    for ok in ("새파라지는", "허위 페이스북 계정", "나이절 패라지", "문자로 알렸다", "최전선 부대"):
         assert clean_llm_text(ok) == ok, f"정상 표기를 바꿨다: {ok}"
     hint = prompt_hint("Anthropic and a frontier AI lab")
     assert "Anthropic → 앤트로픽" in hint and "최첨단" in hint and "허깅" not in hint
