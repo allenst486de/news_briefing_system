@@ -1,0 +1,135 @@
+{
+  "date": "2026-12-23",
+  "terms": [
+    {
+      "term": "Royalties",
+      "reading": "저작권료",
+      "meaning": "저작권자나 특허권자 등 권리자가 자신의 권리를 타인에게 이용하게 하고 그 대가로 받는 금액을 말한다.",
+      "category": "economy",
+      "categoryName": "경제",
+      "wikiTitle": "로열티",
+      "url": "https://ko.wikipedia.org/wiki/로열티",
+      "model": "nvidia/nemotron-3-ultra-550b-a55b",
+      "date": "2026-12-23",
+      "via": "news_terms"
+    },
+    {
+      "term": "지역사랑상품권",
+      "reading": "",
+      "meaning": "지역 경제 활성화를 위해 지방자치단체가 발행하고 해당 지역 가맹점에서만 사용할 수 있는 유가증권 또는 전자화폐를 말한다.",
+      "category": "economy",
+      "categoryName": "경제",
+      "wikiTitle": "지역사랑상품권",
+      "url": "https://ko.wikipedia.org/wiki/지역사랑상품권",
+      "model": "nvidia/nemotron-3-ultra-550b-a55b",
+      "date": "2026-12-23",
+      "via": "news_terms"
+    },
+    {
+      "term": "ICLR",
+      "reading": "",
+      "meaning": "기계학습 분야의 대표적인 국제 학술대회인 '국제학습표현회의(International Conference on Learning Representations)'를 말한다.",
+      "category": "it",
+      "categoryName": "IT",
+      "wikiTitle": "ICLR",
+      "url": "https://ko.wikipedia.org/wiki/ICLR",
+      "model": "nvidia/nemotron-3-ultra-550b-a55b",
+      "date": "2026-12-23",
+      "via": "news_terms"
+    },
+    {
+      "term": "디지털 플랫폼",
+      "reading": "",
+      "meaning": "인터넷을 기반으로 공급자와 수요자 등 다자간 상호작용을 중개하고 가치를 창출하는 온라인 서비스 환경을 말한다.",
+      "category": "it",
+      "categoryName": "IT",
+      "wikiTitle": "컴퓨팅 플랫폼",
+      "url": "https://ko.wikipedia.org/wiki/컴퓨팅_플랫폼",
+      "model": "nvidia/nemotron-3-ultra-550b-a55b",
+      "date": "2026-12-23",
+      "via": "news_terms"
+    },
+    {
+      "term": "스토킹",
+      "reading": "",
+      "meaning": "상대방의 의사에 반하여 지속적으로 접근하거나 연락을 시도하는 등 괴롭히는 행위를 말한다.",
+      "category": "society",
+      "categoryName": "사회",
+      "wikiTitle": "스토킹",
+      "url": "https://ko.wikipedia.org/wiki/스토킹",
+      "model": "nvidia/nemotron-3-ultra-550b-a55b",
+      "date": "2026-12-23",
+      "via": "raw"
+    },
+    {
+      "term": "광주비엔날레",
+      "reading": "",
+      "meaning": "광주광역시에서 정기적으로 열리는 국제 현대 미술 전람회를 말한다.",
+      "category": "culture",
+      "categoryName": "문화",
+      "wikiTitle": "광주 비엔날레",
+      "url": "https://ko.wikipedia.org/wiki/광주_비엔날레",
+      "model": "nvidia/nemotron-3-ultra-550b-a55b",
+      "date": "2026-12-23",
+      "via": "raw"
+    },
+    {
+      "term": "코카인",
+      "reading": "",
+      "meaning": "코카 잎에서 추출한 강력한 중추신경 흥분제이자 마약류 약물을 말한다.",
+      "category": "society",
+      "categoryName": "사회",
+      "wikiTitle": "코카인",
+      "url": "https://ko.wikipedia.org/wiki/코카인",
+      "model": "nvidia/nemotron-3-ultra-550b-a55b",
+      "date": "2026-12-23",
+      "via": "raw"
+    },
+    {
+      "term": "FP-7",
+      "reading": "",
+      "meaning": "유럽 연합의 제7차 연구 프레임워크 프로그램(Seventh Framework Programme)을 뜻한다.",
+      "category": "science",
+      "categoryName": "과학",
+      "wikiTitle": "FP-7",
+      "url": "https://ko.wikipedia.org/wiki/FP-7",
+      "model": "nvidia/nemotron-3-ultra-550b-a55b",
+      "date": "2026-12-23",
+      "via": "raw"
+    },
+    {
+      "term": "약식기소",
+      "reading": "",
+      "meaning": "검사가 공판 절차 없이 법원에 형벌을 청구하는 간이 기소 절차를 말한다.",
+      "category": "society",
+      "categoryName": "사회",
+      "wikiTitle": "기소",
+      "url": "https://ko.wikipedia.org/wiki/기소",
+      "model": "nvidia/nemotron-3-ultra-550b-a55b",
+      "date": "2026-12-23",
+      "via": "raw"
+    },
+    {
+      "term": "ITAR",
+      "reading": "",
+      "meaning": "미국이 국방 관련 물자와 기술의 수출입을 통제하는 국제무기거래규정을 뜻한다.",
+      "category": "world",
+      "categoryName": "국제",
+      "wikiTitle": "ITAR",
+      "url": "https://ko.wikipedia.org/wiki/ITAR",
+      "model": "nvidia/nemotron-3-ultra-550b-a55b",
+      "date": "2026-12-23",
+      "via": "raw"
+    }
+  ],
+  "runs": [
+    {
+      "at": "2026-12-23T03:34:54+09:00",
+      "added": 10,
+      "via": [
+        "news_terms",
+        "raw"
+      ]
+    }
+  ]
+}
