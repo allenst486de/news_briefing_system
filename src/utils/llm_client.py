@@ -60,6 +60,8 @@ NVIDIA_MODEL = "nvidia/nemotron-3-ultra-550b-a55b"  # NVIDIA NIM 카탈로그에
 #                           ('compromise했는지')을 섞음(text_guard가 걸러냄) → 대체 1
 #   step-5-preview          같은 6건 묶음에서 300초 시간초과 2/2 → 대체 2
 #   inkling-2-small 0/6(시간초과) · minimax 3/6 · kimi 503 · mistral-large-4 시간초과
+# 2026-12-22: ultra가 12/18·20~22에 서버 장애(400 DEGRADED/404)로 전부 실패해 super-vl이 번역했다(지금은 복구).
+#   새 후보 비교(3건): qwen4-35b-a3b 2/3 · 원문에 없는 날짜를 지어냄 → 안 씀, glm-5.3-flash 0/3
 _DEFAULT_CLOUD_FALLBACKS = ["nvidia/nemotron-3.5-super-vl-120b-a12b", "stepfun-ai/step-5-preview"]
 _DEFAULT_LAST_RESORT = []
 

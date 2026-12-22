@@ -18,6 +18,7 @@ from .utils.llm_client import call_llm_json
 from .utils.importance_analyzer import ImportanceAnalyzer, AI_SUBTYPE_LABELS
 from .utils.rss_utils import clean_html, strip_title_prefix
 from .utils.logger import setup_logger
+from .utils.glossary import fix_names, prompt_hint
 from .utils.text_guard import foreign_leak
 
 logger = setup_logger()
@@ -98,8 +99,9 @@ def clean_llm_text(value: str) -> str:
     LLM 출력 정리. 모델이 입력에 있던 HTML 엔티티(&#8212; &quot; 등)를 그대로
     되뱉는 경우가 있어 한 번 더 풀어준다 — 안 풀면 화면·텔레그램에 엔티티가
     글자 그대로 노출된다(실측: 제목에 '&#8212;'가 남은 사례).
+    고유명사 표기도 여기서 맞춘다 — 요약·카드·시사용어가 모두 이 함수를 지난다.
     """
-    return html.unescape((value or "").strip())
+    return fix_names(html.unescape((value or "").strip()))
 
 
 def trim_at_boundary(text: str, limit: int) -> str:
@@ -171,6 +173,7 @@ def _summarize_chunk(category_name: str, articles: List[NewsArticle],
         "반드시 아래 JSON 배열 형식으로만 응답하세요:\n"
         '[{"id": 1, "paraphrased_title": "...", "summary_250": "..."'
         f'{detail_json}, "is_important": false, "off_topic": false, "exclude": false}}]\n\n'
+        f"{prompt_hint(listing)}"
         f"기사 목록:\n{listing}"
     )
 

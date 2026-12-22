@@ -362,6 +362,21 @@ def test_foreign_script_in_summary_is_rejected():
         assert not foreign_leak(ok), f"정상 표기를 막았다: {ok}"
 
 
+def test_names_use_one_spelling_and_broken_hangul_is_rejected():
+    from src.summarizer import clean_llm_text
+    from src.utils.glossary import prompt_hint
+    from src.utils.text_guard import foreign_leak
+    fixed = clean_llm_text("안트로픽과 앤스로픽, 오픈AI 허깑페이스 사건, 허깅 페이스, 샘 알트만은")
+    assert fixed == "앤트로픽과 앤트로픽, 오픈AI 허깅페이스 사건, 허깅페이스, 샘 올트먼은", fixed
+    for ok in ("허위 페이스북 계정", "나이절 패라지", "문자로 알렸다", "최전선 부대"):
+        assert clean_llm_text(ok) == ok, f"정상 표기를 바꿨다: {ok}"
+    hint = prompt_hint("Anthropic and a frontier AI lab")
+    assert "Anthropic → 앤트로픽" in hint and "최첨단" in hint and "허깅" not in hint
+    assert prompt_hint("오늘 날씨") == ""
+    assert foreign_leak("워런 버핆이 사망") and foreign_leak("국빉방문을 마친")
+    assert not foreign_leak("존 슌 원내대표, 스쾃 운동") and not foreign_leak("수용헸다", "수용헸다")
+
+
 def test_terms_keep_one_card_when_names_are_filtered():
     """지명 등을 걸러 10개가 안 되면 예전엔 그날 시사용어를 통째로 버렸다 — 5개 이상이면 1장"""
     from src import terms_extractor

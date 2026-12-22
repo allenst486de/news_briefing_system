@@ -21,10 +21,20 @@ PRESS_HANJA = set("美中日北韓英佛獨露伊印與野靑靑檢軍警朝前�
 # 제품명은 정상이라 두고, 원문에 있는 낱말이어도 이 꼴은 번역 실패라 막는다.
 _GLUED_EN = re.compile(r"\b[a-z]{3,}(?=했|됐|하[였며고는다여지게]|한(?!테)|해|되|된|돼|시키|시켰)")
 
+# 실제로 쓰지 않는 한글 글자 — 모델이 깨뜨린 낱말이다(2026-12월: '허깑페이스', '버핆', '국빉방문').
+# KS X 1001의 2,350자에 없으면 깨진 글자로 본다. 외국 이름·외래어에 정상으로 쓰이는 글자만 뺀다
+# (올해 발행분 9,712쪽에서 확인: 존 슌, 스쾃 등).
+_RARE_OK = set("슌쿈뷍웟웻쾃롹녓옉펲똠쌰햏뷁")
+
+
+def broken_hangul(text: str, source: str = "") -> bool:
+    return any(len(c.encode("euc_kr", "ignore")) != 2 and c not in _RARE_OK and c not in (source or "")
+               for c in re.findall("[가-힣]", text or ""))
+
 
 def foreign_leak(text: str, source: str = "") -> bool:
-    """원문(source)에 없던 중국어·일본어 글자나, 번역하다 만 영어 낱말이 섞였는가"""
-    if _GLUED_EN.search(text or ""):
+    """원문(source)에 없던 중국어·일본어 글자, 번역하다 만 영어 낱말, 깨진 한글이 섞였는가"""
+    if _GLUED_EN.search(text or "") or broken_hangul(text, source):
         return True
     for char in _CJK.findall(text or ""):
         if _KANA.match(char):
