@@ -324,7 +324,7 @@
           "title": "EU 정상과 맨체스터 시장 회견 풍자, 스타머 배제된 영국-유럽 관계 조롱",
           "link": "https://www.theguardian.com/politics/2026/nov/20/andy-burnham-and-eu-ready-to-love-again-but-question-of-tuition-fees-glossed-over",
           "published": "2026-11-20T18:53:21+00:00",
-          "summary": "존 크레이스가 유럽이사회 안토니우 코스타, 집행위 우르줄라 폰 데어 라이엔, 맨체스터 시장 앤디 번엄의 공동 기자회견을 연애 삼각관계로 풍자했다. 브렉시트 이후 달라진 영국-유럽 관계 속에서 스타머가 협상 성과를 가려진 채 번엄이 부각됐다고 묘사했다.",
+          "summary": "존 크레이스가 유럽이사회 안토니우 코스타, 집행위 우르줄라 폰 데어 라이엔, 맨체스터 시장 앤디 버넘의 공동 기자회견을 연애 삼각관계로 풍자했다. 브렉시트 이후 달라진 영국-유럽 관계 속에서 스타머가 협상 성과를 가려진 채 버넘이 부각됐다고 묘사했다.",
           "source": "The Guardian",
           "category": "politics",
           "is_important": false
@@ -555,7 +555,7 @@
           "title": "영국 EU 재가입 가능성 언급, 무역·청년 교류 합의 후 논의 확대",
           "link": "https://www.theguardian.com/politics/2026/nov/21/rejoining-eu-uk-trade-youth-deals-ed-miliband",
           "published": "2026-11-21T11:33:01+00:00",
-          "summary": "영국이 EU와 무역·청년 교류 합의를 맺은 뒤, 재가입 논의도 배제하지 않겠다는 발언이 나왔다. 앤디 번햄이 브뤼셀에서 비공식 논의를 진행할 예정이다.",
+          "summary": "영국이 EU와 무역·청년 교류 합의를 맺은 뒤, 재가입 논의도 배제하지 않겠다는 발언이 나왔다. 앤디 버넘이 브뤼셀에서 비공식 논의를 진행할 예정이다.",
           "source": "The Guardian",
           "category": "economy",
           "is_important": true
@@ -1476,10 +1476,10 @@
       ],
       "overseas": [
         {
-          "title": "안트로픽 소속 수학자가 클로드 도움으로 리만 가설 증명 주장",
+          "title": "앤트로픽 소속 수학자가 클로드 도움으로 리만 가설 증명 주장",
           "link": "https://www.theguardian.com/technology/2026/nov/21/anthropic-riemann-hypothesis-solved-claude-ai",
           "published": "2026-11-21T16:39:49+00:00",
-          "summary": "안트로픽 소속 수학자 레벤트 알포게가 AI 소프트웨어 클로드가 19세기 미해결 문제인 리만 가설 증명에 도움을 줬다고 밝혔다. 약 6주 동안 협업해 해법을 개발했고 Lean 언어로 작성한 코드를 공개했다. 수학계는 검증에 나섰다. 발표 시점은 안트로픽 나스닥 상장 하루 뒤였다.",
+          "summary": "앤트로픽 소속 수학자 레벤트 알포게가 AI 소프트웨어 클로드가 19세기 미해결 문제인 리만 가설 증명에 도움을 줬다고 밝혔다. 약 6주 동안 협업해 해법을 개발했고 Lean 언어로 작성한 코드를 공개했다. 수학계는 검증에 나섰다. 발표 시점은 앤트로픽 나스닥 상장 하루 뒤였다.",
           "source": "The Guardian",
           "category": "it",
           "is_important": true
@@ -1788,10 +1788,10 @@
       ],
       "overseas": [
         {
-          "title": "안트로픽 수학자, 클로드 지원으로 리만 가설 해결 주장",
+          "title": "앤트로픽 수학자, 클로드 지원으로 리만 가설 해결 주장",
           "link": "https://www.nytimes.com/2026/11/20/science/anthropic-ai-math-riemann-hypothesis.html",
           "published": "2026-11-21T16:52:42+00:00",
-          "summary": "안트로픽 소속 수학자가 생성형 AI 클로드를 활용해 리만 가설을 풀었다고 주장했다. 만약 증명이 확인되면 AI가 수학 분야의 어떤 문제든 마스터할 수 있다는 인식을 굳힐 수 있다.",
+          "summary": "앤트로픽 소속 수학자가 생성형 AI 클로드를 활용해 리만 가설을 풀었다고 주장했다. 만약 증명이 확인되면 AI가 수학 분야의 어떤 문제든 마스터할 수 있다는 인식을 굳힐 수 있다.",
           "source": "New York Times",
           "category": "science",
           "is_important": true
