@@ -1,5 +1,42 @@
 [
   {
+    "date": "2026-12-24",
+    "categories": [
+      {
+        "name": "🏛️ 정치",
+        "path": "/news_briefing_system/2026/12/24/politics-bfbaj1dxRv.html"
+      },
+      {
+        "name": "💰 경제",
+        "path": "/news_briefing_system/2026/12/24/economy-W5g9fdlgjZ.html"
+      },
+      {
+        "name": "👥 사회",
+        "path": "/news_briefing_system/2026/12/24/society-417Lfds4e2.html"
+      },
+      {
+        "name": "🌱 생활",
+        "path": "/news_briefing_system/2026/12/24/life-hPWn2uzhhX.html"
+      },
+      {
+        "name": "🎭 문화",
+        "path": "/news_briefing_system/2026/12/24/culture-MCVfMM9bkS.html"
+      },
+      {
+        "name": "💻 IT",
+        "path": "/news_briefing_system/2026/12/24/it-HkpB1EhDss.html"
+      },
+      {
+        "name": "🔬 과학",
+        "path": "/news_briefing_system/2026/12/24/science-NIz99SGqKB.html"
+      },
+      {
+        "name": "🌍 국제",
+        "path": "/news_briefing_system/2026/12/24/world-siraTRJgdp.html"
+      }
+    ]
+  },
+  {
     "date": "2026-12-23",
     "categories": [
       {
@@ -3326,43 +3363,6 @@
       {
         "name": "🌍 국제",
         "path": "/news_briefing_system/2026/09/25/world-5FkYUbVcUk.html"
-      }
-    ]
-  },
-  {
-    "date": "2026-09-24",
-    "categories": [
-      {
-        "name": "🏛️ 정치",
-        "path": "/news_briefing_system/2026/09/24/politics-S4uIz7Q6DT.html"
-      },
-      {
-        "name": "💰 경제",
-        "path": "/news_briefing_system/2026/09/24/economy-wUhvgou1Iy.html"
-      },
-      {
-        "name": "👥 사회",
-        "path": "/news_briefing_system/2026/09/24/society-WeNaJrbmv0.html"
-      },
-      {
-        "name": "🌱 생활",
-        "path": "/news_briefing_system/2026/09/24/life-e8bnmLZSjC.html"
-      },
-      {
-        "name": "🎭 문화",
-        "path": "/news_briefing_system/2026/09/24/culture-JbPpvOquCi.html"
-      },
-      {
-        "name": "💻 IT",
-        "path": "/news_briefing_system/2026/09/24/it-YHRSq9bE2S.html"
-      },
-      {
-        "name": "🔬 과학",
-        "path": "/news_briefing_system/2026/09/24/science-Ru1LyVvIky.html"
-      },
-      {
-        "name": "🌍 국제",
-        "path": "/news_briefing_system/2026/09/24/world-C0Y6riZUHK.html"
       }
     ]
   },
