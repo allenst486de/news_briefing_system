@@ -1,0 +1,87 @@
+{
+  "date": "2026-12-24",
+  "terms": [
+    {
+      "term": "신춘문예",
+      "reading": "",
+      "meaning": "매년 새해에 신문사가 공모하여 당선작을 발표하는 신인 작가 등용 문예 공모전을 말한다.",
+      "category": "culture",
+      "categoryName": "문화",
+      "wikiTitle": "신춘문예",
+      "url": "https://ko.wikipedia.org/wiki/신춘문예",
+      "model": "nvidia/nemotron-3-ultra-550b-a55b",
+      "date": "2026-12-24",
+      "via": "news_terms"
+    },
+    {
+      "term": "아나필락시스",
+      "reading": "",
+      "meaning": "특정 항원에 대해 면역계가 과민하게 반응하여 전신에 급격한 증상을 일으키는 중증 알레르기 반응을 말한다.",
+      "category": "life",
+      "categoryName": "생활",
+      "wikiTitle": "과민증",
+      "url": "https://ko.wikipedia.org/wiki/과민증",
+      "model": "nvidia/nemotron-3-ultra-550b-a55b",
+      "date": "2026-12-24",
+      "via": "news_terms"
+    },
+    {
+      "term": "AI 가속기",
+      "reading": "",
+      "meaning": "인공지능 연산에 특화되어 신경망 추론과 학습 속도를 높이는 전용 하드웨어 장치를 말한다.",
+      "category": "it",
+      "categoryName": "IT",
+      "wikiTitle": "신경망 처리 장치",
+      "url": "https://ko.wikipedia.org/wiki/신경망_처리_장치",
+      "model": "nvidia/nemotron-3-ultra-550b-a55b",
+      "date": "2026-12-24",
+      "via": "news_terms"
+    },
+    {
+      "term": "판 구조론",
+      "reading": "",
+      "meaning": "지표를 이루는 지각 판들이 맨틀 위를 이동하며 지진, 화산, 산맥 형성 등 지질 현상을 일으킨다는 이론을 말한다.",
+      "category": "science",
+      "categoryName": "과학",
+      "wikiTitle": "판 구조론",
+      "url": "https://ko.wikipedia.org/wiki/판_구조론",
+      "model": "nvidia/nemotron-3-ultra-550b-a55b",
+      "date": "2026-12-24",
+      "via": "news_terms"
+    },
+    {
+      "term": "국가신용등급",
+      "reading": "",
+      "meaning": "국가가 빚을 갚을 능력을 평가하여 등급으로 나타낸 지표를 말한다.",
+      "category": "economy",
+      "categoryName": "경제",
+      "wikiTitle": "신용등급",
+      "url": "https://ko.wikipedia.org/wiki/신용등급",
+      "model": "nvidia/nemotron-3-ultra-550b-a55b",
+      "date": "2026-12-24",
+      "via": "raw"
+    },
+    {
+      "term": "가상화폐",
+      "reading": "",
+      "meaning": "암호화 기술을 이용해 거래의 안전성을 확보하고 중앙 관리 기관 없이 발행·유통되는 디지털 자산을 말한다.",
+      "category": "economy",
+      "categoryName": "경제",
+      "wikiTitle": "가상화폐",
+      "url": "https://ko.wikipedia.org/wiki/가상화폐",
+      "model": "nvidia/nemotron-3-ultra-550b-a55b",
+      "date": "2026-12-24",
+      "via": "raw"
+    }
+  ],
+  "runs": [
+    {
+      "at": "2026-12-24T03:42:43+09:00",
+      "added": 6,
+      "via": [
+        "news_terms",
+        "raw"
+      ]
+    }
+  ]
+}
