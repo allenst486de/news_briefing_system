@@ -60,6 +60,18 @@
       "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "date": "2026-12-25",
       "via": "raw"
+    },
+    {
+      "term": "특정범죄가중처벌법",
+      "reading": "",
+      "meaning": "특정 범죄에 대해 형을 가중해 처벌하는 법률을 말한다.",
+      "category": "society",
+      "categoryName": "사회",
+      "wikiTitle": "특정범죄 가중처벌 등에 관한 법률",
+      "url": "https://ko.wikipedia.org/wiki/특정범죄_가중처벌_등에_관한_법률",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "date": "2026-12-25",
+      "via": "raw"
     }
   ],
   "runs": [
@@ -68,6 +80,13 @@
       "added": 5,
       "via": [
         "news_terms",
+        "raw"
+      ]
+    },
+    {
+      "at": "2026-12-25T05:45:03+09:00",
+      "added": 1,
+      "via": [
         "raw"
       ]
     }
