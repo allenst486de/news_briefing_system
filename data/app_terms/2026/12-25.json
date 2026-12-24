@@ -1,0 +1,75 @@
+{
+  "date": "2026-12-25",
+  "terms": [
+    {
+      "term": "슈도타킬라이트",
+      "reading": "",
+      "meaning": "지진 단층에서 마찰열로 녹았다가 급격히 굳어 만들어진 유리질 암석을 말한다.",
+      "category": "science",
+      "categoryName": "과학",
+      "wikiTitle": "슈도타킬라이트",
+      "url": "https://ko.wikipedia.org/wiki/슈도타킬라이트",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "date": "2026-12-25",
+      "via": "news_terms"
+    },
+    {
+      "term": "프라이버시",
+      "reading": "",
+      "meaning": "개인의 사적인 정보나 생활이 타인에게 알려지지 않고 보호받을 권리를 말한다.",
+      "category": "it",
+      "categoryName": "IT",
+      "wikiTitle": "프라이버시",
+      "url": "https://ko.wikipedia.org/wiki/프라이버시",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "date": "2026-12-25",
+      "via": "news_terms"
+    },
+    {
+      "term": "쓰나미",
+      "reading": "",
+      "meaning": "해저 지진이나 화산 폭발 등으로 바닷물이 크게 움직여 발생하는 거대한 파도를 말한다.",
+      "category": "science",
+      "categoryName": "과학",
+      "wikiTitle": "지진해일",
+      "url": "https://ko.wikipedia.org/wiki/지진해일",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "date": "2026-12-25",
+      "via": "news_terms"
+    },
+    {
+      "term": "성단",
+      "reading": "",
+      "meaning": "중력으로 서로 묶여 함께 움직이는 별들의 무리를 말한다.",
+      "category": "science",
+      "categoryName": "과학",
+      "wikiTitle": "성단",
+      "url": "https://ko.wikipedia.org/wiki/성단",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "date": "2026-12-25",
+      "via": "news_terms"
+    },
+    {
+      "term": "사린 가스",
+      "reading": "",
+      "meaning": "신경작용제 중 하나로, 매우 독성이 강한 화학무기이다.",
+      "category": "culture",
+      "categoryName": "문화",
+      "wikiTitle": "사린",
+      "url": "https://ko.wikipedia.org/wiki/사린",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "date": "2026-12-25",
+      "via": "raw"
+    }
+  ],
+  "runs": [
+    {
+      "at": "2026-12-25T03:40:57+09:00",
+      "added": 5,
+      "via": [
+        "news_terms",
+        "raw"
+      ]
+    }
+  ]
+}
