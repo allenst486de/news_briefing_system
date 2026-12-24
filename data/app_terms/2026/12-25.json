@@ -72,6 +72,18 @@
       "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "date": "2026-12-25",
       "via": "raw"
+    },
+    {
+      "term": "천연기념물",
+      "reading": "",
+      "meaning": "자연적으로 형성된 동물·식물·지질·지형 등 보존 가치가 있는 자연 유산을 국가가 지정한 기념물을 말한다.",
+      "category": "culture",
+      "categoryName": "문화",
+      "wikiTitle": "천연기념물",
+      "url": "https://ko.wikipedia.org/wiki/천연기념물",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "date": "2026-12-25",
+      "via": "raw"
     }
   ],
   "runs": [
@@ -85,6 +97,13 @@
     },
     {
       "at": "2026-12-25T05:45:03+09:00",
+      "added": 1,
+      "via": [
+        "raw"
+      ]
+    },
+    {
+      "at": "2026-12-25T07:30:05+09:00",
       "added": 1,
       "via": [
         "raw"
