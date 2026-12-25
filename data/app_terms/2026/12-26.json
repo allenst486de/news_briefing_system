@@ -96,6 +96,30 @@
       "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "date": "2026-12-26",
       "via": "raw"
+    },
+    {
+      "term": "구연산",
+      "reading": "",
+      "meaning": "과일 등에 들어 있는 유기산의 하나로, 시트르산이라고도 한다.",
+      "category": "life",
+      "categoryName": "생활",
+      "wikiTitle": "시트르산",
+      "url": "https://ko.wikipedia.org/wiki/시트르산",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "date": "2026-12-26",
+      "via": "raw"
+    },
+    {
+      "term": "비타민D",
+      "reading": "",
+      "meaning": "지용성 비타민의 하나로, 칼슘 흡수와 뼈 건강에 관여한다.",
+      "category": "life",
+      "categoryName": "생활",
+      "wikiTitle": "비타민 D",
+      "url": "https://ko.wikipedia.org/wiki/비타민_D",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "date": "2026-12-26",
+      "via": "raw"
     }
   ],
   "runs": [
@@ -104,6 +128,13 @@
       "added": 8,
       "via": [
         "news_terms",
+        "raw"
+      ]
+    },
+    {
+      "at": "2026-12-26T05:45:08+09:00",
+      "added": 2,
+      "via": [
         "raw"
       ]
     }
