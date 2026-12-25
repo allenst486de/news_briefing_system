@@ -1,0 +1,111 @@
+{
+  "date": "2026-12-26",
+  "terms": [
+    {
+      "term": "육아휴직",
+      "reading": "",
+      "meaning": "자녀를 양육하기 위해 근로자가 일정 기간 근무를 중단하는 제도를 말한다.",
+      "category": "society",
+      "categoryName": "사회",
+      "wikiTitle": "육아휴직",
+      "url": "https://ko.wikipedia.org/wiki/육아휴직",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "date": "2026-12-26",
+      "via": "news_terms"
+    },
+    {
+      "term": "소나무재선충병",
+      "reading": "",
+      "meaning": "재선충에 감염된 소나무가 고사하는 산림 병해를 말한다.",
+      "category": "society",
+      "categoryName": "사회",
+      "wikiTitle": "소나무재선충",
+      "url": "https://ko.wikipedia.org/wiki/소나무재선충",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "date": "2026-12-26",
+      "via": "news_terms"
+    },
+    {
+      "term": "관광도로",
+      "reading": "",
+      "meaning": "자연 경관을 감상하며 주행할 수 있도록 조성된 도로를 말한다.",
+      "category": "society",
+      "categoryName": "사회",
+      "wikiTitle": "관광도로",
+      "url": "https://ko.wikipedia.org/wiki/관광도로",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "date": "2026-12-26",
+      "via": "news_terms"
+    },
+    {
+      "term": "쿠버네티스",
+      "reading": "",
+      "meaning": "컨테이너화된 애플리케이션의 배포·확장·운영을 자동화하는 오픈소스 플랫폼을 말한다.",
+      "category": "it",
+      "categoryName": "IT",
+      "wikiTitle": "쿠버네티스",
+      "url": "https://ko.wikipedia.org/wiki/쿠버네티스",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "date": "2026-12-26",
+      "via": "news_terms"
+    },
+    {
+      "term": "Satellite Internet",
+      "reading": "위성인터넷",
+      "meaning": "위성을 이용해 인터넷 접속 서비스를 제공하는 통신 방식을 말한다.",
+      "category": "science",
+      "categoryName": "과학",
+      "wikiTitle": "위성 인터넷",
+      "url": "https://ko.wikipedia.org/wiki/위성_인터넷",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "date": "2026-12-26",
+      "via": "news_terms"
+    },
+    {
+      "term": "스마트 안경",
+      "reading": "",
+      "meaning": "안경 형태의 착용형 기기에 디스플레이와 컴퓨터 기능을 결합한 장치를 말한다.",
+      "category": "it",
+      "categoryName": "IT",
+      "wikiTitle": "스마트글래스",
+      "url": "https://ko.wikipedia.org/wiki/스마트글래스",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "date": "2026-12-26",
+      "via": "news_terms"
+    },
+    {
+      "term": "국민국가",
+      "reading": "",
+      "meaning": "특정 민족이 주체를 이루고 주권과 영토를 가진 국가를 말한다.",
+      "category": "politics",
+      "categoryName": "정치",
+      "wikiTitle": "국민 국가",
+      "url": "https://ko.wikipedia.org/wiki/국민_국가",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "date": "2026-12-26",
+      "via": "raw"
+    },
+    {
+      "term": "아라키스",
+      "reading": "",
+      "meaning": "프랭크 허버트의 SF 소설 '듄'에 나오는 사막 행성을 말한다.",
+      "category": "culture",
+      "categoryName": "문화",
+      "wikiTitle": "아라키스",
+      "url": "https://ko.wikipedia.org/wiki/아라키스",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "date": "2026-12-26",
+      "via": "raw"
+    }
+  ],
+  "runs": [
+    {
+      "at": "2026-12-26T03:37:21+09:00",
+      "added": 8,
+      "via": [
+        "news_terms",
+        "raw"
+      ]
+    }
+  ]
+}
