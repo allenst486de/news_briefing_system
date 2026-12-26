@@ -1,0 +1,135 @@
+{
+  "date": "2026-12-27",
+  "terms": [
+    {
+      "term": "MRI",
+      "reading": "",
+      "meaning": "강한 자기장과 전파를 이용해 인체 내부를 영상화하는 의료 진단 기술을 말한다.",
+      "category": "science",
+      "categoryName": "과학",
+      "wikiTitle": "자기공명영상",
+      "url": "https://ko.wikipedia.org/wiki/자기공명영상",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "date": "2026-12-27",
+      "via": "news_terms"
+    },
+    {
+      "term": "주요우울장애",
+      "reading": "",
+      "meaning": "우울감이 지속되며 일상생활에 지장을 주는 정신 질환을 말한다.",
+      "category": "life",
+      "categoryName": "생활",
+      "wikiTitle": "주요 우울 장애",
+      "url": "https://ko.wikipedia.org/wiki/주요_우울_장애",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "date": "2026-12-27",
+      "via": "news_terms"
+    },
+    {
+      "term": "중독성",
+      "reading": "",
+      "meaning": "반복 사용 시 의존성을 일으키고 끊기 어렵게 만드는 성질을 말한다.",
+      "category": "it",
+      "categoryName": "IT",
+      "wikiTitle": "중독",
+      "url": "https://ko.wikipedia.org/wiki/중독",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "date": "2026-12-27",
+      "via": "news_terms"
+    },
+    {
+      "term": "ISAC",
+      "reading": "",
+      "meaning": "이온 빔을 가속시켜 원자핵 구조를 연구하는 과학 실험 장치를 말한다.",
+      "category": "science",
+      "categoryName": "과학",
+      "wikiTitle": "ISAC",
+      "url": "https://ko.wikipedia.org/wiki/ISAC",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "date": "2026-12-27",
+      "via": "news_terms"
+    },
+    {
+      "term": "명명권",
+      "reading": "",
+      "meaning": "시설이나 상품 등에 이름을 붙일 수 있는 권리를 말한다.",
+      "category": "economy",
+      "categoryName": "경제",
+      "wikiTitle": "명명권",
+      "url": "https://ko.wikipedia.org/wiki/명명권",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "date": "2026-12-27",
+      "via": "news_terms"
+    },
+    {
+      "term": "WHO",
+      "reading": "세계보건기구",
+      "meaning": "국제 보건 문제를 다루기 위해 설립된 유엔 산하 전문 기구를 말한다.",
+      "category": "life",
+      "categoryName": "생활",
+      "wikiTitle": "세계보건기구",
+      "url": "https://ko.wikipedia.org/wiki/세계보건기구",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "date": "2026-12-27",
+      "via": "raw"
+    },
+    {
+      "term": "사전학습",
+      "reading": "",
+      "meaning": "인공지능 모델에 방대한 데이터를 먼저 학습시켜 기본 지식을 습득하는 과정을 말한다.",
+      "category": "it",
+      "categoryName": "IT",
+      "wikiTitle": "희소 사전 학습",
+      "url": "https://ko.wikipedia.org/wiki/희소_사전_학습",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "date": "2026-12-27",
+      "via": "raw"
+    },
+    {
+      "term": "운무림",
+      "reading": "",
+      "meaning": "구름이 자주 끼고 안개가 자욱한 열대 산악 지대에 형성된 숲을 말한다.",
+      "category": "science",
+      "categoryName": "과학",
+      "wikiTitle": "운무림",
+      "url": "https://ko.wikipedia.org/wiki/운무림",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "date": "2026-12-27",
+      "via": "raw"
+    },
+    {
+      "term": "Biological Psychiatry",
+      "reading": "생물정신의학",
+      "meaning": "정신 질환의 원인과 치료를 생물학적 관점에서 연구하는 의학 분야를 말한다.",
+      "category": "life",
+      "categoryName": "생활",
+      "wikiTitle": "생물 정신의학",
+      "url": "https://ko.wikipedia.org/wiki/생물_정신의학",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "date": "2026-12-27",
+      "via": "raw"
+    },
+    {
+      "term": "지역의사제",
+      "reading": "",
+      "meaning": "특정 지역에서 의무적으로 일정 기간 의료 서비스를 제공하도록 하는 의사 양성 제도를 말한다.",
+      "category": "life",
+      "categoryName": "생활",
+      "wikiTitle": "지역의사제",
+      "url": "https://ko.wikipedia.org/wiki/지역의사제",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "date": "2026-12-27",
+      "via": "raw"
+    }
+  ],
+  "runs": [
+    {
+      "at": "2026-12-27T03:38:19+09:00",
+      "added": 10,
+      "via": [
+        "news_terms",
+        "raw"
+      ]
+    }
+  ]
+}
