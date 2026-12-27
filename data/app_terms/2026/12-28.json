@@ -48,6 +48,18 @@
       "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "date": "2026-12-28",
       "via": "raw"
+    },
+    {
+      "term": "눈사태",
+      "reading": "",
+      "meaning": "산비탈에 쌓인 눈이 중력에 의해 갑자기 미끄러져 내려오는 현상을 말한다.",
+      "category": "world",
+      "categoryName": "국제",
+      "wikiTitle": "눈사태",
+      "url": "https://ko.wikipedia.org/wiki/눈사태",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "date": "2026-12-28",
+      "via": "raw"
     }
   ],
   "runs": [
@@ -56,6 +68,13 @@
       "added": 4,
       "via": [
         "news_terms",
+        "raw"
+      ]
+    },
+    {
+      "at": "2026-12-28T05:45:07+09:00",
+      "added": 1,
+      "via": [
         "raw"
       ]
     }
