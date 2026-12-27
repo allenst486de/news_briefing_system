@@ -60,6 +60,30 @@
       "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "date": "2026-12-28",
       "via": "raw"
+    },
+    {
+      "term": "경착륙",
+      "reading": "",
+      "meaning": "경제나 사회가 급격하게 위축되어 큰 혼란을 겪는 상태를 말한다.",
+      "category": "economy",
+      "categoryName": "경제",
+      "wikiTitle": "경착륙",
+      "url": "https://ko.wikipedia.org/wiki/경착륙",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "date": "2026-12-28",
+      "via": "raw"
+    },
+    {
+      "term": "초연",
+      "reading": "",
+      "meaning": "어떤 작품이 처음으로 공연되거나 발표되는 것을 말한다.",
+      "category": "culture",
+      "categoryName": "문화",
+      "wikiTitle": "초연",
+      "url": "https://ko.wikipedia.org/wiki/초연",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "date": "2026-12-28",
+      "via": "raw"
     }
   ],
   "runs": [
@@ -74,6 +98,13 @@
     {
       "at": "2026-12-28T05:45:07+09:00",
       "added": 1,
+      "via": [
+        "raw"
+      ]
+    },
+    {
+      "at": "2026-12-28T07:30:10+09:00",
+      "added": 2,
       "via": [
         "raw"
       ]
