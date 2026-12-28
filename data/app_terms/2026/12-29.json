@@ -1,0 +1,87 @@
+{
+  "date": "2026-12-29",
+  "terms": [
+    {
+      "term": "CDMO",
+      "reading": "",
+      "meaning": "의약품의 위탁 생산과 위탁 개발을 함께 수행하는 서비스를 말한다.",
+      "category": "science",
+      "categoryName": "과학",
+      "wikiTitle": "의약품 위탁 생산",
+      "url": "https://ko.wikipedia.org/wiki/의약품_위탁_생산",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "date": "2026-12-29",
+      "via": "news_terms"
+    },
+    {
+      "term": "국무장관",
+      "reading": "",
+      "meaning": "미국 대통령의 외교 사무를 보좌하는 국무부 장관을 말한다.",
+      "category": "politics",
+      "categoryName": "정치",
+      "wikiTitle": "세크러트리 오브 스테이트",
+      "url": "https://ko.wikipedia.org/wiki/세크러트리_오브_스테이트",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "date": "2026-12-29",
+      "via": "news_terms"
+    },
+    {
+      "term": "기술이전",
+      "reading": "",
+      "meaning": "기술의 소유권이나 사용권을 다른 사람에게 양도하거나 허락하는 행위를 말한다.",
+      "category": "economy",
+      "categoryName": "경제",
+      "wikiTitle": "기술이전",
+      "url": "https://ko.wikipedia.org/wiki/기술이전",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "date": "2026-12-29",
+      "via": "news_terms"
+    },
+    {
+      "term": "Energy Storage System",
+      "reading": "에너지 저장 시스템",
+      "meaning": "전기를 저장해 두었다가 필요할 때 사용하는 시스템을 말한다.",
+      "category": "it",
+      "categoryName": "IT",
+      "wikiTitle": "에너지 저장",
+      "url": "https://ko.wikipedia.org/wiki/에너지_저장",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "date": "2026-12-29",
+      "via": "news_terms"
+    },
+    {
+      "term": "BSD 추측",
+      "reading": "",
+      "meaning": "타원곡선의 합리적 점 개수와 L함수의 특이값을 연결하는 수학 추측을 말한다.",
+      "category": "it",
+      "categoryName": "IT",
+      "wikiTitle": "버치-스위너턴다이어 추측",
+      "url": "https://ko.wikipedia.org/wiki/버치-스위너턴다이어_추측",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "date": "2026-12-29",
+      "via": "raw"
+    },
+    {
+      "term": "깃허브",
+      "reading": "",
+      "meaning": "깃 버전 관리 시스템을 이용한 소프트웨어 개발 프로젝트 호스팅 서비스를 말한다.",
+      "category": "it",
+      "categoryName": "IT",
+      "wikiTitle": "깃허브",
+      "url": "https://ko.wikipedia.org/wiki/깃허브",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "date": "2026-12-29",
+      "via": "raw"
+    }
+  ],
+  "runs": [
+    {
+      "at": "2026-12-29T03:40:22+09:00",
+      "added": 6,
+      "via": [
+        "news_terms",
+        "raw"
+      ]
+    }
+  ]
+}
