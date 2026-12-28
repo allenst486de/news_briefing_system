@@ -72,6 +72,42 @@
       "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "date": "2026-12-29",
       "via": "raw"
+    },
+    {
+      "term": "거부권",
+      "reading": "",
+      "meaning": "법률이나 안건 등에 대해 승인하지 않고 막는 권한을 말한다.",
+      "category": "economy",
+      "categoryName": "경제",
+      "wikiTitle": "거부권",
+      "url": "https://ko.wikipedia.org/wiki/거부권",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "date": "2026-12-29",
+      "via": "raw"
+    },
+    {
+      "term": "태반",
+      "reading": "",
+      "meaning": "임신 중 태아와 모체를 연결하여 영양분과 산소를 공급하고 노폐물을 배출하는 기관을 말한다.",
+      "category": "life",
+      "categoryName": "생활",
+      "wikiTitle": "태반",
+      "url": "https://ko.wikipedia.org/wiki/태반",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "date": "2026-12-29",
+      "via": "raw"
+    },
+    {
+      "term": "비트코인",
+      "reading": "",
+      "meaning": "블록체인 기술을 바탕으로 발행된 대표적인 암호화폐를 말한다.",
+      "category": "economy",
+      "categoryName": "경제",
+      "wikiTitle": "비트코인",
+      "url": "https://ko.wikipedia.org/wiki/비트코인",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "date": "2026-12-29",
+      "via": "raw"
     }
   ],
   "runs": [
@@ -80,6 +116,13 @@
       "added": 6,
       "via": [
         "news_terms",
+        "raw"
+      ]
+    },
+    {
+      "at": "2026-12-29T05:45:06+09:00",
+      "added": 3,
+      "via": [
         "raw"
       ]
     }
