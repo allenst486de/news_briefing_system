@@ -96,6 +96,30 @@
       "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "date": "2026-12-30",
       "via": "raw"
+    },
+    {
+      "term": "S&P",
+      "reading": "",
+      "meaning": "미국의 신용평가사 스탠더드 앤드 푸어스가 발표하는 국가·기업 신용등급과 주가지수를 말한다.",
+      "category": "economy",
+      "categoryName": "경제",
+      "wikiTitle": "스탠더드 앤드 푸어스",
+      "url": "https://ko.wikipedia.org/wiki/스탠더드_앤드_푸어스",
+      "model": "nvidia/nemotron-3-ultra-550b-a55b",
+      "date": "2026-12-30",
+      "via": "raw"
+    },
+    {
+      "term": "SQL 인젝션",
+      "reading": "",
+      "meaning": "악의적인 SQL 코드를 입력값에 삽입해 데이터베이스를 조작하거나 정보를 탈취하는 공격 기법을 말한다.",
+      "category": "it",
+      "categoryName": "IT",
+      "wikiTitle": "SQL 삽입",
+      "url": "https://ko.wikipedia.org/wiki/SQL_삽입",
+      "model": "nvidia/nemotron-3-ultra-550b-a55b",
+      "date": "2026-12-30",
+      "via": "raw"
     }
   ],
   "runs": [
@@ -104,6 +128,13 @@
       "added": 8,
       "via": [
         "news_terms",
+        "raw"
+      ]
+    },
+    {
+      "at": "2026-12-30T05:45:07+09:00",
+      "added": 2,
+      "via": [
         "raw"
       ]
     }
