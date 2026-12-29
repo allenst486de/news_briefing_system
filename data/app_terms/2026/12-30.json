@@ -1,0 +1,111 @@
+{
+  "date": "2026-12-30",
+  "terms": [
+    {
+      "term": "과세표준",
+      "reading": "",
+      "meaning": "세금을 부과하기 위해 정한 과세 대상의 금액이나 가액을 말한다.",
+      "category": "politics",
+      "categoryName": "정치",
+      "wikiTitle": "과세 표준",
+      "url": "https://ko.wikipedia.org/wiki/과세_표준",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "date": "2026-12-30",
+      "via": "news_terms"
+    },
+    {
+      "term": "청문회",
+      "reading": "",
+      "meaning": "공직 후보자나 공공 사안에 대해 국회나 기관이 자격과 적합성을 심사하는 절차를 말한다.",
+      "category": "economy",
+      "categoryName": "경제",
+      "wikiTitle": "청문",
+      "url": "https://ko.wikipedia.org/wiki/청문",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "date": "2026-12-30",
+      "via": "news_terms"
+    },
+    {
+      "term": "건강보험",
+      "reading": "",
+      "meaning": "국민이 질병이나 부상, 출산 등에 필요한 의료 서비스를 보험료를 내고 보장받는 사회보험 제도를 말한다.",
+      "category": "life",
+      "categoryName": "생활",
+      "wikiTitle": "건강보험",
+      "url": "https://ko.wikipedia.org/wiki/건강보험",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "date": "2026-12-30",
+      "via": "news_terms"
+    },
+    {
+      "term": "신식민주의",
+      "reading": "",
+      "meaning": "강대국이 경제적·정치적 수단으로 약소국을 간접적으로 지배하는 현상을 말한다.",
+      "category": "world",
+      "categoryName": "국제",
+      "wikiTitle": "신식민주의",
+      "url": "https://ko.wikipedia.org/wiki/신식민주의",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "date": "2026-12-30",
+      "via": "news_terms"
+    },
+    {
+      "term": "GRDP",
+      "reading": "지역내총생산",
+      "meaning": "일정 기간 한 지역에서 생산된 최종 재화와 서비스의 부가가치 합계를 말한다.",
+      "category": "economy",
+      "categoryName": "경제",
+      "wikiTitle": "지역내총생산",
+      "url": "https://ko.wikipedia.org/wiki/지역내총생산",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "date": "2026-12-30",
+      "via": "news_terms"
+    },
+    {
+      "term": "세계유산위원회",
+      "reading": "",
+      "meaning": "유네스코 세계유산 목록 등재와 보존을 심의·결정하는 국제 기구를 말한다.",
+      "category": "culture",
+      "categoryName": "문화",
+      "wikiTitle": "세계유산 위원회",
+      "url": "https://ko.wikipedia.org/wiki/세계유산_위원회",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "date": "2026-12-30",
+      "via": "news_terms"
+    },
+    {
+      "term": "책임정치",
+      "reading": "",
+      "meaning": "선거에서 승리한 정당이나 정치인이 정책에 대한 책임을 지고 정치를 운영하는 방식을 말한다.",
+      "category": "politics",
+      "categoryName": "정치",
+      "wikiTitle": "책임정부",
+      "url": "https://ko.wikipedia.org/wiki/책임정부",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "date": "2026-12-30",
+      "via": "raw"
+    },
+    {
+      "term": "안전보장이사회",
+      "reading": "",
+      "meaning": "국제 평화와 안전을 유지하기 책임을 지는 유엔의 주요 기관을 말한다.",
+      "category": "world",
+      "categoryName": "국제",
+      "wikiTitle": "유엔 안전 보장 이사회",
+      "url": "https://ko.wikipedia.org/wiki/유엔_안전_보장_이사회",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "date": "2026-12-30",
+      "via": "raw"
+    }
+  ],
+  "runs": [
+    {
+      "at": "2026-12-30T03:39:08+09:00",
+      "added": 8,
+      "via": [
+        "news_terms",
+        "raw"
+      ]
+    }
+  ]
+}
