@@ -48,6 +48,18 @@
       "model": "nvidia/nemotron-3-ultra-550b-a55b",
       "date": "2026-12-31",
       "via": "raw"
+    },
+    {
+      "term": "Pagans",
+      "reading": "이교도",
+      "meaning": "다신교나 토착 신앙을 믿는 사람, 또는 주요 제도권 종교에서 벗어난 신앙을 가진 사람을 뜻한다.",
+      "category": "culture",
+      "categoryName": "문화",
+      "wikiTitle": "이교도",
+      "url": "https://ko.wikipedia.org/wiki/이교도",
+      "model": "nvidia/nemotron-3-ultra-550b-a55b",
+      "date": "2026-12-31",
+      "via": "raw"
     }
   ],
   "runs": [
@@ -56,6 +68,13 @@
       "added": 4,
       "via": [
         "news_terms",
+        "raw"
+      ]
+    },
+    {
+      "at": "2026-12-31T05:45:09+09:00",
+      "added": 1,
+      "via": [
         "raw"
       ]
     }
