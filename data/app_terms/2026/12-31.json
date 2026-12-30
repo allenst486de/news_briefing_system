@@ -1,0 +1,63 @@
+{
+  "date": "2026-12-31",
+  "terms": [
+    {
+      "term": "Occult",
+      "reading": "오컬트",
+      "meaning": "초자연적이고 신비로운 현상이나 지식을 다루는 분야를 말한다.",
+      "category": "culture",
+      "categoryName": "문화",
+      "wikiTitle": "오컬트",
+      "url": "https://ko.wikipedia.org/wiki/오컬트",
+      "model": "nvidia/nemotron-3-ultra-550b-a55b",
+      "date": "2026-12-31",
+      "via": "news_terms"
+    },
+    {
+      "term": "Contrail",
+      "reading": "비행운",
+      "meaning": "항공기가 고공 비행 시 배기가스의 수증기가 응결되어 생기는 구름 모양의 흔적을 말한다.",
+      "category": "science",
+      "categoryName": "과학",
+      "wikiTitle": "비행운",
+      "url": "https://ko.wikipedia.org/wiki/비행운",
+      "model": "nvidia/nemotron-3-ultra-550b-a55b",
+      "date": "2026-12-31",
+      "via": "news_terms"
+    },
+    {
+      "term": "방송미디어통신위원회",
+      "reading": "",
+      "meaning": "방송·미디어·통신 분야의 공정 경쟁과 이용자 보호를 위해 설립된 대한민국의 행정기관을 말한다.",
+      "category": "society",
+      "categoryName": "사회",
+      "wikiTitle": "대한민국 방송미디어통신위원회",
+      "url": "https://ko.wikipedia.org/wiki/대한민국_방송미디어통신위원회",
+      "model": "nvidia/nemotron-3-ultra-550b-a55b",
+      "date": "2026-12-31",
+      "via": "raw"
+    },
+    {
+      "term": "NCG",
+      "reading": "핵협의그룹",
+      "meaning": "한미 양국이 핵 억제력 강화를 위해 운영하는 고위급 협의 기구를 말한다.",
+      "category": "politics",
+      "categoryName": "정치",
+      "wikiTitle": "핵협의그룹",
+      "url": "https://ko.wikipedia.org/wiki/핵협의그룹",
+      "model": "nvidia/nemotron-3-ultra-550b-a55b",
+      "date": "2026-12-31",
+      "via": "raw"
+    }
+  ],
+  "runs": [
+    {
+      "at": "2026-12-31T05:10:16+09:00",
+      "added": 4,
+      "via": [
+        "news_terms",
+        "raw"
+      ]
+    }
+  ]
+}
