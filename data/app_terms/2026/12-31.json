@@ -60,6 +60,18 @@
       "model": "nvidia/nemotron-3-ultra-550b-a55b",
       "date": "2026-12-31",
       "via": "raw"
+    },
+    {
+      "term": "자화상",
+      "reading": "",
+      "meaning": "자신이 자신의 모습을 그리거나 조각한 초상화를 말한다.",
+      "category": "culture",
+      "categoryName": "문화",
+      "wikiTitle": "자화상",
+      "url": "https://ko.wikipedia.org/wiki/자화상",
+      "model": "nvidia/nemotron-3-ultra-550b-a55b",
+      "date": "2026-12-31",
+      "via": "raw"
     }
   ],
   "runs": [
@@ -73,6 +85,13 @@
     },
     {
       "at": "2026-12-31T05:45:09+09:00",
+      "added": 1,
+      "via": [
+        "raw"
+      ]
+    },
+    {
+      "at": "2026-12-31T07:30:10+09:00",
       "added": 1,
       "via": [
         "raw"
