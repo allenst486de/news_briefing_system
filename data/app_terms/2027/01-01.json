@@ -1,0 +1,135 @@
+{
+  "date": "2027-01-01",
+  "terms": [
+    {
+      "term": "달러인덱스",
+      "reading": "",
+      "meaning": "주요 6개국 통화 대비 미국 달러의 가치를 지수화한 것을 말한다.",
+      "category": "economy",
+      "categoryName": "경제",
+      "wikiTitle": "미국 달러 인덱스",
+      "url": "https://ko.wikipedia.org/wiki/미국_달러_인덱스",
+      "model": "nvidia/nemotron-3-ultra-550b-a55b",
+      "date": "2027-01-01",
+      "via": "news_terms"
+    },
+    {
+      "term": "비상계엄",
+      "reading": "",
+      "meaning": "전시·사변 또는 이에 준하는 국가비상사태에 대처하기 위해 대통령이 선포하는 계엄을 말한다.",
+      "category": "society",
+      "categoryName": "사회",
+      "wikiTitle": "비상계엄",
+      "url": "https://ko.wikipedia.org/wiki/비상계엄",
+      "model": "nvidia/nemotron-3-ultra-550b-a55b",
+      "date": "2027-01-01",
+      "via": "news_terms"
+    },
+    {
+      "term": "SSBN",
+      "reading": "전략핵잠수함",
+      "meaning": "잠수함발사탄도미사일(SLBM)을 탑재하고 핵 억제 임무를 수행하는 전략 핵잠수함을 말한다.",
+      "category": "world",
+      "categoryName": "국제",
+      "wikiTitle": "탄도미사일 잠수함",
+      "url": "https://ko.wikipedia.org/wiki/탄도미사일_잠수함",
+      "model": "nvidia/nemotron-3-ultra-550b-a55b",
+      "date": "2027-01-01",
+      "via": "news_terms"
+    },
+    {
+      "term": "극우 정당",
+      "reading": "",
+      "meaning": "민족주의·권위주의·반민주주의 성향을 띠며 기존 체제를 배타적으로 옹호하는 정당을 말한다.",
+      "category": "politics",
+      "categoryName": "정치",
+      "wikiTitle": "극우",
+      "url": "https://ko.wikipedia.org/wiki/극우",
+      "model": "nvidia/nemotron-3-ultra-550b-a55b",
+      "date": "2027-01-01",
+      "via": "news_terms"
+    },
+    {
+      "term": "CPI",
+      "reading": "소비자물가지수",
+      "meaning": "가계가 소비생활을 위해 구입하는 재화와 서비스의 가격 변동을 측정하는 지수를 말한다.",
+      "category": "economy",
+      "categoryName": "경제",
+      "wikiTitle": "소비자 물가지수",
+      "url": "https://ko.wikipedia.org/wiki/소비자_물가지수",
+      "model": "nvidia/nemotron-3-ultra-550b-a55b",
+      "date": "2027-01-01",
+      "via": "news_terms"
+    },
+    {
+      "term": "Tokamak",
+      "reading": "토카막",
+      "meaning": "강한 자기장으로 고온 플라즈마를 가두어 핵융합 반응을 일으키는 장치를 말한다.",
+      "category": "science",
+      "categoryName": "과학",
+      "wikiTitle": "토카막",
+      "url": "https://ko.wikipedia.org/wiki/토카막",
+      "model": "nvidia/nemotron-3-ultra-550b-a55b",
+      "date": "2027-01-01",
+      "via": "news_terms"
+    },
+    {
+      "term": "Threshold",
+      "reading": "임계치",
+      "meaning": "어떤 현상이 일어나거나 성질이 바뀌는 경계가 되는 수치나 기준을 말한다.",
+      "category": "science",
+      "categoryName": "과학",
+      "wikiTitle": "통계학",
+      "url": "https://ko.wikipedia.org/wiki/통계학",
+      "model": "nvidia/nemotron-3-ultra-550b-a55b",
+      "date": "2027-01-01",
+      "via": "news_terms"
+    },
+    {
+      "term": "필리버스터",
+      "reading": "",
+      "meaning": "의회에서 다수당의 독주를 막기 위해 소수당이 합법적인 수단을 동원해 의사 진행을 고의로 지연시키는 행위를 말한다.",
+      "category": "politics",
+      "categoryName": "정치",
+      "wikiTitle": "필리버스터",
+      "url": "https://ko.wikipedia.org/wiki/필리버스터",
+      "model": "nvidia/nemotron-3-ultra-550b-a55b",
+      "date": "2027-01-01",
+      "via": "raw"
+    },
+    {
+      "term": "휴머노이드",
+      "reading": "",
+      "meaning": "인간의 신체 구조와 동작을 모방하여 제작된 로봇이나 기계를 뜻한다.",
+      "category": "science",
+      "categoryName": "과학",
+      "wikiTitle": "휴머노이드",
+      "url": "https://ko.wikipedia.org/wiki/휴머노이드",
+      "model": "nvidia/nemotron-3-ultra-550b-a55b",
+      "date": "2027-01-01",
+      "via": "raw"
+    },
+    {
+      "term": "석유 최고가격제",
+      "reading": "",
+      "meaning": "석유 제품의 최고 판매 가격을 정부가 정하여 그 이상으로 팔지 못하도록 제한하는 제도를 말한다.",
+      "category": "economy",
+      "categoryName": "경제",
+      "wikiTitle": "석유 최고가격제",
+      "url": "https://ko.wikipedia.org/wiki/석유_최고가격제",
+      "model": "nvidia/nemotron-3-ultra-550b-a55b",
+      "date": "2027-01-01",
+      "via": "raw"
+    }
+  ],
+  "runs": [
+    {
+      "at": "2027-01-01T03:33:27+09:00",
+      "added": 10,
+      "via": [
+        "news_terms",
+        "raw"
+      ]
+    }
+  ]
+}
